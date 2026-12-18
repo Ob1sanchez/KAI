@@ -9,15 +9,13 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     public Text costText;
     public Image backgroundImage;
 
-    // --- NUEVO: Arte de Carta y Tinte por Facción ---
     [Header("Arte de Carta")]
-    [SerializeField] private Image frameImage;       // Marco base (sprite compartido)
-    [SerializeField] private Image factionTint;      // Capa de tinte (opcional)
+    [SerializeField] private Image frameImage;
+    [SerializeField] private Image factionTint;
     [SerializeField] private Color colorRojo = new Color(0.6f, 0f, 0f);
     [SerializeField] private Color colorAzul = new Color(0f, 0.2f, 0.6f);
     [SerializeField] private Color colorBlanco = new Color(0.9f, 0.9f, 0.9f);
     [SerializeField] private Color colorVerde = new Color(0f, 0.4f, 0.2f);
-    // ------------------------------------------------
 
     private CardInstance cardInstance;
     private Transform originalParent;
@@ -26,14 +24,25 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
 
     public void Setup(CardInstance instance)
     {
+        Debug.Log("[CardView] Setup ejecutado para " + instance.Data.cardName);
+
         cardInstance = instance;
-        nameText.text = instance.Data.cardName;
-        costText.text = instance.Data.manaCost.ToString();
-        
+
+        if (nameText != null) nameText.text = instance.Data.cardName;
+        if (costText != null) costText.text = instance.Data.manaCost.ToString();
+
+        // Asegurar que todos los Image de la carta reciban raycast
+        Image[] images = GetComponentsInChildren<Image>(true);
+        foreach (var img in images)
+        {
+            img.raycastTarget = true;
+        }
+
         canvasGroup = GetComponent<CanvasGroup>();
         if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
+        canvasGroup.blocksRaycasts = true;
+        canvasGroup.interactable = true;
 
-        // Aplicar color de facción al marco/tinte
         ApplyFactionColor(instance.Data.faction);
 
         if (GameManager.Instance != null)
@@ -69,13 +78,16 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (playerId != 1 || cardInstance == null) return;
         var player = GameManager.Instance.Player1;
         bool canAfford = player.CurrentMana >= cardInstance.Data.manaCost;
-        
-        backgroundImage.color = canAfford ? Color.white : new Color(0.4f, 0.4f, 0.4f);
-        costText.color = canAfford ? Color.cyan : Color.red;
+
+        if (backgroundImage != null)
+            backgroundImage.color = canAfford ? Color.white : new Color(0.4f, 0.4f, 0.4f);
+        if (costText != null)
+            costText.color = canAfford ? Color.cyan : Color.red;
     }
 
     public void OnBeginDrag(PointerEventData eventData)
     {
+        Debug.Log("[Carta] OnBeginDrag iniciado.");
         if (cardInstance == null || GameManager.Instance == null) return;
 
         if (GameManager.Instance.Player1.CurrentMana < cardInstance.Data.manaCost)
@@ -93,8 +105,10 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         Vector2 originalSize = GetComponent<RectTransform>().sizeDelta;
         transform.SetParent(transform.root);
         GetComponent<RectTransform>().sizeDelta = originalSize;
+
         if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
         canvasGroup.blocksRaycasts = false;
+        Debug.Log("[Carta] Arrastre preparado.");
     }
 
     public void OnDrag(PointerEventData eventData)
@@ -102,20 +116,39 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         transform.position = eventData.position;
     }
 
-    public void OnEndDrag(PointerEventData eventData)
+   public void OnEndDrag(PointerEventData eventData)
+{
+    if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
+
+    if (!isPlayed)
     {
-        if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
-        if (!isPlayed)
+        // Si no se jugó, devolver SIEMPRE a la mano
+        Transform handParent = originalParent;
+        if (handParent == null)
         {
-            transform.SetParent(originalParent);
+            // Fallback: buscar PlayerHand en la escena
+            GameObject handObj = GameObject.Find("PlayerHand");
+            if (handObj != null) handParent = handObj.transform;
+        }
+
+        if (handParent != null)
+        {
+            transform.SetParent(handParent, false);
             GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
+            GetComponent<RectTransform>().localRotation = Quaternion.identity;
+            GetComponent<RectTransform>().localScale = Vector3.one;
         }
     }
+}
 
     public bool TryPlayToBoard()
     {
+        Debug.Log("[Carta] TryPlayToBoard llamado por el Slot.");
         if (cardInstance == null || GameManager.Instance == null) return false;
+
         bool success = GameManager.Instance.PlayCardToBoard(1, cardInstance);
+        Debug.Log($"[Carta] GameManager respondió: {success}");
+
         if (success) isPlayed = true;
         return success;
     }

@@ -22,7 +22,6 @@ public class BoardSlotUI : MonoBehaviour, IDropHandler
 
             if (cardView.TryPlayToBoard())
             {
-                // Solo instanciamos la unidad visual si NO es un hechizo
                 if (!isSpell)
                 {
                     BoardController boardController = FindAnyObjectByType<BoardController>();
@@ -33,14 +32,21 @@ public class BoardSlotUI : MonoBehaviour, IDropHandler
                         if (unitView != null)
                         {
                             var board = GameManager.Instance.Player1.Board;
-                            if (board.Count > 0) unitView.Setup(board[board.Count - 1], true);
-                            unitView.OnSummon();
+                            if (board.Count > 0)
+                            {
+                                unitView.Setup(board[board.Count - 1], true);
+                                unitView.OnSummon();
+                            }
                         }
                     }
                 }
 
                 Destroy(droppedObj); 
                 Debug.Log($"[Slot {slotIndex}] Carta jugada (Hechizo: {isSpell}).");
+            }
+            else
+            {
+                Debug.LogWarning($"[Slot {slotIndex}] GameManager rechazó la carta (maná/límite).");
             }
         }
     }

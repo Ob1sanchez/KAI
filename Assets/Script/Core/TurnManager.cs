@@ -15,12 +15,22 @@ public class TurnManager : MonoBehaviour
 
     public static TurnManager InstanceRef { get; private set; }
 
-    private void Awake() => InstanceRef = this;
+    private void Awake()
+    {
+        InstanceRef = this;
+        Debug.Log("[TurnManager] Awake ejecutado");
+    }
 
-    public void BeginGame() => StartTurn(ActivePlayerID);
+    public void BeginGame()
+    {
+        Debug.Log("[TurnManager] BeginGame() llamado. ActivePlayerID = " + ActivePlayerID);
+        StartTurn(ActivePlayerID);
+    }
 
     public void StartTurn(int playerId)
     {
+        Debug.Log($"[TurnManager] StartTurn({playerId}) ejecutado. IsGameOver = {GameManager.Instance.IsGameOver}");
+
         if (GameManager.Instance.IsGameOver) return;
 
         ActivePlayerID = playerId;
@@ -79,7 +89,7 @@ public class TurnManager : MonoBehaviour
                     if (view != null)
                     {
                         view.Setup(cardToPlay, false);
-                        view.OnSummon(); // Ráfaga para el bot
+                        view.OnSummon();
                     }
                     Debug.Log($"[Bot] Ha jugado {cardToPlay.Data.cardName}.");
                 }

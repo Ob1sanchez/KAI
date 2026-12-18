@@ -3,56 +3,65 @@ using UnityEngine;
 public class HandController : MonoBehaviour
 {
     [Header("Configuración")]
-    public GameObject cardPrefab;           
-    public RectTransform playerBoardArea;   
+    public GameObject cardPrefab;
+    public RectTransform playerBoardArea;
 
     private Transform handContainer;
     private TurnManager turnManager;
 
     private void Start()
     {
-        handContainer = this.transform; 
+        Debug.Log("[HandController] Start ejecutado");
+        handContainer = this.transform;
         turnManager = FindAnyObjectByType<TurnManager>();
 
         if (turnManager != null)
         {
-            // Escuchamos cuando el TurnManager actualice la mano
             turnManager.OnHandUpdated.AddListener(UpdateHandUI);
         }
         else
         {
-            Debug.LogError("No se encontró el TurnManager para el HandController");
+            Debug.LogError("[HandController] No se encontró TurnManager.");
         }
+
+        Invoke(nameof(ForzarDibujoInicial), 0.5f);
+    }
+
+    private void ForzarDibujoInicial()
+    {
+        Debug.Log("[HandController] Forzando dibujo inicial de la mano");
+        UpdateHandUI(1);
     }
 
     private void UpdateHandUI(int playerId)
     {
-        // Solo dibujamos las cartas si es nuestro turno (Jugador 1)
+        Debug.Log($"[HandController] UpdateHandUI({playerId}) llamado");
+
         if (playerId != 1 || GameManager.Instance == null || GameManager.Instance.Player1 == null) return;
 
         var player = GameManager.Instance.Player1;
+        Debug.Log($"[HandController] Cartas en mano: {player.Hand.Count}");
 
-        // Limpiamos los placeholders visuales (solo la primera vez)
-        if (handContainer.childCount > 0 && handContainer.GetChild(0).GetComponent<CardView>() == null)
-        {
-            foreach (Transform child in handContainer)
-            {
-                Destroy(child.gameObject);
-            }
-        }
-
-        // Instanciamos solo las cartas nuevas (para no borrar y recrear todo cada vez)
-        // Para simplificar en esta fase, borramos todo y recreamos:
-        foreach (Transform child in handContainer) { Destroy(child.gameObject); }
+        foreach (Transform child in handContainer) Destroy(child.gameObject);
 
         foreach (var cardData in player.Hand)
         {
+            if (cardPrefab == null)
+            {
+                Debug.LogError("[HandController] cardPrefab es null!");
+                continue;
+            }
+
             GameObject newCardGO = Instantiate(cardPrefab, handContainer);
             CardView view = newCardGO.GetComponent<CardView>();
-            
             if (view != null)
             {
                 view.Setup(cardData);
+                Debug.Log("[HandController] Carta instanciada: " + cardData.Data.cardName);
+            }
+            else
+            {
+                Debug.LogError("[HandController] El prefab instanciado no tiene CardView!");
             }
         }
     }

@@ -12,8 +12,31 @@ public class UIController : MonoBehaviour
 
     private void Start()
     {
+        Debug.Log("[UIController] Start ejecutado");
+
         turnManager = FindAnyObjectByType<TurnManager>();
-        
+        if (turnManager == null)
+        {
+            Debug.LogWarning("[UIController] TurnManager no encontrado. Reintentando en 0.1s...");
+            Invoke(nameof(ReintentarConexion), 0.1f);
+            return;
+        }
+
+        ConectarEventos();
+    }
+
+    private void ReintentarConexion()
+    {
+        turnManager = FindAnyObjectByType<TurnManager>();
+        if (turnManager != null)
+        {
+            Debug.Log("[UIController] Reconexión exitosa.");
+            ConectarEventos();
+        }
+    }
+
+    private void ConectarEventos()
+    {
         if (GameManager.Instance != null)
         {
             GameManager.Instance.OnCoreEnergyChanged += UpdateCoreUI;
@@ -22,33 +45,30 @@ public class UIController : MonoBehaviour
         }
         else
         {
-            Debug.LogError("[UIController] GameManager.Instance es null en Start.");
+            Debug.LogError("[UIController] GameManager.Instance es null.");
         }
-        
+
         if (turnManager != null)
         {
             turnManager.OnPhaseChanged.AddListener(UpdatePhaseUI);
-            
             if (endTurnButton != null)
                 endTurnButton.onClick.AddListener(() => turnManager.EndTurn());
         }
         else
         {
-            Debug.LogError("[UIController] No se encontró TurnManager en la escena.");
+            Debug.LogError("[UIController] No se encontró TurnManager.");
         }
 
+        // Forzar estado inicial de la UI
         UpdateCoreUI(0);
         UpdateTurnUI(1);
-        UpdatePhaseUI(GamePhase.Start);
+        UpdatePhaseUI(GamePhase.Action); // Forzamos Action para habilitar el botón si es turno del jugador
     }
 
     private void UpdateCoreUI(int energy)
     {
         if (coreText != null)
-        {
-            // CORREGIDO: GameManager.MaxCoreEnergy (sin .Instance)
-            coreText.text = $"EL NÚCLEO\n{energy}/{GameManager.MaxCoreEnergy}";
-        }
+            coreText.text = $"{energy}/{GameManager.MaxCoreEnergy}";
     }
 
     private void UpdateTurnUI(int activePlayer)
@@ -75,28 +95,13 @@ public class UIController : MonoBehaviour
 
     private void HandleGameOver(int winner)
     {
-        if (endTurnButton != null) 
-            endTurnButton.interactable = false;
-
+        if (endTurnButton != null) endTurnButton.interactable = false;
         if (turnText != null)
         {
-            if (winner == 1) 
-            {
-                turnText.text = "¡VICTORIA!";
-                turnText.color = new Color(0.6f, 1f, 0.6f);
-            }
-            else if (winner == 2) 
-            {
-                turnText.text = "DERROTA";
-                turnText.color = new Color(1f, 0.4f, 0.4f);
-            }
-            else 
-            {
-                turnText.text = "EMPATE";
-                turnText.color = Color.gray;
-            }
+            if (winner == 1) { turnText.text = "¡VICTORIA!"; turnText.color = new Color(0.6f, 1f, 0.6f); }
+            else if (winner == 2) { turnText.text = "DERROTA"; turnText.color = new Color(1f, 0.4f, 0.4f); }
+            else { turnText.text = "EMPATE"; turnText.color = Color.gray; }
         }
-
         Debug.Log($"[UIController] Fin del juego. Ganador: {winner}");
     }
 

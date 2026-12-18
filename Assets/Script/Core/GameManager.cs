@@ -29,6 +29,7 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
+        Debug.Log("[GameManager] Start ejecutado. Instance = " + (Instance != null));
         Player1 = new PlayerState(1);
         Player2 = new PlayerState(2);
 
