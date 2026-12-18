@@ -7,6 +7,8 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [Header("Textos y Fondo")]
     public Text nameText;
     public Text costText;
+    public Text typeText;
+    public Text effectText;
     public Image backgroundImage;
 
     [Header("Arte de Carta")]
@@ -21,8 +23,6 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     private Transform originalParent;
     private CanvasGroup canvasGroup;
     private bool isPlayed = false;
-
-    // --- Mulligan ---
     private bool isSelectedForMulligan = false;
 
     public void Setup(CardInstance instance)
@@ -34,12 +34,24 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (nameText != null) nameText.text = instance.Data.cardName;
         if (costText != null) costText.text = instance.Data.manaCost.ToString();
 
-        // Asegurar que todos los Image de la carta reciban raycast
-        Image[] images = GetComponentsInChildren<Image>(true);
-        foreach (var img in images)
+        // Tipo de carta
+        if (typeText != null)
         {
-            img.raycastTarget = true;
+            switch (instance.Data.cardType)
+            {
+                case CardType.Unit: typeText.text = "Unidad"; break;
+                case CardType.Spell: typeText.text = "Hechizo"; break;
+                case CardType.Artifact: typeText.text = "Artefacto"; break;
+            }
         }
+
+        // Descripción del efecto
+        if (effectText != null)
+            effectText.text = instance.Data.effectDescription ?? "";
+
+        // Asegurar raycast en todos los Image
+        Image[] images = GetComponentsInChildren<Image>(true);
+        foreach (var img in images) img.raycastTarget = true;
 
         canvasGroup = GetComponent<CanvasGroup>();
         if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
@@ -88,7 +100,6 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
             costText.color = canAfford ? Color.cyan : Color.red;
     }
 
-    // --- MULLIGAN: seleccionar carta con clic ---
     public void OnPointerClick(PointerEventData eventData)
     {
         if (GameManager.Instance == null || !GameManager.Instance.IsMulliganPhase) return;
@@ -100,17 +111,15 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (frameImage != null)
         {
             frameImage.color = isSelectedForMulligan
-                ? new Color(0.6f, 1f, 0.6f)  // Verde si seleccionada
+                ? new Color(0.6f, 1f, 0.6f)
                 : Color.white;
         }
 
         Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
     }
 
-    // --- DRAG & DROP ---
     public void OnBeginDrag(PointerEventData eventData)
     {
-        // Si estamos en mulligan, no permitir arrastrar (solo clic)
         if (GameManager.Instance != null && GameManager.Instance.IsMulliganPhase) return;
 
         Debug.Log("[Carta] OnBeginDrag iniciado.");
