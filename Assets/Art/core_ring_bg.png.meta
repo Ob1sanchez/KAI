@@ -1,0 +1,3980 @@
+fileFormatVersion: 2
+guid: 7282779c7672e2f4dae0a0f6650dd093
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8365519016756116699
+    second: core_ring_bg_0
+  - first:
+      213: 4026745996644724501
+    second: core_ring_bg_1
+  - first:
+      213: 2199451320442336851
+    second: core_ring_bg_2
+  - first:
+      213: 8608112245070232482
+    second: core_ring_bg_3
+  - first:
+      213: -2180366752724666710
+    second: core_ring_bg_4
+  - first:
+      213: -5356748322789777034
+    second: core_ring_bg_5
+  - first:
+      213: -7679719307478399259
+    second: core_ring_bg_6
+  - first:
+      213: 2516202879523243082
+    second: core_ring_bg_7
+  - first:
+      213: 3168542024063701550
+    second: core_ring_bg_8
+  - first:
+      213: 2987642290770880517
+    second: core_ring_bg_9
+  - first:
+      213: -6216078395117604611
+    second: core_ring_bg_10
+  - first:
+      213: 341601732141872233
+    second: core_ring_bg_11
+  - first:
+      213: 216336774627364025
+    second: core_ring_bg_12
+  - first:
+      213: 4451234044300176676
+    second: core_ring_bg_13
+  - first:
+      213: -1700390842048799473
+    second: core_ring_bg_14
+  - first:
+      213: -6021128749867635210
+    second: core_ring_bg_15
+  - first:
+      213: -3528004666640789999
+    second: core_ring_bg_16
+  - first:
+      213: 268456496964149633
+    second: core_ring_bg_17
+  - first:
+      213: -4896416433437864538
+    second: core_ring_bg_18
+  - first:
+      213: 8316605783587214377
+    second: core_ring_bg_19
+  - first:
+      213: 2387883044118482571
+    second: core_ring_bg_20
+  - first:
+      213: 4148273273986629761
+    second: core_ring_bg_21
+  - first:
+      213: 3767312269660786655
+    second: core_ring_bg_22
+  - first:
+      213: -3278041910074065108
+    second: core_ring_bg_23
+  - first:
+      213: -7368177618988627820
+    second: core_ring_bg_24
+  - first:
+      213: 1725641462247653119
+    second: core_ring_bg_25
+  - first:
+      213: 5991917194878086670
+    second: core_ring_bg_26
+  - first:
+      213: -6505971825940145630
+    second: core_ring_bg_27
+  - first:
+      213: -3747679551919442600
+    second: core_ring_bg_28
+  - first:
+      213: -4437625371765991481
+    second: core_ring_bg_29
+  - first:
+      213: -660990711173724691
+    second: core_ring_bg_30
+  - first:
+      213: -3258521916144799101
+    second: core_ring_bg_31
+  - first:
+      213: 8087062825975551794
+    second: core_ring_bg_32
+  - first:
+      213: 4775557104470870462
+    second: core_ring_bg_33
+  - first:
+      213: -1745418621345985132
+    second: core_ring_bg_34
+  - first:
+      213: -4032001023872687517
+    second: core_ring_bg_35
+  - first:
+      213: 5944645289373669117
+    second: core_ring_bg_36
+  - first:
+      213: -7820307050415279807
+    second: core_ring_bg_37
+  - first:
+      213: 2306733440680122215
+    second: core_ring_bg_38
+  - first:
+      213: 2410387670543956849
+    second: core_ring_bg_39
+  - first:
+      213: -3322546432239758283
+    second: core_ring_bg_40
+  - first:
+      213: 7481948952565682918
+    second: core_ring_bg_41
+  - first:
+      213: -2803143511367953569
+    second: core_ring_bg_42
+  - first:
+      213: -5885201850226063159
+    second: core_ring_bg_43
+  - first:
+      213: 3709866508044908963
+    second: core_ring_bg_44
+  - first:
+      213: -719647806151080202
+    second: core_ring_bg_45
+  - first:
+      213: -355629261964761969
+    second: core_ring_bg_46
+  - first:
+      213: 6352208185169021120
+    second: core_ring_bg_47
+  - first:
+      213: 5818281999545065453
+    second: core_ring_bg_48
+  - first:
+      213: 10768180624013807
+    second: core_ring_bg_49
+  - first:
+      213: -3157035508679933491
+    second: core_ring_bg_50
+  - first:
+      213: 7816010057693962191
+    second: core_ring_bg_51
+  - first:
+      213: -1637628138540940572
+    second: core_ring_bg_52
+  - first:
+      213: 8602133748167008103
+    second: core_ring_bg_53
+  - first:
+      213: -5267503186867339701
+    second: core_ring_bg_54
+  - first:
+      213: -7237758417693175396
+    second: core_ring_bg_55
+  - first:
+      213: 5913181386859274977
+    second: core_ring_bg_56
+  - first:
+      213: 6282057084987056205
+    second: core_ring_bg_57
+  - first:
+      213: -1947164664420590983
+    second: core_ring_bg_58
+  - first:
+      213: -528317008230889383
+    second: core_ring_bg_59
+  - first:
+      213: 6545745686602785399
+    second: core_ring_bg_60
+  - first:
+      213: -8655491191408796892
+    second: core_ring_bg_61
+  - first:
+      213: 8470186998855724197
+    second: core_ring_bg_62
+  - first:
+      213: 1066979494461966165
+    second: core_ring_bg_63
+  - first:
+      213: 2221783177813387040
+    second: core_ring_bg_64
+  - first:
+      213: -6803098753051773214
+    second: core_ring_bg_65
+  - first:
+      213: 6019247966821176354
+    second: core_ring_bg_66
+  - first:
+      213: 5410500715148739004
+    second: core_ring_bg_67
+  - first:
+      213: 6573386159053280747
+    second: core_ring_bg_68
+  - first:
+      213: -8417544235048350337
+    second: core_ring_bg_69
+  - first:
+      213: -1614152237955044347
+    second: core_ring_bg_70
+  - first:
+      213: 5208794103373818307
+    second: core_ring_bg_71
+  - first:
+      213: -1988500942896089522
+    second: core_ring_bg_72
+  - first:
+      213: 7179085134585994307
+    second: core_ring_bg_73
+  - first:
+      213: -6316937753191376778
+    second: core_ring_bg_74
+  - first:
+      213: -4224065607432080251
+    second: core_ring_bg_75
+  - first:
+      213: 7008004404883028335
+    second: core_ring_bg_76
+  - first:
+      213: 9177364580173854401
+    second: core_ring_bg_77
+  - first:
+      213: 5480468110401203866
+    second: core_ring_bg_78
+  - first:
+      213: 4239411559014030350
+    second: core_ring_bg_79
+  - first:
+      213: 53836888325510107
+    second: core_ring_bg_80
+  - first:
+      213: 2828929415424558523
+    second: core_ring_bg_81
+  - first:
+      213: -8801435393843545827
+    second: core_ring_bg_82
+  - first:
+      213: -2481338921839306267
+    second: core_ring_bg_83
+  - first:
+      213: 6968934453164024195
+    second: core_ring_bg_84
+  - first:
+      213: 5069891773811839536
+    second: core_ring_bg_85
+  - first:
+      213: -7857362682276793307
+    second: core_ring_bg_86
+  - first:
+      213: 4494729349252809415
+    second: core_ring_bg_87
+  - first:
+      213: -6221276751588176057
+    second: core_ring_bg_88
+  - first:
+      213: -3977911384568389676
+    second: core_ring_bg_89
+  - first:
+      213: 6751199670155035905
+    second: core_ring_bg_90
+  - first:
+      213: 4212975520011968600
+    second: core_ring_bg_91
+  - first:
+      213: -164975479386935935
+    second: core_ring_bg_92
+  - first:
+      213: -5589738835335399433
+    second: core_ring_bg_93
+  - first:
+      213: 7872131817556493720
+    second: core_ring_bg_94
+  - first:
+      213: -3587384944982482359
+    second: core_ring_bg_95
+  - first:
+      213: -8903597498140375290
+    second: core_ring_bg_96
+  - first:
+      213: -6640180093207666145
+    second: core_ring_bg_97
+  - first:
+      213: -7204579740650587660
+    second: core_ring_bg_98
+  - first:
+      213: -8658710848217917337
+    second: core_ring_bg_99
+  - first:
+      213: 2917214172606881894
+    second: core_ring_bg_100
+  - first:
+      213: 3175322944401943267
+    second: core_ring_bg_101
+  - first:
+      213: -1875145879293307241
+    second: core_ring_bg_102
+  - first:
+      213: 2279016007516698951
+    second: core_ring_bg_103
+  - first:
+      213: -6076866259786961136
+    second: core_ring_bg_104
+  - first:
+      213: -7999920300483524009
+    second: core_ring_bg_105
+  - first:
+      213: -3867414193128847827
+    second: core_ring_bg_106
+  - first:
+      213: -1384668389289485931
+    second: core_ring_bg_107
+  - first:
+      213: -6170675812295197727
+    second: core_ring_bg_108
+  - first:
+      213: 9130520800460838975
+    second: core_ring_bg_109
+  - first:
+      213: -3511918062523194266
+    second: core_ring_bg_110
+  - first:
+      213: -4191634433424713581
+    second: core_ring_bg_111
+  - first:
+      213: -3321174408573369375
+    second: core_ring_bg_112
+  - first:
+      213: 8349841141901362513
+    second: core_ring_bg_113
+  - first:
+      213: 4290890654814827606
+    second: core_ring_bg_114
+  - first:
+      213: -5693888080183530449
+    second: core_ring_bg_115
+  - first:
+      213: -2744041643400968567
+    second: core_ring_bg_116
+  - first:
+      213: -6585753291212165903
+    second: core_ring_bg_117
+  - first:
+      213: -7731516120591319637
+    second: core_ring_bg_118
+  - first:
+      213: 6364793991529254420
+    second: core_ring_bg_119
+  - first:
+      213: 5505386856157392288
+    second: core_ring_bg_120
+  - first:
+      213: 8835955207995844213
+    second: core_ring_bg_121
+  - first:
+      213: -2436027477678012219
+    second: core_ring_bg_122
+  - first:
+      213: -5863311632585635183
+    second: core_ring_bg_123
+  - first:
+      213: -2133261955403857546
+    second: core_ring_bg_124
+  - first:
+      213: -1200059064909780927
+    second: core_ring_bg_125
+  - first:
+      213: -7241283850644565521
+    second: core_ring_bg_126
+  - first:
+      213: -4583759992553170234
+    second: core_ring_bg_127
+  - first:
+      213: 3719777279776819906
+    second: core_ring_bg_128
+  - first:
+      213: -1220513094618138516
+    second: core_ring_bg_129
+  - first:
+      213: -4655560232312623192
+    second: core_ring_bg_130
+  - first:
+      213: -5802829648018532651
+    second: core_ring_bg_131
+  - first:
+      213: 1172943219176785820
+    second: core_ring_bg_132
+  - first:
+      213: 7803429288986439054
+    second: core_ring_bg_133
+  - first:
+      213: 7617687757842760320
+    second: core_ring_bg_134
+  - first:
+      213: 2028843742023138513
+    second: core_ring_bg_135
+  - first:
+      213: 125691969569943252
+    second: core_ring_bg_136
+  - first:
+      213: 137963167313477937
+    second: core_ring_bg_137
+  - first:
+      213: -3859983067235134464
+    second: core_ring_bg_138
+  - first:
+      213: -4661234284377455005
+    second: core_ring_bg_139
+  - first:
+      213: -5091184060636211252
+    second: core_ring_bg_140
+  - first:
+      213: 8513454289518140691
+    second: core_ring_bg_141
+  - first:
+      213: 7053908352451430803
+    second: core_ring_bg_142
+  - first:
+      213: 8548415768262172218
+    second: core_ring_bg_143
+  - first:
+      213: -3962041514646026186
+    second: core_ring_bg_144
+  - first:
+      213: 3368956824885444544
+    second: core_ring_bg_145
+  - first:
+      213: -4672577455713535918
+    second: core_ring_bg_146
+  - first:
+      213: 156559330500093571
+    second: core_ring_bg_147
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: core_ring_bg_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5230a74d6c4b7eb80800000000000000
+      internalID: -8365519016756116699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1001
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f2cba3620e1e730800000000000000
+      internalID: 4026745996644724501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_2
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 992
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356babf9255068e10800000000000000
+      internalID: 2199451320442336851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_3
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 988
+        width: 62
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abf91aaa78267770800000000000000
+      internalID: 8608112245070232482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1003
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa636cf8df7cdb1e0800000000000000
+      internalID: -2180366752724666710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_5
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1016
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67122fc18c109a5b0800000000000000
+      internalID: -5356748322789777034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1019
+        width: 71
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e68a0f8af72c6590800000000000000
+      internalID: -7679719307478399259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_7
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1018
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a444cc000395be220800000000000000
+      internalID: 2516202879523243082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_8
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1017
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22d638ee2ce8fb20800000000000000
+      internalID: 3168542024063701550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_9
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 1016
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508255195dc367920800000000000000
+      internalID: 2987642290770880517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_10
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1018
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0f80342ad0cb9a0800000000000000
+      internalID: -6216078395117604611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_11
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 1011
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96479fa27fc9db400800000000000000
+      internalID: 341601732141872233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_12
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1018
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc848b7625900300800000000000000
+      internalID: 216336774627364025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_13
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1015
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d23a697c5f5cd30800000000000000
+      internalID: 4451234044300176676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_14
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 1017
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d9a58c98ff668e0800000000000000
+      internalID: -1700390842048799473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_15
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1002
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd6f35ad47a07ca0800000000000000
+      internalID: -6021128749867635210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_16
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 984
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e84f6a2720a0fc0800000000000000
+      internalID: -3528004666640789999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_17
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1017
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181a13bf2cfb9b300800000000000000
+      internalID: 268456496964149633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_18
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1009
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad0d84323f6c0cb0800000000000000
+      internalID: -4896416433437864538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_19
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1008
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924dcab95e48a6370800000000000000
+      internalID: 8316605783587214377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_20
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 1005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e4cd12af6732120800000000000000
+      internalID: 2387883044118482571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_21
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1008
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180483f6090a19930800000000000000
+      internalID: 4148273273986629761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_22
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1005
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf0a179c8e284430800000000000000
+      internalID: 3767312269660786655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 898
+        width: 52
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f3137204e0282d0800000000000000
+      internalID: -3278041910074065108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_24
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 998
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498033a6e79feb990800000000000000
+      internalID: -7368177618988627820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_25
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 992
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffef4fe54c5b2f710800000000000000
+      internalID: 1725641462247653119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_26
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 997
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e634431f0972350800000000000000
+      internalID: 5991917194878086670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_27
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 990
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a532c281526b5a0800000000000000
+      internalID: -6505971825940145630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_28
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 991
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855b8d7bd419dfbc0800000000000000
+      internalID: -3747679551919442600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_29
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 996
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c790a56c336a62c0800000000000000
+      internalID: -4437625371765991481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_30
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 996
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de548a44370b3d6f0800000000000000
+      internalID: -660990711173724691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_31
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 999
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3823d57e49767c2d0800000000000000
+      internalID: -3258521916144799101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_32
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 996
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2371a8a0bc40b3070800000000000000
+      internalID: 8087062825975551794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_33
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 998
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9449072ef264240800000000000000
+      internalID: 4775557104470870462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_34
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 959
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d0252f20707c7e0800000000000000
+      internalID: -1745418621345985132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_35
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 985
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362ae066e647b08c0800000000000000
+      internalID: -4032001023872687517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_36
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 984
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df611d4056f9f7250800000000000000
+      internalID: 5944645289373669117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_37
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 984
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141b381eb20b87390800000000000000
+      internalID: -7820307050415279807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_38
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 990
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767d04bb7d9230020800000000000000
+      internalID: 2306733440680122215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_39
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 965
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bf0c9c0da637120800000000000000
+      internalID: 2410387670543956849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_40
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 982
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5349b9c9f91f3e1d0800000000000000
+      internalID: -3322546432239758283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_41
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 982
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e298496ee835d760800000000000000
+      internalID: 7481948952565682918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_42
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 960
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53d87ef3db3919d0800000000000000
+      internalID: -2803143511367953569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_43
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 957
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8cdcd2910935ea0800000000000000
+      internalID: -5885201850226063159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_44
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 950
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9b220fee71c7330800000000000000
+      internalID: 3709866508044908963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_45
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 962
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6c9f6122c4306f0800000000000000
+      internalID: -719647806151080202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_46
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 970
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f842bd8021d801bf0800000000000000
+      internalID: -355629261964761969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_47
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 962
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8045060b3972850800000000000000
+      internalID: 6352208185169021120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_48
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 918
+        width: 21
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defdee9e6a0beb050800000000000000
+      internalID: 5818281999545065453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_49
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 958
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9b8fc6a91462000800000000000000
+      internalID: 10768180624013807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_50
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 944
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc186d97ee4ff24d0800000000000000
+      internalID: -3157035508679933491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_51
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 949
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf9ab98cbb087c60800000000000000
+      internalID: 7816010057693962191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_52
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 942
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2451072e9f549e0800000000000000
+      internalID: -1637628138540940572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_53
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 940
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fd4e1611be06770800000000000000
+      internalID: 8602133748167008103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_54
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 934
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4eb88d82c116e6b0800000000000000
+      internalID: -5267503186867339701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_55
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 938
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c911e4ff0115e8b90800000000000000
+      internalID: -7237758417693175396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_56
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 926
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2e2385427df0250800000000000000
+      internalID: 5913181386859274977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_57
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 933
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40216192a95e2750800000000000000
+      internalID: 6282057084987056205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_58
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 923
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a9402ed084af4e0800000000000000
+      internalID: -1947164664420590983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_59
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 929
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958c99bea7a0ba8f0800000000000000
+      internalID: -528317008230889383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7722108650927da50800000000000000
+      internalID: 6545745686602785399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 893
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b5e83ce9481e780800000000000000
+      internalID: -8655491191408796892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 814
+        width: 32
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac6defc2362c8570800000000000000
+      internalID: 8470186998855724197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 883
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5570806723caece00800000000000000
+      internalID: 1066979494461966165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 871
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0276189570c55de10800000000000000
+      internalID: 2221783177813387040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_65
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 892
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6327c7ab98691a0800000000000000
+      internalID: -6803098753051773214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_66
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 904
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2245e5d622aa88350800000000000000
+      internalID: 6019247966821176354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_67
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 907
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1007ffbb5f51b40800000000000000
+      internalID: 5410500715148739004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_68
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 843
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be517d562eb593b50800000000000000
+      internalID: 6573386159053280747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_69
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 907
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d4ec4cd10ee2b80800000000000000
+      internalID: -8417544235048350337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_70
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 896
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ca94b77116999e0800000000000000
+      internalID: -1614152237955044347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_71
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 901
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9eebfb3aa594840800000000000000
+      internalID: 5208794103373818307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_72
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 859
+        width: 20
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46362f8dec6764e0800000000000000
+      internalID: -1988500942896089522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_73
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c194bb4eb31a360800000000000000
+      internalID: 7179085134585994307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_74
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 93
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67816c0059ab558a0800000000000000
+      internalID: -6316937753191376778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_75
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 99
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584f019c5ba1165c0800000000000000
+      internalID: -4224065607432080251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_76
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 83
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69fc6150ee614160800000000000000
+      internalID: 7008004404883028335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_77
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 90
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6b38f367c8c5f70800000000000000
+      internalID: 9177364580173854401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_78
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 87
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ee15ba5b88e0c40800000000000000
+      internalID: 5480468110401203866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_79
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 77
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c57bff95a65da30800000000000000
+      internalID: 4239411559014030350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_80
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 64
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3547c5d544fb000800000000000000
+      internalID: 53836888325510107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_81
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 75
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5c805a050624720800000000000000
+      internalID: 2828929415424558523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_82
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 74
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19b76c24250bd580800000000000000
+      internalID: -8801435393843545827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_83
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 73
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9da64b563809dd0800000000000000
+      internalID: -2481338921839306267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_84
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381a2df46f0a6b060800000000000000
+      internalID: 6968934453164024195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_85
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032dab3f4bfdb5640800000000000000
+      internalID: 5069891773811839536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 94
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5243b73454a05f290800000000000000
+      internalID: -7857362682276793307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_87
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 68
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c28cbf678c706e30800000000000000
+      internalID: 4494729349252809415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_88
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fc03491c599a9a0800000000000000
+      internalID: -6221276751588176057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_89
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 61
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df91deebae9bc8c0800000000000000
+      internalID: -3977911384568389676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_90
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1054353a45411bd50800000000000000
+      internalID: 6751199670155035905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_91
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 44
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850eab50aee777a30800000000000000
+      internalID: 4212975520011968600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_92
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ded72fca3e5bdf0800000000000000
+      internalID: -164975479386935935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_93
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 61
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7b0ac15224d62b0800000000000000
+      internalID: -5589738835335399433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_94
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 53
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89541820e2e6f3d60800000000000000
+      internalID: 7872131817556493720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_95
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 34
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9422cb9366c073ec0800000000000000
+      internalID: -3587384944982482359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_96
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 46
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607494caf31107480800000000000000
+      internalID: -8903597498140375290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_97
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 45
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12acbbe26759d3a0800000000000000
+      internalID: -6640180093207666145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_98
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 43
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9bb8ab5e0340c90800000000000000
+      internalID: -7204579740650587660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_99
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 20
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768562ffb5416d780800000000000000
+      internalID: -8658710848217917337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_100
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 48
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660e7fb75d60c7820800000000000000
+      internalID: 2917214172606881894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_101
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 50
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaa934f463011c20800000000000000
+      internalID: 3175322944401943267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_102
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 46
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7965faaf1c42af5e0800000000000000
+      internalID: -1875145879293307241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_103
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 45
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749367debf0b0af10800000000000000
+      internalID: 2279016007516698951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_104
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 27
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f67d55552aaaba0800000000000000
+      internalID: -6076866259786961136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_105
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 31
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a4e324fd29af090800000000000000
+      internalID: -7999920300483524009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_106
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 32
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d264043284f245ac0800000000000000
+      internalID: -3867414193128847827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_107
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 30
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59910bcaf6ba8cce0800000000000000
+      internalID: -1384668389289485931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_108
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 16
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebbc08da0b5d5aa0800000000000000
+      internalID: -6170675812295197727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_109
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 30
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3898cdda4026be70800000000000000
+      internalID: 9130520800460838975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_110
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664e60b0129234fc0800000000000000
+      internalID: -3511918062523194266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_111
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 36
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3989c67e0b254d5c0800000000000000
+      internalID: -4191634433424713581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_112
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 29
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3cdd3c871d8e1d0800000000000000
+      internalID: -3321174408573369375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_113
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 35
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15509f9774890e370800000000000000
+      internalID: 8349841141901362513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_114
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 35
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654f742015e4c8b30800000000000000
+      internalID: 4290890654814827606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_115
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 31
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c64d565fe3bf0b0800000000000000
+      internalID: -5693888080183530449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_116
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986c434f9a43be9d0800000000000000
+      internalID: -2744041643400968567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_117
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 29
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc60f24644ba94a0800000000000000
+      internalID: -6585753291212165903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_118
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 22
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badb2f83d0324b490800000000000000
+      internalID: -7731516120591319637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_119
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 22
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e44a5c96a445850800000000000000
+      internalID: 6364793991529254420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_120
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adad584d20176c40800000000000000
+      internalID: 5505386856157392288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_121
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 14
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576eadf527e9f9a70800000000000000
+      internalID: 8835955207995844213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_122
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 20
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c849e96aed713ed0800000000000000
+      internalID: -2436027477678012219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_123
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 0
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a4154a22551aea0800000000000000
+      internalID: -5863311632585635183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_124
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 28
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6714c47dd812562e0800000000000000
+      internalID: -2133261955403857546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_125
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 22
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148a09e73a8885fe0800000000000000
+      internalID: -1200059064909780927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_126
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 2
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1de8c24bac18b90800000000000000
+      internalID: -7241283850644565521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_127
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 4
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca983492963360c0800000000000000
+      internalID: -4583759992553170234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_128
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 13
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca8aac4abd4f9330800000000000000
+      internalID: 3719777279776819906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_129
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 2
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68b2979ecddf0fe0800000000000000
+      internalID: -1220513094618138516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_130
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 14
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af229a82a0246fb0800000000000000
+      internalID: -4655560232312623192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_131
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 9
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d610c90e25387fa0800000000000000
+      internalID: -5802829648018532651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_132
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 19
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c974cb0b4a1274010800000000000000
+      internalID: 1172943219176785820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_133
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d6aef08995b4c60800000000000000
+      internalID: 7803429288986439054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_134
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 4
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0824f00d7a677b960800000000000000
+      internalID: 7617687757842760320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_135
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 12
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc301452a6e72c10800000000000000
+      internalID: 2028843742023138513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_136
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 14
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dee55d2e2c8eb100800000000000000
+      internalID: 125691969569943252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_137
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131cecb05c42ae100800000000000000
+      internalID: 137963167313477937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_138
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 2
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0045d66f9d59e6ac0800000000000000
+      internalID: -3859983067235134464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_139
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 10
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3664fc85d18ff4fb0800000000000000
+      internalID: -4661234284377455005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_140
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7d5a3321b7859b0800000000000000
+      internalID: -5091184060636211252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_141
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d1142f19dd52670800000000000000
+      internalID: 8513454289518140691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_142
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 3
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399470af54484e160800000000000000
+      internalID: 7053908352451430803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_143
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e5d9b89d212a670800000000000000
+      internalID: 8548415768262172218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_144
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 0
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6384c26fb300409c0800000000000000
+      internalID: -3962041514646026186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_145
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 0
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfbceaf160f0ce20800000000000000
+      internalID: 3368956824885444544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_146
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25832b67f8ba72fb0800000000000000
+      internalID: -4672577455713535918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: core_ring_bg_147
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 0
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3862bb0b1e53c2200800000000000000
+      internalID: 156559330500093571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      core_ring_bg_0: -8365519016756116699
+      core_ring_bg_1: 4026745996644724501
+      core_ring_bg_10: -6216078395117604611
+      core_ring_bg_100: 2917214172606881894
+      core_ring_bg_101: 3175322944401943267
+      core_ring_bg_102: -1875145879293307241
+      core_ring_bg_103: 2279016007516698951
+      core_ring_bg_104: -6076866259786961136
+      core_ring_bg_105: -7999920300483524009
+      core_ring_bg_106: -3867414193128847827
+      core_ring_bg_107: -1384668389289485931
+      core_ring_bg_108: -6170675812295197727
+      core_ring_bg_109: 9130520800460838975
+      core_ring_bg_11: 341601732141872233
+      core_ring_bg_110: -3511918062523194266
+      core_ring_bg_111: -4191634433424713581
+      core_ring_bg_112: -3321174408573369375
+      core_ring_bg_113: 8349841141901362513
+      core_ring_bg_114: 4290890654814827606
+      core_ring_bg_115: -5693888080183530449
+      core_ring_bg_116: -2744041643400968567
+      core_ring_bg_117: -6585753291212165903
+      core_ring_bg_118: -7731516120591319637
+      core_ring_bg_119: 6364793991529254420
+      core_ring_bg_12: 216336774627364025
+      core_ring_bg_120: 5505386856157392288
+      core_ring_bg_121: 8835955207995844213
+      core_ring_bg_122: -2436027477678012219
+      core_ring_bg_123: -5863311632585635183
+      core_ring_bg_124: -2133261955403857546
+      core_ring_bg_125: -1200059064909780927
+      core_ring_bg_126: -7241283850644565521
+      core_ring_bg_127: -4583759992553170234
+      core_ring_bg_128: 3719777279776819906
+      core_ring_bg_129: -1220513094618138516
+      core_ring_bg_13: 4451234044300176676
+      core_ring_bg_130: -4655560232312623192
+      core_ring_bg_131: -5802829648018532651
+      core_ring_bg_132: 1172943219176785820
+      core_ring_bg_133: 7803429288986439054
+      core_ring_bg_134: 7617687757842760320
+      core_ring_bg_135: 2028843742023138513
+      core_ring_bg_136: 125691969569943252
+      core_ring_bg_137: 137963167313477937
+      core_ring_bg_138: -3859983067235134464
+      core_ring_bg_139: -4661234284377455005
+      core_ring_bg_14: -1700390842048799473
+      core_ring_bg_140: -5091184060636211252
+      core_ring_bg_141: 8513454289518140691
+      core_ring_bg_142: 7053908352451430803
+      core_ring_bg_143: 8548415768262172218
+      core_ring_bg_144: -3962041514646026186
+      core_ring_bg_145: 3368956824885444544
+      core_ring_bg_146: -4672577455713535918
+      core_ring_bg_147: 156559330500093571
+      core_ring_bg_15: -6021128749867635210
+      core_ring_bg_16: -3528004666640789999
+      core_ring_bg_17: 268456496964149633
+      core_ring_bg_18: -4896416433437864538
+      core_ring_bg_19: 8316605783587214377
+      core_ring_bg_2: 2199451320442336851
+      core_ring_bg_20: 2387883044118482571
+      core_ring_bg_21: 4148273273986629761
+      core_ring_bg_22: 3767312269660786655
+      core_ring_bg_23: -3278041910074065108
+      core_ring_bg_24: -7368177618988627820
+      core_ring_bg_25: 1725641462247653119
+      core_ring_bg_26: 5991917194878086670
+      core_ring_bg_27: -6505971825940145630
+      core_ring_bg_28: -3747679551919442600
+      core_ring_bg_29: -4437625371765991481
+      core_ring_bg_3: 8608112245070232482
+      core_ring_bg_30: -660990711173724691
+      core_ring_bg_31: -3258521916144799101
+      core_ring_bg_32: 8087062825975551794
+      core_ring_bg_33: 4775557104470870462
+      core_ring_bg_34: -1745418621345985132
+      core_ring_bg_35: -4032001023872687517
+      core_ring_bg_36: 5944645289373669117
+      core_ring_bg_37: -7820307050415279807
+      core_ring_bg_38: 2306733440680122215
+      core_ring_bg_39: 2410387670543956849
+      core_ring_bg_4: -2180366752724666710
+      core_ring_bg_40: -3322546432239758283
+      core_ring_bg_41: 7481948952565682918
+      core_ring_bg_42: -2803143511367953569
+      core_ring_bg_43: -5885201850226063159
+      core_ring_bg_44: 3709866508044908963
+      core_ring_bg_45: -719647806151080202
+      core_ring_bg_46: -355629261964761969
+      core_ring_bg_47: 6352208185169021120
+      core_ring_bg_48: 5818281999545065453
+      core_ring_bg_49: 10768180624013807
+      core_ring_bg_5: -5356748322789777034
+      core_ring_bg_50: -3157035508679933491
+      core_ring_bg_51: 7816010057693962191
+      core_ring_bg_52: -1637628138540940572
+      core_ring_bg_53: 8602133748167008103
+      core_ring_bg_54: -5267503186867339701
+      core_ring_bg_55: -7237758417693175396
+      core_ring_bg_56: 5913181386859274977
+      core_ring_bg_57: 6282057084987056205
+      core_ring_bg_58: -1947164664420590983
+      core_ring_bg_59: -528317008230889383
+      core_ring_bg_6: -7679719307478399259
+      core_ring_bg_60: 6545745686602785399
+      core_ring_bg_61: -8655491191408796892
+      core_ring_bg_62: 8470186998855724197
+      core_ring_bg_63: 1066979494461966165
+      core_ring_bg_64: 2221783177813387040
+      core_ring_bg_65: -6803098753051773214
+      core_ring_bg_66: 6019247966821176354
+      core_ring_bg_67: 5410500715148739004
+      core_ring_bg_68: 6573386159053280747
+      core_ring_bg_69: -8417544235048350337
+      core_ring_bg_7: 2516202879523243082
+      core_ring_bg_70: -1614152237955044347
+      core_ring_bg_71: 5208794103373818307
+      core_ring_bg_72: -1988500942896089522
+      core_ring_bg_73: 7179085134585994307
+      core_ring_bg_74: -6316937753191376778
+      core_ring_bg_75: -4224065607432080251
+      core_ring_bg_76: 7008004404883028335
+      core_ring_bg_77: 9177364580173854401
+      core_ring_bg_78: 5480468110401203866
+      core_ring_bg_79: 4239411559014030350
+      core_ring_bg_8: 3168542024063701550
+      core_ring_bg_80: 53836888325510107
+      core_ring_bg_81: 2828929415424558523
+      core_ring_bg_82: -8801435393843545827
+      core_ring_bg_83: -2481338921839306267
+      core_ring_bg_84: 6968934453164024195
+      core_ring_bg_85: 5069891773811839536
+      core_ring_bg_86: -7857362682276793307
+      core_ring_bg_87: 4494729349252809415
+      core_ring_bg_88: -6221276751588176057
+      core_ring_bg_89: -3977911384568389676
+      core_ring_bg_9: 2987642290770880517
+      core_ring_bg_90: 6751199670155035905
+      core_ring_bg_91: 4212975520011968600
+      core_ring_bg_92: -164975479386935935
+      core_ring_bg_93: -5589738835335399433
+      core_ring_bg_94: 7872131817556493720
+      core_ring_bg_95: -3587384944982482359
+      core_ring_bg_96: -8903597498140375290
+      core_ring_bg_97: -6640180093207666145
+      core_ring_bg_98: -7204579740650587660
+      core_ring_bg_99: -8658710848217917337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

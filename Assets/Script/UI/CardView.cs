@@ -1,0 +1,127 @@
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.EventSystems;
+
+public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
+{
+    [Header("Textos y Fondo")]
+    public Text nameText;
+    public Text costText;
+    public Image backgroundImage;
+
+    // --- NUEVO: Arte de Carta y Tinte por Facción ---
+    [Header("Arte de Carta")]
+    [SerializeField] private Image frameImage;       // Marco base (sprite compartido)
+    [SerializeField] private Image factionTint;      // Capa de tinte (opcional)
+    [SerializeField] private Color colorRojo = new Color(0.6f, 0f, 0f);
+    [SerializeField] private Color colorAzul = new Color(0f, 0.2f, 0.6f);
+    [SerializeField] private Color colorBlanco = new Color(0.9f, 0.9f, 0.9f);
+    [SerializeField] private Color colorVerde = new Color(0f, 0.4f, 0.2f);
+    // ------------------------------------------------
+
+    private CardInstance cardInstance;
+    private Transform originalParent;
+    private CanvasGroup canvasGroup;
+    private bool isPlayed = false;
+
+    public void Setup(CardInstance instance)
+    {
+        cardInstance = instance;
+        nameText.text = instance.Data.cardName;
+        costText.text = instance.Data.manaCost.ToString();
+        
+        canvasGroup = GetComponent<CanvasGroup>();
+        if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
+
+        // Aplicar color de facción al marco/tinte
+        ApplyFactionColor(instance.Data.faction);
+
+        if (GameManager.Instance != null)
+        {
+            GameManager.Instance.OnManaChanged += UpdateVisualState;
+            UpdateVisualState(GameManager.Instance.Player1.PlayerID);
+        }
+    }
+
+    private void ApplyFactionColor(Faction faction)
+    {
+        Color c = Color.white;
+        switch (faction)
+        {
+            case Faction.Red_Ash:       c = colorRojo; break;
+            case Faction.Blue_Ethereal: c = colorAzul; break;
+            case Faction.White_Order:   c = colorBlanco; break;
+            case Faction.Green_Weavers: c = colorVerde; break;
+            default:                    c = Color.gray; break;
+        }
+        if (factionTint != null) factionTint.color = c;
+        if (frameImage != null) frameImage.color = c;
+    }
+
+    private void OnDestroy()
+    {
+        if (GameManager.Instance != null)
+            GameManager.Instance.OnManaChanged -= UpdateVisualState;
+    }
+
+    private void UpdateVisualState(int playerId)
+    {
+        if (playerId != 1 || cardInstance == null) return;
+        var player = GameManager.Instance.Player1;
+        bool canAfford = player.CurrentMana >= cardInstance.Data.manaCost;
+        
+        backgroundImage.color = canAfford ? Color.white : new Color(0.4f, 0.4f, 0.4f);
+        costText.color = canAfford ? Color.cyan : Color.red;
+    }
+
+    public void OnBeginDrag(PointerEventData eventData)
+    {
+        if (cardInstance == null || GameManager.Instance == null) return;
+
+        if (GameManager.Instance.Player1.CurrentMana < cardInstance.Data.manaCost)
+        {
+            Debug.Log("[Feedback] Sin maná suficiente");
+            return;
+        }
+        if (cardInstance.Data.cardType == CardType.Unit && GameManager.Instance.Player1.HasPlayedUnitThisTurn)
+        {
+            Debug.Log("[Feedback] Ya jugaste una unidad este turno");
+            return;
+        }
+
+        originalParent = transform.parent;
+        Vector2 originalSize = GetComponent<RectTransform>().sizeDelta;
+        transform.SetParent(transform.root);
+        GetComponent<RectTransform>().sizeDelta = originalSize;
+        if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
+        canvasGroup.blocksRaycasts = false;
+    }
+
+    public void OnDrag(PointerEventData eventData)
+    {
+        transform.position = eventData.position;
+    }
+
+    public void OnEndDrag(PointerEventData eventData)
+    {
+        if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
+        if (!isPlayed)
+        {
+            transform.SetParent(originalParent);
+            GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
+        }
+    }
+
+    public bool TryPlayToBoard()
+    {
+        if (cardInstance == null || GameManager.Instance == null) return false;
+        bool success = GameManager.Instance.PlayCardToBoard(1, cardInstance);
+        if (success) isPlayed = true;
+        return success;
+    }
+
+    public bool IsSpell()
+    {
+        return cardInstance != null && cardInstance.Data.cardType == CardType.Spell;
+    }
+}
