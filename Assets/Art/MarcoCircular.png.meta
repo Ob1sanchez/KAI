@@ -1,0 +1,1718 @@
+fileFormatVersion: 2
+guid: b8d539e574f0fcc44be5554ebbe57669
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8756856553179643389
+    second: MarcoCircular_0
+  - first:
+      213: -2252869248956073747
+    second: MarcoCircular_1
+  - first:
+      213: 5439120001941360881
+    second: MarcoCircular_2
+  - first:
+      213: -1550663968481871086
+    second: MarcoCircular_3
+  - first:
+      213: -7140422066421245477
+    second: MarcoCircular_4
+  - first:
+      213: 9076294983990136589
+    second: MarcoCircular_5
+  - first:
+      213: 9141453938818981851
+    second: MarcoCircular_6
+  - first:
+      213: 6306118487648176328
+    second: MarcoCircular_7
+  - first:
+      213: 1193872141623019933
+    second: MarcoCircular_8
+  - first:
+      213: -62956489677574556
+    second: MarcoCircular_9
+  - first:
+      213: -6924435732653646712
+    second: MarcoCircular_10
+  - first:
+      213: 7949165976698600081
+    second: MarcoCircular_11
+  - first:
+      213: -7569643735649172335
+    second: MarcoCircular_12
+  - first:
+      213: -5179441996455516831
+    second: MarcoCircular_13
+  - first:
+      213: 2968042013396636478
+    second: MarcoCircular_14
+  - first:
+      213: 6212145013043434580
+    second: MarcoCircular_15
+  - first:
+      213: 456279833896643501
+    second: MarcoCircular_16
+  - first:
+      213: -8863278715521442074
+    second: MarcoCircular_17
+  - first:
+      213: -4922748431642551393
+    second: MarcoCircular_18
+  - first:
+      213: -5793245987544002349
+    second: MarcoCircular_19
+  - first:
+      213: -7253383933226778859
+    second: MarcoCircular_20
+  - first:
+      213: -7220227628135648790
+    second: MarcoCircular_21
+  - first:
+      213: 3086457675093619458
+    second: MarcoCircular_22
+  - first:
+      213: 8786580795869311173
+    second: MarcoCircular_23
+  - first:
+      213: -8900834182949983233
+    second: MarcoCircular_24
+  - first:
+      213: -4987598473578504473
+    second: MarcoCircular_25
+  - first:
+      213: 6575223685720710476
+    second: MarcoCircular_26
+  - first:
+      213: -3578034372211643318
+    second: MarcoCircular_27
+  - first:
+      213: 7459744776437342605
+    second: MarcoCircular_28
+  - first:
+      213: 8652012176588285103
+    second: MarcoCircular_29
+  - first:
+      213: -4233237950543833389
+    second: MarcoCircular_30
+  - first:
+      213: -3560498940636493502
+    second: MarcoCircular_31
+  - first:
+      213: 1383291910956967363
+    second: MarcoCircular_32
+  - first:
+      213: -8813443421333750135
+    second: MarcoCircular_33
+  - first:
+      213: 9077913085821809129
+    second: MarcoCircular_34
+  - first:
+      213: 524532639440561710
+    second: MarcoCircular_35
+  - first:
+      213: -8090959121015663638
+    second: MarcoCircular_36
+  - first:
+      213: -5539529048773192112
+    second: MarcoCircular_37
+  - first:
+      213: 3176196063103131741
+    second: MarcoCircular_38
+  - first:
+      213: -3567080441752830106
+    second: MarcoCircular_39
+  - first:
+      213: 609730620847417959
+    second: MarcoCircular_40
+  - first:
+      213: 969082472445538434
+    second: MarcoCircular_41
+  - first:
+      213: -3680998046102762183
+    second: MarcoCircular_42
+  - first:
+      213: -4104090097602533583
+    second: MarcoCircular_43
+  - first:
+      213: -5584611167595648646
+    second: MarcoCircular_44
+  - first:
+      213: 6618030676791786151
+    second: MarcoCircular_45
+  - first:
+      213: -2996554979531171521
+    second: MarcoCircular_46
+  - first:
+      213: -9073295690272490305
+    second: MarcoCircular_47
+  - first:
+      213: -9187806564452433672
+    second: MarcoCircular_48
+  - first:
+      213: -5118768577900397726
+    second: MarcoCircular_49
+  - first:
+      213: -9154748779470839018
+    second: MarcoCircular_50
+  - first:
+      213: -6793104341358790120
+    second: MarcoCircular_51
+  - first:
+      213: 3052426052304641778
+    second: MarcoCircular_52
+  - first:
+      213: -5514724141222282352
+    second: MarcoCircular_53
+  - first:
+      213: 4184580303177969514
+    second: MarcoCircular_54
+  - first:
+      213: 8361468363361638732
+    second: MarcoCircular_55
+  - first:
+      213: -2728519692280547083
+    second: MarcoCircular_56
+  - first:
+      213: 4381673666770386990
+    second: MarcoCircular_57
+  - first:
+      213: -4756687994452148716
+    second: MarcoCircular_58
+  - first:
+      213: -4937725668527549149
+    second: MarcoCircular_59
+  - first:
+      213: -8608949456673163428
+    second: MarcoCircular_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MarcoCircular_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3020da65c55697680800000000000000
+      internalID: -8756856553179643389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 131
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de87292ba533cb0e0800000000000000
+      internalID: -2252869248956073747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 106
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0df66f2d2ab7b40800000000000000
+      internalID: 5439120001941360881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_3
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bf3a0265fea7ae0800000000000000
+      internalID: -1550663968481871086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 101
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9d99056ff18ec90800000000000000
+      internalID: -7140422066421245477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 96
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f446d133a75fd70800000000000000
+      internalID: 9076294983990136589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_6
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 100
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf96e18ce7fcde70800000000000000
+      internalID: 9141453938818981851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 98
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c80bcf6a55d38750800000000000000
+      internalID: 6306118487648176328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 102
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99ccac236c719010800000000000000
+      internalID: 1193872141623019933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_9
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e667cf765502ff0800000000000000
+      internalID: -62956489677574556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_10
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c582d636677ef90800000000000000
+      internalID: -6924435732653646712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_11
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 94
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19abdbdd65c115e60800000000000000
+      internalID: 7949165976698600081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 88
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194ce5cc02933f690800000000000000
+      internalID: -7569643735649172335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 83
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165678232fcee18b0800000000000000
+      internalID: -5179441996455516831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 90
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3311fe5c7a903920800000000000000
+      internalID: 2968042013396636478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_15
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 94
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4541babd9f8f53650800000000000000
+      internalID: 6212145013043434580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_16
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 90
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab65996718055600800000000000000
+      internalID: 456279833896643501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_17
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 88
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee5018c7fe4ff480800000000000000
+      internalID: -8863278715521442074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b955d1262eeabb0800000000000000
+      internalID: -4922748431642551393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_19
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 84
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d09bffd7714a9fa0800000000000000
+      internalID: -5793245987544002349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 74
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ffd782ebdc65b90800000000000000
+      internalID: -7253383933226778859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 82
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae173830a399ccb90800000000000000
+      internalID: -7220227628135648790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_22
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 85
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203bb3a17ec45da20800000000000000
+      internalID: 3086457675093619458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_23
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c03f083ea430f970800000000000000
+      internalID: 8786580795869311173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbac902872e97480800000000000000
+      internalID: -8900834182949983233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_25
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 60
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee921c1d9d78cab0800000000000000
+      internalID: -4987598473578504473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_26
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d1e1aea13ef3b50800000000000000
+      internalID: 6575223685720710476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_27
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 72
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cef2a12b4485ec0800000000000000
+      internalID: -3578034372211643318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_28
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 58
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81af9ac956568760800000000000000
+      internalID: 7459744776437342605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_29
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 54
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa426e9fb3f121870800000000000000
+      internalID: 8652012176588285103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_30
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 62
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6d12c33848045c0800000000000000
+      internalID: -4233237950543833389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_31
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 48
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249053ce311969ec0800000000000000
+      internalID: -3560498940636493502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5e24df9a0723310800000000000000
+      internalID: 1383291910956967363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_33
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 50
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ef56767eb50b580800000000000000
+      internalID: -8813443421333750135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_34
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 43
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1774ecad93bfd70800000000000000
+      internalID: 9077913085821809129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_35
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26e3fe08a3874700800000000000000
+      internalID: 524532639440561710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_36
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 33
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae397a31c8327bf80800000000000000
+      internalID: -8090959121015663638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_37
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 33
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0569ae80ea3af13b0800000000000000
+      internalID: -5539529048773192112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_38
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 37
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50a14ebd7d141c20800000000000000
+      internalID: 3176196063103131741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_39
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f3418cc3f2f7ec0800000000000000
+      internalID: -3567080441752830106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_40
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 34
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ae948e4c2367800800000000000000
+      internalID: 609730620847417959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_41
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 42
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2807c20df5fd27d00800000000000000
+      internalID: 969082472445538434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_42
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 33
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d4323a7c77aecc0800000000000000
+      internalID: -3680998046102762183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_43
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 22
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137e336fcc75b07c0800000000000000
+      internalID: -4104090097602533583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_44
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 10
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7928ca4bb97f72b0800000000000000
+      internalID: -5584611167595648646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_45
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aaffc236d7f7db50800000000000000
+      internalID: 6618030676791786151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_46
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 26
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39dd1f5f191a66d0800000000000000
+      internalID: -2996554979531171521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcb93f54ad251280800000000000000
+      internalID: -9073295690272490305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_48
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 17
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f08fc4db9a5e7080800000000000000
+      internalID: -9187806564452433672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_49
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 10
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bb0da491b76f8b0800000000000000
+      internalID: -5118768577900397726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_50
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61323bf2d7cc3f080800000000000000
+      internalID: -9154748779470839018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_51
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 14
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a352bc79b0ab1a0800000000000000
+      internalID: -6793104341358790120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_52
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 24
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe14c672556c5a20800000000000000
+      internalID: 3052426052304641778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bbc20ac93c773b0800000000000000
+      internalID: -5514724141222282352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_54
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 16
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fe4096d9d921a30800000000000000
+      internalID: 4184580303177969514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_55
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 10
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4956deec27e90470800000000000000
+      internalID: 8361468363361638732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_56
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 8
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8b5f2dbc9522ad0800000000000000
+      internalID: -2728519692280547083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_57
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20488d1cf4decc30800000000000000
+      internalID: 4381673666770386990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_58
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e70579879dcfdb0800000000000000
+      internalID: -4756687994452148716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_59
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 3
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32556196aaca97bb0800000000000000
+      internalID: -4937725668527549149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarcoCircular_60
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 4
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5734b1d41ed68880800000000000000
+      internalID: -8608949456673163428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MarcoCircular_0: -8756856553179643389
+      MarcoCircular_1: -2252869248956073747
+      MarcoCircular_10: -6924435732653646712
+      MarcoCircular_11: 7949165976698600081
+      MarcoCircular_12: -7569643735649172335
+      MarcoCircular_13: -5179441996455516831
+      MarcoCircular_14: 2968042013396636478
+      MarcoCircular_15: 6212145013043434580
+      MarcoCircular_16: 456279833896643501
+      MarcoCircular_17: -8863278715521442074
+      MarcoCircular_18: -4922748431642551393
+      MarcoCircular_19: -5793245987544002349
+      MarcoCircular_2: 5439120001941360881
+      MarcoCircular_20: -7253383933226778859
+      MarcoCircular_21: -7220227628135648790
+      MarcoCircular_22: 3086457675093619458
+      MarcoCircular_23: 8786580795869311173
+      MarcoCircular_24: -8900834182949983233
+      MarcoCircular_25: -4987598473578504473
+      MarcoCircular_26: 6575223685720710476
+      MarcoCircular_27: -3578034372211643318
+      MarcoCircular_28: 7459744776437342605
+      MarcoCircular_29: 8652012176588285103
+      MarcoCircular_3: -1550663968481871086
+      MarcoCircular_30: -4233237950543833389
+      MarcoCircular_31: -3560498940636493502
+      MarcoCircular_32: 1383291910956967363
+      MarcoCircular_33: -8813443421333750135
+      MarcoCircular_34: 9077913085821809129
+      MarcoCircular_35: 524532639440561710
+      MarcoCircular_36: -8090959121015663638
+      MarcoCircular_37: -5539529048773192112
+      MarcoCircular_38: 3176196063103131741
+      MarcoCircular_39: -3567080441752830106
+      MarcoCircular_4: -7140422066421245477
+      MarcoCircular_40: 609730620847417959
+      MarcoCircular_41: 969082472445538434
+      MarcoCircular_42: -3680998046102762183
+      MarcoCircular_43: -4104090097602533583
+      MarcoCircular_44: -5584611167595648646
+      MarcoCircular_45: 6618030676791786151
+      MarcoCircular_46: -2996554979531171521
+      MarcoCircular_47: -9073295690272490305
+      MarcoCircular_48: -9187806564452433672
+      MarcoCircular_49: -5118768577900397726
+      MarcoCircular_5: 9076294983990136589
+      MarcoCircular_50: -9154748779470839018
+      MarcoCircular_51: -6793104341358790120
+      MarcoCircular_52: 3052426052304641778
+      MarcoCircular_53: -5514724141222282352
+      MarcoCircular_54: 4184580303177969514
+      MarcoCircular_55: 8361468363361638732
+      MarcoCircular_56: -2728519692280547083
+      MarcoCircular_57: 4381673666770386990
+      MarcoCircular_58: -4756687994452148716
+      MarcoCircular_59: -4937725668527549149
+      MarcoCircular_6: 9141453938818981851
+      MarcoCircular_60: -8608949456673163428
+      MarcoCircular_7: 6306118487648176328
+      MarcoCircular_8: 1193872141623019933
+      MarcoCircular_9: -62956489677574556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
