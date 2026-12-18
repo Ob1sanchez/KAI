@@ -72,14 +72,15 @@ public class UIController : MonoBehaviour
     }
 
     private void UpdateTurnUI(int activePlayer)
-    {
-        if (turnText != null)
         {
-            bool isPlayerTurn = (activePlayer == 1);
-            turnText.text = isPlayerTurn ? "TU TURNO" : "TURNO DEL RIVAL";
-            turnText.color = isPlayerTurn ? new Color(1f, 0.95f, 0.6f) : new Color(1f, 0.4f, 0.4f);
+            if (turnText != null)
+            {
+                bool isPlayerTurn = (activePlayer == 1);
+                string phase = (turnManager != null && turnManager.CurrentPhase == GamePhase.Action) ? " — Fase de Acción" : "";
+                turnText.text = (isPlayerTurn ? "TU TURNO" : "TURNO DEL RIVAL") + phase;
+                turnText.color = isPlayerTurn ? new Color(1f, 0.95f, 0.6f) : new Color(1f, 0.4f, 0.4f);
+            }
         }
-    }
 
     private void UpdatePhaseUI(GamePhase phase)
     {

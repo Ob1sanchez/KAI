@@ -32,6 +32,13 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
         isPlayerUnit = isPlayer;
         deathAnimation = GetComponent<DeathAnimation>();
         
+        if (backgroundImage != null)
+{
+    Color c = backgroundImage.color;
+    c.a = 1f;
+    backgroundImage.color = c;
+}
+        
         UpdateUI();
         ApplyFactionColor(instance.Data.faction);
     }
@@ -112,14 +119,14 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
         if (backgroundImage != null)
             backgroundImage.color = selected 
                 ? Color.yellow 
-                : (isPlayerUnit ? Color.white : new Color(1f, 0.6f, 0.6f));
+               : (isPlayerUnit ? Color.white : new Color(1f, 0.6f, 0.6f, 1f)); // Blanco o rojo opaco
     }
 
     private void UpdateVisualState()
-    {
-        if (backgroundImage != null && isTapped)
-            backgroundImage.color = new Color(0.2f, 0.2f, 0.2f);
-    }
+        {
+            if (backgroundImage != null && isTapped)
+                backgroundImage.color = new Color(0.2f, 0.2f, 0.2f);
+        }
 
     public void OnSummon()
     {
