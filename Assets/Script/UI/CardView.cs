@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
-public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
+public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IPointerClickHandler
 {
     [Header("Textos y Fondo")]
     public Text nameText;
@@ -21,6 +21,9 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     private Transform originalParent;
     private CanvasGroup canvasGroup;
     private bool isPlayed = false;
+
+    // --- Mulligan ---
+    private bool isSelectedForMulligan = false;
 
     public void Setup(CardInstance instance)
     {
@@ -85,8 +88,31 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
             costText.color = canAfford ? Color.cyan : Color.red;
     }
 
+    // --- MULLIGAN: seleccionar carta con clic ---
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        if (GameManager.Instance == null || !GameManager.Instance.IsMulliganPhase) return;
+        if (cardInstance == null) return;
+
+        isSelectedForMulligan = !isSelectedForMulligan;
+        GameManager.Instance.ToggleMulliganCard(cardInstance);
+
+        if (frameImage != null)
+        {
+            frameImage.color = isSelectedForMulligan
+                ? new Color(0.6f, 1f, 0.6f)  // Verde si seleccionada
+                : Color.white;
+        }
+
+        Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
+    }
+
+    // --- DRAG & DROP ---
     public void OnBeginDrag(PointerEventData eventData)
     {
+        // Si estamos en mulligan, no permitir arrastrar (solo clic)
+        if (GameManager.Instance != null && GameManager.Instance.IsMulliganPhase) return;
+
         Debug.Log("[Carta] OnBeginDrag iniciado.");
         if (cardInstance == null || GameManager.Instance == null) return;
 
@@ -103,7 +129,7 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
 
         originalParent = transform.parent;
         Vector2 originalSize = GetComponent<RectTransform>().sizeDelta;
-        transform.SetParent(transform.root);
+        transform.SetParent(transform.root, false);
         GetComponent<RectTransform>().sizeDelta = originalSize;
 
         if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
@@ -116,30 +142,28 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         transform.position = eventData.position;
     }
 
-   public void OnEndDrag(PointerEventData eventData)
-{
-    if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
-
-    if (!isPlayed)
+    public void OnEndDrag(PointerEventData eventData)
     {
-        // Si no se jugó, devolver SIEMPRE a la mano
-        Transform handParent = originalParent;
-        if (handParent == null)
-        {
-            // Fallback: buscar PlayerHand en la escena
-            GameObject handObj = GameObject.Find("PlayerHand");
-            if (handObj != null) handParent = handObj.transform;
-        }
+        if (canvasGroup != null) canvasGroup.blocksRaycasts = true;
 
-        if (handParent != null)
+        if (!isPlayed)
         {
-            transform.SetParent(handParent, false);
-            GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-            GetComponent<RectTransform>().localRotation = Quaternion.identity;
-            GetComponent<RectTransform>().localScale = Vector3.one;
+            Transform handParent = originalParent;
+            if (handParent == null)
+            {
+                GameObject handObj = GameObject.Find("PlayerHand");
+                if (handObj != null) handParent = handObj.transform;
+            }
+
+            if (handParent != null)
+            {
+                transform.SetParent(handParent, false);
+                GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
+                GetComponent<RectTransform>().localRotation = Quaternion.identity;
+                GetComponent<RectTransform>().localScale = Vector3.one;
+            }
         }
     }
-}
 
     public bool TryPlayToBoard()
     {

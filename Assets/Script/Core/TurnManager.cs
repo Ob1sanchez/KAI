@@ -9,9 +9,9 @@ public class TurnManager : MonoBehaviour
     public GamePhase CurrentPhase { get; private set; }
     public int ActivePlayerID { get; private set; } = 1;
 
-    public UnityEvent<GamePhase> OnPhaseChanged; 
+    public UnityEvent<GamePhase> OnPhaseChanged;
     public UnityEvent OnTurnEnded;
-    public UnityEvent<int> OnHandUpdated; 
+    public UnityEvent<int> OnHandUpdated;
 
     public static TurnManager InstanceRef { get; private set; }
 
@@ -29,9 +29,20 @@ public class TurnManager : MonoBehaviour
 
     public void StartTurn(int playerId)
     {
-        Debug.Log($"[TurnManager] StartTurn({playerId}) ejecutado. IsGameOver = {GameManager.Instance.IsGameOver}");
+        if (GameManager.Instance == null)
+        {
+            Debug.LogError("[TurnManager] GameManager.Instance es null en StartTurn.");
+            return;
+        }
+
+        Debug.Log($"[TurnManager] StartTurn({playerId}) ejecutado. IsGameOver = {GameManager.Instance.IsGameOver}, IsMulligan = {GameManager.Instance.IsMulliganPhase}");
 
         if (GameManager.Instance.IsGameOver) return;
+        if (GameManager.Instance.IsMulliganPhase)
+        {
+            Debug.LogWarning("[TurnManager] No se puede iniciar turno durante el mulligan.");
+            return;
+        }
 
         ActivePlayerID = playerId;
         var player = GameManager.Instance.GetPlayer(playerId);
@@ -113,7 +124,7 @@ public class TurnManager : MonoBehaviour
 
     public void EndTurn()
     {
-        if (CurrentPhase != GamePhase.Action || GameManager.Instance.IsGameOver) return; 
+        if (CurrentPhase != GamePhase.Action || GameManager.Instance.IsGameOver) return;
 
         ChangePhase(GamePhase.End);
         GameManager.Instance.AddCoreEnergy(1);
@@ -126,5 +137,6 @@ public class TurnManager : MonoBehaviour
     {
         CurrentPhase = newPhase;
         OnPhaseChanged?.Invoke(newPhase);
+        Debug.Log($"[TurnManager] Jugador {ActivePlayerID} - Fase: {newPhase}");
     }
 }
