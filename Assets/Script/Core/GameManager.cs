@@ -23,7 +23,7 @@ public class GameManager : MonoBehaviour
 
     [Header("Configuración del Núcleo")]
     public int CoreEnergy = 0;
-    public const int MaxCoreEnergy = 20;
+    public const int MaxCoreEnergy = 20; // Temporal para pruebas (bajar a 10 en balance)
     public bool IsGameOver { get; private set; } = false;
 
     // --- ESTADO DE MULLIGAN ---
@@ -43,23 +43,52 @@ public class GameManager : MonoBehaviour
         Player1 = new PlayerState(1);
         Player2 = new PlayerState(2);
 
+        // NO arrancamos la partida automáticamente:
+        // El DeckBuilderUI (selección de facción) llamará a StartNewGameWithFaction().
+        // Si quieres probar sin UI, descomenta la siguiente línea:
+        // StartNewGameWithFaction(Faction.Red_Ash);
+    }
+
+    // --- HITO 7: Iniciar partida con una facción concreta ---
+    public void StartNewGameWithFaction(Faction faction)
+    {
+        Debug.Log($"[GameManager] Iniciando partida con facción: {faction}");
+
         CardLibrary library = ScriptableObject.CreateInstance<CardLibrary>();
         List<CardData> testCards = library.CreateTestCards();
 
-        for (int i = 0; i < 5; i++)
+        // Filtrar cartas de la facción + neutrales
+        List<CardData> factionCards = testCards.FindAll(c => c.faction == faction || c.faction == Faction.None);
+
+        if (factionCards.Count == 0)
         {
-            Player1.Deck.Add(testCards[UnityEngine.Random.Range(0, testCards.Count)]);
-            Player2.Deck.Add(testCards[UnityEngine.Random.Range(0, testCards.Count)]);
+            Debug.LogError($"[GameManager] No hay cartas para la facción {faction}.");
+            return;
         }
 
+        // Limpiar mazos y manos
+        Player1.Deck.Clear();
+        Player2.Deck.Clear();
+        Player1.Hand.Clear();
+        Player2.Hand.Clear();
+
+        // Repartir mazo de 40 cartas para cada jugador
+        for (int i = 0; i < 40; i++)
+        {
+            Player1.Deck.Add(factionCards[UnityEngine.Random.Range(0, factionCards.Count)]);
+            Player2.Deck.Add(factionCards[UnityEngine.Random.Range(0, factionCards.Count)]);
+        }
+
+        // Repartir mano inicial de 5 cartas
         for (int i = 0; i < 5; i++)
         {
             DrawCardToHand(Player1);
             DrawCardToHand(Player2);
         }
 
-        Debug.Log($"[GameManager] Manos iniciales: P1={Player1.Hand.Count}, P2={Player2.Hand.Count}");
+        Debug.Log($"[GameManager] Mazos de 40 cartas creados. Mano inicial: P1={Player1.Hand.Count}, P2={Player2.Hand.Count}");
 
+        // Iniciar fase de Mulligan
         StartMulliganPhase();
     }
 
@@ -96,17 +125,18 @@ public class GameManager : MonoBehaviour
 
     public int GetMulliganSelectedCount() => mulliganCards.Count;
 
-    // --- ÚNICO MÉTODO ConfirmMulligan (sin duplicados) ---
     public void ConfirmMulligan()
     {
         if (!IsMulliganPhase) return;
 
+        // Devolver las cartas seleccionadas al mazo
         foreach (var card in mulliganCards)
         {
             Player1.Hand.Remove(card);
             Player1.Deck.Add(card.Data);
         }
 
+        // Robar la misma cantidad
         for (int i = 0; i < mulliganCards.Count; i++)
         {
             DrawCardToHand(Player1);
@@ -119,7 +149,7 @@ public class GameManager : MonoBehaviour
         OnMulliganCompleted?.Invoke();
         Debug.Log($"[GameManager] Mulligan completado. Mano final: {Player1.Hand.Count} cartas.");
 
-        // Ocultar el panel de mulligan sí o sí
+        // Ocultar el panel de mulligan
         MulliganUI mulliganUI = FindAnyObjectByType<MulliganUI>();
         if (mulliganUI != null) mulliganUI.gameObject.SetActive(false);
 
