@@ -31,5 +31,8 @@ public class DeckBuilderUI : MonoBehaviour
         }
 
         gameObject.SetActive(false);
+        
+        if (FactionThemeManager.Instance != null)
+    FactionThemeManager.Instance.ApplyTheme(faction);
     }
 }

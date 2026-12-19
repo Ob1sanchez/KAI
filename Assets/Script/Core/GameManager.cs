@@ -5,30 +5,31 @@ using System.Collections.Generic;
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
-
     public PlayerState Player1 { get; private set; }
     public PlayerState Player2 { get; private set; }
 
-    // --- EVENTOS GLOBALES ---
     public event Action<int> OnManaChanged;
     public event Action<int> OnTurnStarted;
     public event Action<int> OnCoreEnergyChanged;
     public event Action<int> OnGameOver;
     public event Action OnBoardUpdated;
 
-    // --- EVENTOS DE MULLIGAN ---
+    // --- Eventos de Mulligan ---
     public event Action OnMulliganPhaseStarted;
     public event Action OnMulliganCompleted;
-    public event Action OnMulliganSelectionChanged;
+    public event Action OnMulliganSelectionChanged; // <-- NUEVO
 
     [Header("Configuración del Núcleo")]
     public int CoreEnergy = 0;
-    public const int MaxCoreEnergy = 20; // Temporal para pruebas (bajar a 10 en balance)
+    public const int MaxCoreEnergy = 20;
     public bool IsGameOver { get; private set; } = false;
 
-    // --- ESTADO DE MULLIGAN ---
+    // --- Estado de Mulligan ---
     public bool IsMulliganPhase { get; private set; } = false;
     private List<CardInstance> mulliganCards = new List<CardInstance>();
+
+    // --- Facción seleccionada ---
+    public Faction SelectedFaction { get; private set; } = Faction.Red_Ash;
 
     private void Awake()
     {
@@ -39,56 +40,36 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         Debug.Log("[GameManager] Start ejecutado. Instance = " + (Instance != null));
+        // No arrancamos nada hasta que el jugador elija facción.
+    }
 
+    // --- NUEVO: Llamado desde DeckBuilderUI / selección de facción ---
+    public void StartNewGameWithFaction(Faction faction)
+    {
+        Debug.Log($"[GameManager] StartNewGameWithFaction({faction})");
+
+        SelectedFaction = faction;
         Player1 = new PlayerState(1);
         Player2 = new PlayerState(2);
 
-        // NO arrancamos la partida automáticamente:
-        // El DeckBuilderUI (selección de facción) llamará a StartNewGameWithFaction().
-        // Si quieres probar sin UI, descomenta la siguiente línea:
-        // StartNewGameWithFaction(Faction.Red_Ash);
-    }
-
-    // --- HITO 7: Iniciar partida con una facción concreta ---
-    public void StartNewGameWithFaction(Faction faction)
-    {
-        Debug.Log($"[GameManager] Iniciando partida con facción: {faction}");
-
         CardLibrary library = ScriptableObject.CreateInstance<CardLibrary>();
-        List<CardData> testCards = library.CreateTestCards();
+        List<CardData> factionCards = library.CreateRedAshCards(); // Por ahora solo Red_Ash
 
-        // Filtrar cartas de la facción + neutrales
-        List<CardData> factionCards = testCards.FindAll(c => c.faction == faction || c.faction == Faction.None);
-
-        if (factionCards.Count == 0)
-        {
-            Debug.LogError($"[GameManager] No hay cartas para la facción {faction}.");
-            return;
-        }
-
-        // Limpiar mazos y manos
-        Player1.Deck.Clear();
-        Player2.Deck.Clear();
-        Player1.Hand.Clear();
-        Player2.Hand.Clear();
-
-        // Repartir mazo de 40 cartas para cada jugador
+        // Mazo de 40 cartas para cada jugador
         for (int i = 0; i < 40; i++)
         {
             Player1.Deck.Add(factionCards[UnityEngine.Random.Range(0, factionCards.Count)]);
             Player2.Deck.Add(factionCards[UnityEngine.Random.Range(0, factionCards.Count)]);
         }
 
-        // Repartir mano inicial de 5 cartas
+        // Mano inicial de 5
         for (int i = 0; i < 5; i++)
         {
             DrawCardToHand(Player1);
             DrawCardToHand(Player2);
         }
 
-        Debug.Log($"[GameManager] Mazos de 40 cartas creados. Mano inicial: P1={Player1.Hand.Count}, P2={Player2.Hand.Count}");
-
-        // Iniciar fase de Mulligan
+        Debug.Log($"[GameManager] Manos iniciales: P1={Player1.Hand.Count}, P2={Player2.Hand.Count}");
         StartMulliganPhase();
     }
 
@@ -102,13 +83,14 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // --- MULLIGAN ---
+    // --- Mulligan ---
     private void StartMulliganPhase()
     {
         IsMulliganPhase = true;
         mulliganCards.Clear();
         OnMulliganPhaseStarted?.Invoke();
-        Debug.Log("[GameManager] Fase de Mulligan iniciada. Selecciona hasta 3 cartas para devolver.");
+        OnMulliganSelectionChanged?.Invoke();
+        Debug.Log("[GameManager] Fase de Mulligan iniciada.");
     }
 
     public void ToggleMulliganCard(CardInstance card)
@@ -120,50 +102,35 @@ public class GameManager : MonoBehaviour
         else if (mulliganCards.Count < 3)
             mulliganCards.Add(card);
 
-        OnMulliganSelectionChanged?.Invoke();
+        OnMulliganSelectionChanged?.Invoke(); // <-- NUEVO: avisar a la UI
     }
 
-    public int GetMulliganSelectedCount() => mulliganCards.Count;
+    public int GetMulliganSelectedCount() => mulliganCards.Count; // <-- NUEVO
 
     public void ConfirmMulligan()
     {
         if (!IsMulliganPhase) return;
 
-        // Devolver las cartas seleccionadas al mazo
         foreach (var card in mulliganCards)
         {
             Player1.Hand.Remove(card);
             Player1.Deck.Add(card.Data);
         }
 
-        // Robar la misma cantidad
         for (int i = 0; i < mulliganCards.Count; i++)
-        {
             DrawCardToHand(Player1);
-        }
 
         ShuffleDeck(Player1.Deck);
 
         IsMulliganPhase = false;
         mulliganCards.Clear();
         OnMulliganCompleted?.Invoke();
+        OnMulliganSelectionChanged?.Invoke();
+
         Debug.Log($"[GameManager] Mulligan completado. Mano final: {Player1.Hand.Count} cartas.");
 
-        // Ocultar el panel de mulligan
-        MulliganUI mulliganUI = FindAnyObjectByType<MulliganUI>();
-        if (mulliganUI != null) mulliganUI.gameObject.SetActive(false);
-
-        // Arrancar el juego
         TurnManager turnManager = FindAnyObjectByType<TurnManager>();
-        if (turnManager != null)
-        {
-            Debug.Log("[GameManager] Llamando a TurnManager.BeginGame()");
-            turnManager.BeginGame();
-        }
-        else
-        {
-            Debug.LogError("[GameManager] No se encontró TurnManager para arrancar el juego.");
-        }
+        if (turnManager != null) turnManager.BeginGame();
     }
 
     private void ShuffleDeck(List<CardData> deck)
@@ -192,6 +159,7 @@ public class GameManager : MonoBehaviour
     {
         if (IsGameOver || IsMulliganPhase) return false;
         var player = GetPlayer(playerId);
+        if (player == null) return false;
 
         if (player.CurrentMana < card.Data.manaCost) return false;
         if (card.Data.cardType == CardType.Unit && player.HasPlayedUnitThisTurn) return false;
@@ -222,12 +190,6 @@ public class GameManager : MonoBehaviour
                 player.CurrentMana += 1;
                 OnManaChanged?.Invoke(playerId);
             }
-        }
-
-        if (ActionLog.Instance != null)
-        {
-            string playerName = playerId == 1 ? "Tú" : "El rival";
-            ActionLog.Instance.AddEntry($"{playerName} jugó {card.Data.cardName}.");
         }
 
         OnBoardUpdated?.Invoke();
