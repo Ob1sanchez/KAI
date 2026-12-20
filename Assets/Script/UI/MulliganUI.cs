@@ -1,11 +1,22 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections.Generic;
 
 public class MulliganUI : MonoBehaviour
 {
     [Header("Referencias UI")]
     public Button confirmButton;
     public Text messageText;
+    public Text timerText;
+    public Transform cardsContainer;
+    public GameObject mulliganCardPrefab;
+
+    [Header("Temporizador (opcional)")]
+    public float mulliganTime = 25f;
+    private float currentTime;
+    private bool timerRunning = false;
+
+    private readonly List<MulliganCardUI> spawnedCards = new List<MulliganCardUI>();
 
     private void Awake()
     {
@@ -18,26 +29,32 @@ public class MulliganUI : MonoBehaviour
         gameObject.SetActive(false);
     }
 
+    private void Update()
+    {
+        if (!timerRunning) return;
+        currentTime -= Time.deltaTime;
+        if (currentTime <= 0f)
+        {
+            currentTime = 0f;
+            timerRunning = false;
+            ConfirmMulligan();
+        }
+        UpdateTimerText();
+    }
+
     private void TrySubscribe()
     {
         if (GameManager.Instance == null) return;
 
-        // Suscripción a eventos del GameManager
         GameManager.Instance.OnMulliganPhaseStarted -= Show;
         GameManager.Instance.OnMulliganPhaseStarted += Show;
         GameManager.Instance.OnMulliganCompleted -= Hide;
         GameManager.Instance.OnMulliganCompleted += Hide;
 
-        // Conexión del botón "MANTENER MANO"
         if (confirmButton != null)
-        {   Debug.Log("[MulliganUI] Botón pulsado. GameManager.Instance = " + (GameManager.Instance != null));
+        {
             confirmButton.onClick.RemoveAllListeners();
-            confirmButton.onClick.AddListener(() =>
-            {
-                Debug.Log("[MulliganUI] Botón MANTENER MANO pulsado");
-                if (GameManager.Instance != null)
-                    GameManager.Instance.ConfirmMulligan();
-            });
+            confirmButton.onClick.AddListener(ConfirmMulligan);
         }
         else
         {
@@ -57,6 +74,8 @@ public class MulliganUI : MonoBehaviour
     private void Show()
     {
         gameObject.SetActive(true);
+        transform.SetAsLastSibling();
+
         CanvasGroup cg = GetComponent<CanvasGroup>();
         if (cg != null)
         {
@@ -64,14 +83,65 @@ public class MulliganUI : MonoBehaviour
             cg.interactable = true;
             cg.blocksRaycasts = true;
         }
-        if (messageText != null) messageText.text = "Selecciona hasta 3 cartas para devolver";
+
+        if (messageText != null)
+            messageText.text = "Las cartas seleccionadas volverán al mazo";
+
+        SpawnMulliganCards();
+
+        currentTime = mulliganTime;
+        timerRunning = true;
+        UpdateTimerText();
     }
+
     private void Hide()
     {
         Debug.Log("[MulliganUI] Hide() llamado");
+        timerRunning = false;
+        ClearSpawnedCards();
+        gameObject.SetActive(false);
+
         if (UIManager.Instance != null)
             UIManager.Instance.ShowPanel("PanelPartida");
-        else
-            gameObject.SetActive(false);
+    }
+
+    private void ConfirmMulligan()
+    {
+        if (GameManager.Instance != null)
+            GameManager.Instance.ConfirmMulligan();
+    }
+
+    private void SpawnMulliganCards()
+    {
+        ClearSpawnedCards();
+        if (cardsContainer == null || mulliganCardPrefab == null) return;
+        if (GameManager.Instance == null || GameManager.Instance.Player1 == null) return;
+
+        foreach (var cardInstance in GameManager.Instance.Player1.Hand)
+        {
+            GameObject go = Instantiate(mulliganCardPrefab, cardsContainer);
+            MulliganCardUI cardUI = go.GetComponent<MulliganCardUI>();
+            if (cardUI != null)
+            {
+                cardUI.Setup(cardInstance);
+                spawnedCards.Add(cardUI);
+            }
+        }
+    }
+
+    private void ClearSpawnedCards()
+    {
+        foreach (var card in spawnedCards)
+        {
+            if (card != null) Destroy(card.gameObject);
+        }
+        spawnedCards.Clear();
+    }
+
+    private void UpdateTimerText()
+    {
+        if (timerText == null) return;
+        int seconds = Mathf.CeilToInt(currentTime);
+        timerText.text = $"Tiempo restante: 0:{seconds:00}";
     }
 }
