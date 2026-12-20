@@ -99,34 +99,28 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
 
     // --- CLICK: Mulligan o DeckBuilder ---
     public void OnPointerClick(PointerEventData eventData)
+{
+    // 1) Prioridad: si hay callback de DeckBuilder asignado, úsalo SIEMPRE
+    if (OnCardClicked != null && cardInstance != null)
     {
-        if (GameManager.Instance == null) return;
-
-        // Caso 1: Fase de Mulligan
-        if (GameManager.Instance.IsMulliganPhase)
-        {
-            if (cardInstance == null) return;
-
-            isSelectedForMulligan = !isSelectedForMulligan;
-            GameManager.Instance.ToggleMulliganCard(cardInstance);
-
-            if (frameImage != null)
-            {
-                frameImage.color = isSelectedForMulligan
-                    ? new Color(0.6f, 1f, 0.6f)
-                    : Color.white;
-            }
-
-            Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
-            return;
-        }
-
-        // Caso 2: DeckBuilder (callback)
-        if (OnCardClicked != null && cardInstance != null)
-        {
-            OnCardClicked.Invoke(cardInstance.Data);
-        }
+        OnCardClicked.Invoke(cardInstance.Data);
+        return;
     }
+
+    // 2) Si no hay callback, entonces sí es juego real (Mulligan / etc.)
+    if (GameManager.Instance == null) return;
+
+    if (GameManager.Instance.IsMulliganPhase)
+    {
+        if (cardInstance == null) return;
+        isSelectedForMulligan = !isSelectedForMulligan;
+        GameManager.Instance.ToggleMulliganCard(cardInstance);
+        if (frameImage != null)
+            frameImage.color = isSelectedForMulligan ? new Color(0.6f, 1f, 0.6f) : Color.white;
+        Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
+        return;
+    }
+}
 
     // --- DRAG & DROP ---
     public void OnBeginDrag(PointerEventData eventData)
