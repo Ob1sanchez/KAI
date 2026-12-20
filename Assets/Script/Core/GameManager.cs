@@ -170,8 +170,6 @@ public class GameManager : MonoBehaviour
         {
             player.Board.Add(card);
             player.HasPlayedUnitThisTurn = true;
-
-            // --- NUEVO: Efecto OnEnter (simplificado) ---
             ApplyOnEnterEffect(player, card);
         }
         else if (card.Data.cardType == CardType.Spell)
@@ -187,11 +185,8 @@ public class GameManager : MonoBehaviour
             }
             else if (card.Data.isEquipment)
             {
-                // Se asume que se equipa a la primera unidad del tablero (simplificación)
                 if (player.Board.Count > 0)
-                {
                     player.Board[0].EquipArtifact(card);
-                }
             }
         }
 
@@ -201,11 +196,8 @@ public class GameManager : MonoBehaviour
 
     private void ApplyOnEnterEffect(PlayerState player, CardInstance card)
     {
-        // Efectos simplificados de "Al entrar"
         if (card.Data.hasBlast)
-        {
             Debug.Log($"[OnEnter] {card.Data.cardName} tiene Ráfaga (puede atacar este turno).");
-        }
     }
 
     private void ApplySpellEffect(int playerId, CardInstance card)
@@ -249,21 +241,17 @@ public class GameManager : MonoBehaviour
         Debug.Log($"[Passive] {artifact.Data.cardName} activado (efecto continuo).");
     }
 
-    // --- NUEVO: Fin de turno (limpiar buffs temporales) ---
     public void OnEndTurn(int playerId)
     {
         var player = GetPlayer(playerId);
         if (player == null) return;
 
         foreach (var unit in player.Board)
-        {
             unit.ClearTempBuffs();
-        }
 
         Debug.Log($"[EndOfTurn] Jugador {playerId} limpia buffs temporales.");
     }
 
-    // --- NUEVO: Muerte de unidad (unidad destruida → +1 Energía al Núcleo) ---
     public void OnUnitDestroyed(int playerId, CardInstance unit)
     {
         if (unit.EquippedArtifact != null)
@@ -291,5 +279,15 @@ public class GameManager : MonoBehaviour
         if (Player1.Health == Player2.Health) winner = 0;
         OnGameOver?.Invoke(winner);
         Debug.Log($"[FIN DEL JUEGO] El Núcleo ha estallado. Ganador: Jugador {winner}");
+
+        // --- NUEVO: Navegar al PanelResultado con UIManager ---
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.ShowPanel("PanelResultado");
+        }
+        else
+        {
+            Debug.LogWarning("[GameManager] UIManager.Instance es null. No se puede mostrar el PanelResultado.");
+        }
     }
 }

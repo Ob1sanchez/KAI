@@ -20,29 +20,21 @@ public class FactionSelectionUI : MonoBehaviour
     public Button createDeckButton;
     public Button helpButton;
 
-    // Facción seleccionada actualmente
     private Faction selectedFaction = Faction.Red_Ash;
 
     private void Start()
     {
-        // Conectar botones de facción
         if (redButton != null) redButton.onClick.AddListener(() => SelectFaction(Faction.Red_Ash));
         if (blueButton != null) blueButton.onClick.AddListener(() => SelectFaction(Faction.Blue_Ethereal));
         if (whiteButton != null) whiteButton.onClick.AddListener(() => SelectFaction(Faction.White_Order));
         if (greenButton != null) greenButton.onClick.AddListener(() => SelectFaction(Faction.Green_Weavers));
 
-        // Conectar botones de acción
         if (confirmButton != null) confirmButton.onClick.AddListener(ConfirmFaction);
         if (createDeckButton != null) createDeckButton.onClick.AddListener(OpenDeckBuilder);
         if (helpButton != null) helpButton.onClick.AddListener(ToggleHelp);
         if (backButton != null) backButton.onClick.AddListener(BackToMenu);
 
-        // Ocultar paneles secundarios al inicio
         if (helpPanel != null) helpPanel.SetActive(false);
-        if (deckBuilderPanel != null) deckBuilderPanel.SetActive(false);
-
-        // Asegurarse de que el panel de selección esté visible
-        if (factionSelectionPanel != null) factionSelectionPanel.SetActive(true);
     }
 
     private void SelectFaction(Faction faction)
@@ -55,27 +47,24 @@ public class FactionSelectionUI : MonoBehaviour
     {
         Debug.Log($"[FactionSelectionUI] Confirmando facción: {selectedFaction}");
 
-        // Ocultar el panel de selección
-        if (factionSelectionPanel != null) factionSelectionPanel.SetActive(false);
-
-        // Abrir el DeckBuilder con la facción seleccionada
+        // Configurar la facción en el DeckBuilder
         if (deckBuilderPanel != null)
         {
             DeckBuilderUI deckBuilder = deckBuilderPanel.GetComponent<DeckBuilderUI>();
             if (deckBuilder != null)
-            {
                 deckBuilder.currentFaction = selectedFaction;
-                deckBuilderPanel.SetActive(true);
-            }
-            else
-            {
-                Debug.LogError("[FactionSelectionUI] DeckBuilderPanel no tiene DeckBuilderUI.");
-            }
+        }
+
+        // Navegar al DeckBuilder con UIManager
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.ShowPanel("DeckBuilderPanel");
         }
         else
         {
-            // Si no hay DeckBuilder, iniciar la partida directamente
-            GameManager.Instance.StartNewGameWithFaction(selectedFaction);
+            // Fallback
+            if (factionSelectionPanel != null) factionSelectionPanel.SetActive(false);
+            if (deckBuilderPanel != null) deckBuilderPanel.SetActive(true);
         }
     }
 
@@ -83,16 +72,21 @@ public class FactionSelectionUI : MonoBehaviour
     {
         Debug.Log("[FactionSelectionUI] Abriendo DeckBuilder...");
 
-        if (factionSelectionPanel != null) factionSelectionPanel.SetActive(false);
-
         if (deckBuilderPanel != null)
         {
             DeckBuilderUI deckBuilder = deckBuilderPanel.GetComponent<DeckBuilderUI>();
             if (deckBuilder != null)
-            {
                 deckBuilder.currentFaction = selectedFaction;
-                deckBuilderPanel.SetActive(true);
-            }
+        }
+
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.ShowPanel("DeckBuilderPanel");
+        }
+        else
+        {
+            if (factionSelectionPanel != null) factionSelectionPanel.SetActive(false);
+            if (deckBuilderPanel != null) deckBuilderPanel.SetActive(true);
         }
     }
 
@@ -105,7 +99,7 @@ public class FactionSelectionUI : MonoBehaviour
     private void BackToMenu()
     {
         Debug.Log("[FactionSelectionUI] Volviendo al menú...");
-        // Aquí puedes cargar la escena del menú principal
-        // UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
+        if (UIManager.Instance != null)
+            UIManager.Instance.ShowPanel("PanelMenuPrincipal");
     }
 }

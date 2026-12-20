@@ -44,7 +44,7 @@ public class DeckBuilderUI : MonoBehaviour
         LoadFaction(currentFaction);
     }
 
-    private void LoadFaction(Faction faction)
+    public void LoadFaction(Faction faction)
     {
         allCards = library.CreateCardsForFaction(faction);
         currentFaction = faction;
@@ -175,7 +175,6 @@ public class DeckBuilderUI : MonoBehaviour
 
     private void PlayGame()
     {
-        // Validar antes de ocultar (si es inválido, el panel sigue visible)
         if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
         {
             Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
@@ -184,18 +183,31 @@ public class DeckBuilderUI : MonoBehaviour
 
         DeckStorage.SaveDeck(currentFaction, currentDeck);
 
-        // Ocultar el DeckBuilderPanel
-        gameObject.SetActive(false);
-
         // Mostrar el MulliganPanel
         if (mulliganPanel != null) mulliganPanel.SetActive(true);
 
-        // Iniciar la partida
+        // Navegar a la partida con UIManager
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.ShowPanel("KAI_Canvas");
+        }
+        else
+        {
+            gameObject.SetActive(false);
+        }
+
         GameManager.Instance.StartNewGameWithFaction(currentFaction);
     }
 
     private void BackToFactionSelection()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+        if (UIManager.Instance != null)
+        {
+            UIManager.Instance.ShowPanel("FactionSelectionPanel");
+        }
+        else
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+        }
     }
 }
