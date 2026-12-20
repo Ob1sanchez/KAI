@@ -22,29 +22,25 @@ public class MenuPrincipalUI : MonoBehaviour
     private void OnPlay()
     {
         Debug.Log("[MenuPrincipalUI] JUGAR pulsado");
-        if (UIManager.Instance != null)
-            UIManager.Instance.ShowPanel("FactionSelectionPanel");
+        UIManager.Instance?.ShowPanel("FactionSelectionPanel");
     }
 
     private void OnDecks()
     {
         Debug.Log("[MenuPrincipalUI] MAZOS pulsado");
-        if (UIManager.Instance != null)
-            UIManager.Instance.ShowPanel("DeckBuilderPanel");
+        UIManager.Instance?.ShowPanel("DeckBuilderPanel");
     }
 
     private void OnCollection()
     {
         Debug.Log("[MenuPrincipalUI] COLECCIÓN pulsado");
-        // Si tienes un PanelColeccion, muéstralo
-        // if (UIManager.Instance != null) UIManager.Instance.ShowPanel("PanelColeccion");
+        // Aquí iría el PanelColeccion si lo creamos
     }
 
     private void OnSettings()
     {
         Debug.Log("[MenuPrincipalUI] AJUSTES pulsado");
-        if (UIManager.Instance != null)
-            UIManager.Instance.ShowPanel("PanelAjustes");
+        UIManager.Instance?.ShowPanel("PanelAjustes");
     }
 
     private void OnQuit()

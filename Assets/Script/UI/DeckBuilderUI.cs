@@ -174,30 +174,30 @@ public class DeckBuilderUI : MonoBehaviour
     }
 
     private void PlayGame()
-    {
-        if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
         {
-            Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
-            return;
-        }
+            Debug.Log("[DeckBuilderUI] PlayGame() llamado. currentDeck.Count = " + currentDeck.Count);
+            if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
+            {
+                Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
+                return;
+            }
 
-        DeckStorage.SaveDeck(currentFaction, currentDeck);
+            DeckStorage.SaveDeck(currentFaction, currentDeck);
 
-        // Mostrar el MulliganPanel
-        if (mulliganPanel != null) mulliganPanel.SetActive(true);
-
-        // Navegar a la partida con UIManager
-        if (UIManager.Instance != null)
-        {
-            UIManager.Instance.ShowPanel("KAI_Canvas");
-        }
-        else
-        {
+            // Ocultar el DeckBuilderPanel
             gameObject.SetActive(false);
-        }
 
-        GameManager.Instance.StartNewGameWithFaction(currentFaction);
-    }
+            // Mostrar el MulliganPanel
+            if (mulliganPanel != null)
+            {
+                mulliganPanel.SetActive(true);
+                CanvasGroup cg = mulliganPanel.GetComponent<CanvasGroup>();
+                if (cg != null) { cg.alpha = 1f; cg.interactable = true; cg.blocksRaycasts = true; }
+            }
+
+            // Iniciar la partida
+            GameManager.Instance.StartNewGameWithFaction(currentFaction);
+        }
 
     private void BackToFactionSelection()
     {

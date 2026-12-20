@@ -99,7 +99,6 @@ public class FactionSelectionUI : MonoBehaviour
     private void BackToMenu()
     {
         Debug.Log("[FactionSelectionUI] Volviendo al menú...");
-        if (UIManager.Instance != null)
-            UIManager.Instance.ShowPanel("PanelMenuPrincipal");
+        UIManager.Instance?.ShowPanel("PanelMenuPrincipal");
     }
 }

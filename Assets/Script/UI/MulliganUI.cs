@@ -56,15 +56,22 @@ public class MulliganUI : MonoBehaviour
 
     private void Show()
     {
-        Debug.Log("[MulliganUI] Show() llamado");
         gameObject.SetActive(true);
-        if (messageText != null)
-            messageText.text = "Selecciona hasta 3 cartas para devolver";
+        CanvasGroup cg = GetComponent<CanvasGroup>();
+        if (cg != null)
+        {
+            cg.alpha = 1f;
+            cg.interactable = true;
+            cg.blocksRaycasts = true;
+        }
+        if (messageText != null) messageText.text = "Selecciona hasta 3 cartas para devolver";
     }
-
     private void Hide()
     {
         Debug.Log("[MulliganUI] Hide() llamado");
-        gameObject.SetActive(false);
+        if (UIManager.Instance != null)
+            UIManager.Instance.ShowPanel("PanelPartida");
+        else
+            gameObject.SetActive(false);
     }
 }
