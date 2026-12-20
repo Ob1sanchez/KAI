@@ -432,8 +432,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardView
   nameText: {fileID: 65761640029245306}
   costText: {fileID: 8013907539650563478}
-  typeText: {fileID: 8013907539650563478}
-  effectText: {fileID: 1144686451608385694}
   backgroundImage: {fileID: 4086074828717596499}
   frameImage: {fileID: 4086074828717596499}
   factionTint: {fileID: 0}
@@ -507,7 +505,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7997129493878958302}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 

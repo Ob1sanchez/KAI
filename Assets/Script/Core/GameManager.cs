@@ -53,7 +53,7 @@ public class GameManager : MonoBehaviour
         Player2 = new PlayerState(2);
 
         CardLibrary library = ScriptableObject.CreateInstance<CardLibrary>();
-        List<CardData> factionCards = library.CreateRedAshCards(); // Por ahora solo Red_Ash
+        List<CardData> factionCards = library.CreateCardsForFaction(faction);
 
         // Mazo de 40 cartas para cada jugador
         for (int i = 0; i < 40; i++)

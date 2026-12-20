@@ -3,56 +3,46 @@ using UnityEngine.UI;
 
 public class MulliganUI : MonoBehaviour
 {
+    [Header("Referencias UI")]
     public Button confirmButton;
     public Text messageText;
-    public Text confirmButtonText; // <-- NUEVO: el texto del botón
+
+    private void Awake()
+    {
+        TrySubscribe();
+    }
 
     private void Start()
     {
-        if (GameManager.Instance != null)
-        {
-            GameManager.Instance.OnMulliganPhaseStarted += Show;
-            GameManager.Instance.OnMulliganCompleted += Hide;
-            GameManager.Instance.OnMulliganSelectionChanged += UpdateConfirmButtonText;
-
-            if (GameManager.Instance.IsMulliganPhase)
-                Show();
-            else
-                Hide();
-        }
-        else
-        {
-            Hide();
-        }
-
-        if (confirmButton != null)
-            confirmButton.onClick.AddListener(() => GameManager.Instance.ConfirmMulligan());
-    }
-
-    private void Show()
-    {
-        gameObject.SetActive(true);
-        if (messageText != null)
-            messageText.text = "Selecciona hasta 3 cartas para devolver (o pulsa Mantener mano)";
-        UpdateConfirmButtonText();
-        Debug.Log("[MulliganUI] Panel mostrado");
-    }
-
-    private void Hide()
-    {
+        TrySubscribe();
         gameObject.SetActive(false);
-        Debug.Log("[MulliganUI] Panel ocultado");
     }
 
-    private void UpdateConfirmButtonText()
+    private void TrySubscribe()
     {
-        if (confirmButtonText == null || GameManager.Instance == null) return;
-        
-        int selectedCount = GameManager.Instance.GetMulliganSelectedCount();
-        if (selectedCount == 0)
-            confirmButtonText.text = "MANTENER MANO";
+        if (GameManager.Instance == null) return;
+
+        // Suscripción a eventos del GameManager
+        GameManager.Instance.OnMulliganPhaseStarted -= Show;
+        GameManager.Instance.OnMulliganPhaseStarted += Show;
+        GameManager.Instance.OnMulliganCompleted -= Hide;
+        GameManager.Instance.OnMulliganCompleted += Hide;
+
+        // Conexión del botón "MANTENER MANO"
+        if (confirmButton != null)
+        {   Debug.Log("[MulliganUI] Botón pulsado. GameManager.Instance = " + (GameManager.Instance != null));
+            confirmButton.onClick.RemoveAllListeners();
+            confirmButton.onClick.AddListener(() =>
+            {
+                Debug.Log("[MulliganUI] Botón MANTENER MANO pulsado");
+                if (GameManager.Instance != null)
+                    GameManager.Instance.ConfirmMulligan();
+            });
+        }
         else
-            confirmButtonText.text = $"CONFIRMAR ({selectedCount})";
+        {
+            Debug.LogWarning("[MulliganUI] confirmButton es null. Asígnalo en el Inspector.");
+        }
     }
 
     private void OnDestroy()
@@ -61,7 +51,20 @@ public class MulliganUI : MonoBehaviour
         {
             GameManager.Instance.OnMulliganPhaseStarted -= Show;
             GameManager.Instance.OnMulliganCompleted -= Hide;
-            GameManager.Instance.OnMulliganSelectionChanged -= UpdateConfirmButtonText;
         }
+    }
+
+    private void Show()
+    {
+        Debug.Log("[MulliganUI] Show() llamado");
+        gameObject.SetActive(true);
+        if (messageText != null)
+            messageText.text = "Selecciona hasta 3 cartas para devolver";
+    }
+
+    private void Hide()
+    {
+        Debug.Log("[MulliganUI] Hide() llamado");
+        gameObject.SetActive(false);
     }
 }

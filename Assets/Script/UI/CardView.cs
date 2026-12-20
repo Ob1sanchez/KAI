@@ -7,8 +7,6 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [Header("Textos y Fondo")]
     public Text nameText;
     public Text costText;
-    public Text typeText;
-    public Text effectText;
     public Image backgroundImage;
 
     [Header("Arte de Carta")]
@@ -25,8 +23,17 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     private bool isPlayed = false;
     private bool isSelectedForMulligan = false;
 
+    // --- Callback para DeckBuilder ---
+    public System.Action<CardData> OnCardClicked;
+
     public void Setup(CardInstance instance)
     {
+        if (instance == null || instance.Data == null)
+        {
+            Debug.LogWarning("[CardView] Setup recibió instancia nula.");
+            return;
+        }
+
         Debug.Log("[CardView] Setup ejecutado para " + instance.Data.cardName);
 
         cardInstance = instance;
@@ -34,24 +41,12 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (nameText != null) nameText.text = instance.Data.cardName;
         if (costText != null) costText.text = instance.Data.manaCost.ToString();
 
-        // Tipo de carta
-        if (typeText != null)
-        {
-            switch (instance.Data.cardType)
-            {
-                case CardType.Unit: typeText.text = "Unidad"; break;
-                case CardType.Spell: typeText.text = "Hechizo"; break;
-                case CardType.Artifact: typeText.text = "Artefacto"; break;
-            }
-        }
-
-        // Descripción del efecto
-        if (effectText != null)
-            effectText.text = instance.Data.effectDescription ?? "";
-
-        // Asegurar raycast en todos los Image
+        // Asegurar que todos los Image de la carta reciban raycast
         Image[] images = GetComponentsInChildren<Image>(true);
-        foreach (var img in images) img.raycastTarget = true;
+        foreach (var img in images)
+        {
+            if (img != null) img.raycastTarget = true;
+        }
 
         canvasGroup = GetComponent<CanvasGroup>();
         if (canvasGroup == null) canvasGroup = gameObject.AddComponent<CanvasGroup>();
@@ -63,7 +58,7 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (GameManager.Instance != null)
         {
             GameManager.Instance.OnManaChanged += UpdateVisualState;
-            UpdateVisualState(GameManager.Instance.Player1.PlayerID);
+            UpdateVisualState(GameManager.Instance.Player1 != null ? GameManager.Instance.Player1.PlayerID : 1);
         }
     }
 
@@ -92,6 +87,8 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     {
         if (playerId != 1 || cardInstance == null) return;
         var player = GameManager.Instance.Player1;
+        if (player == null) return;
+
         bool canAfford = player.CurrentMana >= cardInstance.Data.manaCost;
 
         if (backgroundImage != null)
@@ -100,30 +97,45 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
             costText.color = canAfford ? Color.cyan : Color.red;
     }
 
+    // --- CLICK: Mulligan o DeckBuilder ---
     public void OnPointerClick(PointerEventData eventData)
     {
-        if (GameManager.Instance == null || !GameManager.Instance.IsMulliganPhase) return;
-        if (cardInstance == null) return;
+        if (GameManager.Instance == null) return;
 
-        isSelectedForMulligan = !isSelectedForMulligan;
-        GameManager.Instance.ToggleMulliganCard(cardInstance);
-
-        if (frameImage != null)
+        // Caso 1: Fase de Mulligan
+        if (GameManager.Instance.IsMulliganPhase)
         {
-            frameImage.color = isSelectedForMulligan
-                ? new Color(0.6f, 1f, 0.6f)
-                : Color.white;
+            if (cardInstance == null) return;
+
+            isSelectedForMulligan = !isSelectedForMulligan;
+            GameManager.Instance.ToggleMulliganCard(cardInstance);
+
+            if (frameImage != null)
+            {
+                frameImage.color = isSelectedForMulligan
+                    ? new Color(0.6f, 1f, 0.6f)
+                    : Color.white;
+            }
+
+            Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
+            return;
         }
 
-        Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
+        // Caso 2: DeckBuilder (callback)
+        if (OnCardClicked != null && cardInstance != null)
+        {
+            OnCardClicked.Invoke(cardInstance.Data);
+        }
     }
 
+    // --- DRAG & DROP ---
     public void OnBeginDrag(PointerEventData eventData)
     {
-        if (GameManager.Instance != null && GameManager.Instance.IsMulliganPhase) return;
+        if (GameManager.Instance == null || GameManager.Instance.Player1 == null) return;
+        if (GameManager.Instance.IsMulliganPhase) return;
 
         Debug.Log("[Carta] OnBeginDrag iniciado.");
-        if (cardInstance == null || GameManager.Instance == null) return;
+        if (cardInstance == null) return;
 
         if (GameManager.Instance.Player1.CurrentMana < cardInstance.Data.manaCost)
         {

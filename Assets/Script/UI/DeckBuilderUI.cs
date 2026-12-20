@@ -1,38 +1,197 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections.Generic;
 
 public class DeckBuilderUI : MonoBehaviour
 {
-    [Header("Botones de Facción")]
-    public Button redButton;
-    public Button blueButton;
-    public Button whiteButton;
-    public Button greenButton;
+    [Header("Referencias UI")]
+    public Transform collectionGrid;
+    public Transform deckList;
+    public Text deckCountText;
+    public Text factionText;
+    public Button saveButton;
+    public Button playButton;
+    public Button backButton;
+    public GameObject cardButtonPrefab;
 
-    [Header("Texto de Estado")]
-    public Text statusText;
+    [Header("Panel de Mulligan")]
+    public GameObject mulliganPanel;
+
+    [Header("Configuración")]
+    public Faction currentFaction = Faction.Red_Ash;
+
+    private CardLibrary library;
+    private List<CardData> allCards;
+    private List<CardData> currentDeck = new List<CardData>();
+    private bool initialized = false;
 
     private void Start()
     {
-        if (redButton != null) redButton.onClick.AddListener(() => SelectFaction(Faction.Red_Ash));
-        if (blueButton != null) blueButton.onClick.AddListener(() => SelectFaction(Faction.Blue_Ethereal));
-        if (whiteButton != null) whiteButton.onClick.AddListener(() => SelectFaction(Faction.White_Order));
-        if (greenButton != null) greenButton.onClick.AddListener(() => SelectFaction(Faction.Green_Weavers));
+        if (saveButton != null) saveButton.onClick.AddListener(SaveDeck);
+        if (playButton != null) playButton.onClick.AddListener(PlayGame);
+        if (backButton != null) backButton.onClick.AddListener(BackToFactionSelection);
     }
 
-    private void SelectFaction(Faction faction)
+    private void OnEnable()
     {
-        if (statusText != null) statusText.text = $"Facción seleccionada: {faction}";
-        Debug.Log($"[DeckBuilder] Facción seleccionada: {faction}");
-
-        if (GameManager.Instance != null)
+        if (!initialized)
         {
-            GameManager.Instance.StartNewGameWithFaction(faction);
+            library = ScriptableObject.CreateInstance<CardLibrary>();
+            allCards = library.CreateCardsForFaction(currentFaction);
+            initialized = true;
         }
 
+        LoadFaction(currentFaction);
+    }
+
+    private void LoadFaction(Faction faction)
+    {
+        allCards = library.CreateCardsForFaction(faction);
+        currentFaction = faction;
+        if (factionText != null) factionText.text = faction.ToString();
+        currentDeck.Clear();
+
+        var loaded = DeckStorage.LoadDeck(library, out Faction savedFaction);
+        if (loaded != null && savedFaction == faction)
+        {
+            currentDeck = SanitizeDeck(loaded);
+            Debug.Log($"[DeckBuilderUI] Mazo cargado y sanitizado: {currentDeck.Count} cartas");
+        }
+
+        RefreshCollection();
+        RefreshDeckList();
+    }
+
+    private List<CardData> SanitizeDeck(List<CardData> deck)
+    {
+        List<CardData> sanitized = new List<CardData>();
+        Dictionary<CardData, int> counts = new Dictionary<CardData, int>();
+
+        foreach (var card in deck)
+        {
+            if (card == null) continue;
+            if (card.faction != currentFaction && card.faction != Faction.None) continue;
+
+            if (!counts.ContainsKey(card)) counts[card] = 0;
+
+            if (counts[card] < DeckManager.MAX_COPIES_PER_CARD)
+            {
+                counts[card]++;
+                sanitized.Add(card);
+            }
+            else
+            {
+                Debug.LogWarning($"[DeckBuilderUI] Eliminando copia excedente de {card.cardName}");
+            }
+        }
+
+        return sanitized;
+    }
+
+    private void RefreshCollection()
+    {
+        if (collectionGrid == null) return;
+
+        foreach (Transform child in collectionGrid) Destroy(child.gameObject);
+
+        foreach (var card in allCards)
+        {
+            if (card.faction != currentFaction && card.faction != Faction.None) continue;
+
+            GameObject btnGO = Instantiate(cardButtonPrefab, collectionGrid);
+            CardView view = btnGO.GetComponent<CardView>();
+            if (view != null)
+            {
+                view.Setup(new CardInstance(card));
+                view.OnCardClicked += (data) =>
+                {
+                    Debug.Log($"[DeckBuilderUI] Click en {data.cardName}");
+                    TryAddCard(data);
+                };
+            }
+        }
+    }
+
+    private void RefreshDeckList()
+    {
+        if (deckList == null) return;
+
+        foreach (Transform child in deckList) Destroy(child.gameObject);
+
+        foreach (var card in currentDeck)
+        {
+            GameObject btnGO = Instantiate(cardButtonPrefab, deckList);
+            CardView view = btnGO.GetComponent<CardView>();
+            if (view != null)
+            {
+                view.Setup(new CardInstance(card));
+                view.OnCardClicked += (data) => TryRemoveCard(data);
+            }
+        }
+
+        if (deckCountText != null)
+            deckCountText.text = $"{currentDeck.Count}/{DeckManager.DECK_SIZE}";
+    }
+
+    private void TryAddCard(CardData card)
+    {
+        if (currentDeck.Count >= DeckManager.DECK_SIZE)
+        {
+            Debug.Log("[DeckBuilderUI] Mazo lleno (40 cartas).");
+            return;
+        }
+
+        if (DeckManager.CountCopies(currentDeck, card) >= DeckManager.MAX_COPIES_PER_CARD)
+        {
+            Debug.Log($"[DeckBuilderUI] Máximo {DeckManager.MAX_COPIES_PER_CARD} copias de {card.cardName}.");
+            return;
+        }
+
+        currentDeck.Add(card);
+        Debug.Log($"[DeckBuilderUI] Carta añadida: {card.cardName} ({currentDeck.Count}/{DeckManager.DECK_SIZE})");
+        RefreshDeckList();
+    }
+
+    private void TryRemoveCard(CardData card)
+    {
+        if (currentDeck.Remove(card))
+        {
+            Debug.Log($"[DeckBuilderUI] Carta quitada: {card.cardName} ({currentDeck.Count}/{DeckManager.DECK_SIZE})");
+            RefreshDeckList();
+        }
+    }
+
+    private void SaveDeck()
+    {
+        if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
+        {
+            Debug.LogError($"[DeckBuilderUI] Mazo inválido: {error}");
+            return;
+        }
+
+        DeckStorage.SaveDeck(currentFaction, currentDeck);
+        Debug.Log("[DeckBuilderUI] Mazo guardado correctamente.");
+    }
+
+    private void PlayGame()
+    {
+        if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
+        {
+            Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
+            return;
+        }
+
+        DeckStorage.SaveDeck(currentFaction, currentDeck);
+
         gameObject.SetActive(false);
-        
-        if (FactionThemeManager.Instance != null)
-    FactionThemeManager.Instance.ApplyTheme(faction);
+
+        if (mulliganPanel != null) mulliganPanel.SetActive(true);
+
+        GameManager.Instance.StartNewGameWithFaction(currentFaction);
+    }
+
+    private void BackToFactionSelection()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
     }
 }
