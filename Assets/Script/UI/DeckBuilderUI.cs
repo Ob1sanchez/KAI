@@ -51,7 +51,7 @@ public class DeckBuilderUI : MonoBehaviour
         if (factionText != null) factionText.text = faction.ToString();
         currentDeck.Clear();
 
-        var loaded = DeckStorage.LoadDeck(library, out Faction savedFaction);
+        var loaded = DeckStorage.LoadDeckForFaction(library, faction, out Faction savedFaction);
         if (loaded != null && savedFaction == faction)
         {
             currentDeck = SanitizeDeck(loaded);
@@ -175,6 +175,7 @@ public class DeckBuilderUI : MonoBehaviour
 
     private void PlayGame()
     {
+        // Validar antes de ocultar (si es inválido, el panel sigue visible)
         if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
         {
             Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
@@ -183,10 +184,13 @@ public class DeckBuilderUI : MonoBehaviour
 
         DeckStorage.SaveDeck(currentFaction, currentDeck);
 
+        // Ocultar el DeckBuilderPanel
         gameObject.SetActive(false);
 
+        // Mostrar el MulliganPanel
         if (mulliganPanel != null) mulliganPanel.SetActive(true);
 
+        // Iniciar la partida
         GameManager.Instance.StartNewGameWithFaction(currentFaction);
     }
 

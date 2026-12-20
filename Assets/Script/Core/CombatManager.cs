@@ -19,8 +19,7 @@ public class CombatManager : MonoBehaviour
 
         if (isPlayerUnit)
         {
-            if (unit.IsTapped) return; 
-
+            if (unit.IsTapped) return;
             if (selectedAttacker != null) selectedAttacker.SetSelected(false);
             selectedAttacker = unit;
             unit.SetSelected(true);
@@ -28,7 +27,7 @@ public class CombatManager : MonoBehaviour
         }
         else
         {
-            // --- GUARDIA: Si el rival tiene una unidad con Guardia, solo esa puede ser atacada ---
+            // --- GUARDIA: bloquea ataques a otras unidades ---
             var rivalPlayer = GameManager.Instance.Player2;
             if (rivalPlayer.HasGuardUnitOnBoard() && !unit.IsGuardUnit())
             {
@@ -46,7 +45,6 @@ public class CombatManager : MonoBehaviour
     {
         if (selectedAttacker == null) return;
 
-        // --- GUARDIA: No puedes atacar al Núcleo si el rival tiene Guardia ---
         if (GameManager.Instance.Player2.HasGuardUnitOnBoard())
         {
             Debug.Log("[Combate] ¡El Núcleo está protegido por una unidad con Guardia!");
@@ -81,9 +79,5 @@ public class CombatManager : MonoBehaviour
 
         if (defender != null) defender.TakeDamage(attackerAtk);
         if (attacker != null) attacker.TakeDamage(defenderAtk);
-                if (ActionLog.Instance != null)
-        {
-            ActionLog.Instance.AddEntry($"¡Choque! {attacker.name} vs {defender.name} ({attackerAtk} / {defenderAtk}).");
-        }
     }
 }

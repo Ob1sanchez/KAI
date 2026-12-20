@@ -15,45 +15,27 @@ public class TurnManager : MonoBehaviour
 
     public static TurnManager InstanceRef { get; private set; }
 
-    private void Awake()
-    {
-        InstanceRef = this;
-        Debug.Log("[TurnManager] Awake ejecutado");
-    }
+    private void Awake() => InstanceRef = this;
 
     public void BeginGame()
     {
-        Debug.Log("[TurnManager] BeginGame() llamado. ActivePlayerID = " + ActivePlayerID);
+        Debug.Log("[TurnManager] BeginGame() llamado");
         StartTurn(ActivePlayerID);
     }
 
     public void StartTurn(int playerId)
     {
-        if (GameManager.Instance == null)
-        {
-            Debug.LogError("[TurnManager] GameManager.Instance es null en StartTurn.");
-            return;
-        }
-
-        Debug.Log($"[TurnManager] StartTurn({playerId}) ejecutado. IsGameOver = {GameManager.Instance.IsGameOver}, IsMulligan = {GameManager.Instance.IsMulliganPhase}");
-
         if (GameManager.Instance.IsGameOver) return;
-        if (GameManager.Instance.IsMulliganPhase)
-        {
-            Debug.LogWarning("[TurnManager] No se puede iniciar turno durante el mulligan.");
-            return;
-        }
 
         ActivePlayerID = playerId;
         var player = GameManager.Instance.GetPlayer(playerId);
-        
         GameManager.Instance.ResetTurnLimits(playerId);
 
         ChangePhase(GamePhase.Start);
         player.RefillMana();
-        
+
         foreach (var card in player.Board) card.IsTapped = false;
-        
+
         GameManager.Instance.NotifyManaChanged(playerId);
         GameManager.Instance.NotifyTurnStarted(playerId);
 
@@ -63,9 +45,7 @@ public class TurnManager : MonoBehaviour
         ChangePhase(GamePhase.Action);
 
         if (playerId == 2)
-        {
             StartCoroutine(BotTurnRoutine());
-        }
     }
 
     private IEnumerator BotTurnRoutine()
@@ -76,33 +56,41 @@ public class TurnManager : MonoBehaviour
 
         if (!bot.HasPlayedUnitThisTurn && bot.Board.Count < 2)
         {
-            CardInstance cardToPlay = bot.Hand.Find(c => c.Data.cardType == CardType.Unit && c.Data.manaCost <= bot.CurrentMana);
+            CardInstance cardToPlay = bot.Hand.Find(c =>
+                (c.Data.cardType == CardType.Unit || c.Data.cardType == CardType.Spell) &&
+                c.Data.manaCost <= bot.CurrentMana);
+
             if (cardToPlay != null)
             {
-                Transform emptySlot = null;
-                DummyBot dummyBot = FindAnyObjectByType<DummyBot>();
-                if (dummyBot != null && dummyBot.rivalSlots != null)
+                if (cardToPlay.Data.cardType == CardType.Spell)
                 {
-                    foreach (Transform slot in dummyBot.rivalSlots)
+                    // --- NUEVO: Hechizo Rápido / normal en turno del bot ---
+                    bool played = GameManager.Instance.PlayCardToBoard(2, cardToPlay);
+                    if (played) Debug.Log($"[Bot] Lanzó hechizo {cardToPlay.Data.cardName}");
+                }
+                else
+                {
+                    Transform emptySlot = null;
+                    DummyBot dummyBot = FindAnyObjectByType<DummyBot>();
+                    if (dummyBot != null && dummyBot.rivalSlots != null)
                     {
-                        if (slot != null && slot.childCount == 0)
+                        foreach (Transform slot in dummyBot.rivalSlots)
                         {
-                            emptySlot = slot;
-                            break;
+                            if (slot != null && slot.childCount == 0) { emptySlot = slot; break; }
                         }
                     }
-                }
 
-                if (emptySlot != null && GameManager.Instance.PlayCardToBoard(2, cardToPlay))
-                {
-                    GameObject newUnit = Instantiate(dummyBot.rivalUnitPrefab, emptySlot);
-                    UnitView view = newUnit.GetComponent<UnitView>();
-                    if (view != null)
+                    if (emptySlot != null && GameManager.Instance.PlayCardToBoard(2, cardToPlay))
                     {
-                        view.Setup(cardToPlay, false);
-                        view.OnSummon();
+                        GameObject newUnit = Instantiate(dummyBot.rivalUnitPrefab, emptySlot);
+                        UnitView view = newUnit.GetComponent<UnitView>();
+                        if (view != null)
+                        {
+                            view.Setup(cardToPlay, false);
+                            view.OnSummon();
+                        }
+                        Debug.Log($"[Bot] Ha jugado {cardToPlay.Data.cardName}.");
                     }
-                    Debug.Log($"[Bot] Ha jugado {cardToPlay.Data.cardName}.");
                 }
             }
         }
@@ -127,6 +115,11 @@ public class TurnManager : MonoBehaviour
         if (CurrentPhase != GamePhase.Action || GameManager.Instance.IsGameOver) return;
 
         ChangePhase(GamePhase.End);
+
+        // --- NUEVO: Limpiar buffs temporales del jugador que termina ---
+        GameManager.Instance.OnEndTurn(ActivePlayerID);
+
+        // --- NUEVO: Núcleo +1 Energía al final de cada turno ---
         GameManager.Instance.AddCoreEnergy(1);
 
         int nextPlayer = ActivePlayerID == 1 ? 2 : 1;
@@ -137,6 +130,5 @@ public class TurnManager : MonoBehaviour
     {
         CurrentPhase = newPhase;
         OnPhaseChanged?.Invoke(newPhase);
-        Debug.Log($"[TurnManager] Jugador {ActivePlayerID} - Fase: {newPhase}");
     }
 }

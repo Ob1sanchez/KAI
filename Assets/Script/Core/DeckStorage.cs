@@ -11,40 +11,45 @@ public class DeckData
 
 public static class DeckStorage
 {
-    private static string FilePath => Path.Combine(Application.persistentDataPath, "deck.json");
+    private static string FilePath(Faction faction) =>
+        Path.Combine(Application.persistentDataPath, $"deck_{faction}.json");
 
+    // --- Guardar mazo de una facción ---
     public static void SaveDeck(Faction faction, List<CardData> deck)
     {
         DeckData data = new DeckData();
         data.faction = faction.ToString();
         data.cardNames = new List<string>();
+
         foreach (var card in deck)
             data.cardNames.Add(card.cardName);
 
         string json = JsonUtility.ToJson(data, true);
-        File.WriteAllText(FilePath, json);
-        Debug.Log($"[DeckStorage] Mazo guardado en {FilePath}");
+        File.WriteAllText(FilePath(faction), json);
+        Debug.Log($"[DeckStorage] Mazo guardado en {FilePath(faction)} ({deck.Count} cartas)");
     }
 
-    public static List<CardData> LoadDeck(CardLibrary library, out Faction faction)
+    // --- Cargar mazo de una facción específica ---
+    public static List<CardData> LoadDeckForFaction(CardLibrary library, Faction faction, out Faction savedFaction)
     {
-        faction = Faction.Red_Ash;
-        if (!File.Exists(FilePath))
+        savedFaction = faction;
+        string path = FilePath(faction);
+
+        if (!File.Exists(path))
         {
-            Debug.Log("[DeckStorage] No hay mazo guardado.");
+            Debug.Log($"[DeckStorage] No hay mazo guardado para {faction}.");
             return null;
         }
 
-        string json = File.ReadAllText(FilePath);
+        string json = File.ReadAllText(path);
         DeckData data = JsonUtility.FromJson<DeckData>(json);
 
         if (data == null || data.cardNames == null) return null;
 
-        if (System.Enum.TryParse(data.faction, out Faction parsedFaction))
-            faction = parsedFaction;
+        if (System.Enum.TryParse(data.faction, out Faction parsed))
+            savedFaction = parsed;
 
-        // Reconstruir el mazo desde los nombres
-        List<CardData> allCards = library.CreateRedAshCards(); // Por ahora solo Red_Ash
+        List<CardData> allCards = library.CreateCardsForFaction(faction);
         List<CardData> deck = new List<CardData>();
 
         foreach (string name in data.cardNames)
@@ -53,16 +58,39 @@ public static class DeckStorage
             if (found != null) deck.Add(found);
         }
 
-        Debug.Log($"[DeckStorage] Mazo cargado: {deck.Count} cartas, facción {faction}");
+        Debug.Log($"[DeckStorage] Mazo cargado para {faction}: {deck.Count} cartas");
         return deck;
     }
 
-    public static void DeleteDeck()
+    // --- Compatibilidad: cargar el último mazo guardado (busca cualquier facción) ---
+    public static List<CardData> LoadDeck(CardLibrary library, out Faction faction)
     {
-        if (File.Exists(FilePath))
+        faction = Faction.Red_Ash;
+
+        // Buscar en orden de facciones
+        Faction[] allFactions = { Faction.Red_Ash, Faction.Blue_Ethereal, Faction.White_Order, Faction.Green_Weavers };
+        foreach (var f in allFactions)
         {
-            File.Delete(FilePath);
-            Debug.Log("[DeckStorage] Mazo eliminado.");
+            string path = FilePath(f);
+            if (File.Exists(path))
+            {
+                faction = f;
+                return LoadDeckForFaction(library, f, out _);
+            }
+        }
+
+        Debug.Log("[DeckStorage] No hay ningún mazo guardado.");
+        return null;
+    }
+
+    // --- Borrar mazo de una facción ---
+    public static void DeleteDeck(Faction faction)
+    {
+        string path = FilePath(faction);
+        if (File.Exists(path))
+        {
+            File.Delete(path);
+            Debug.Log($"[DeckStorage] Mazo de {faction} eliminado.");
         }
     }
 }

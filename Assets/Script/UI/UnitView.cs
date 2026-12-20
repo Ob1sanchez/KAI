@@ -10,14 +10,12 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
     public Image backgroundImage;
     public Text keywordText;
 
-    // --- NUEVO: Arte de Unidad y Tinte por Facción ---
     [Header("Arte de Unidad")]
     [SerializeField] private Image frameImage;
     [SerializeField] private Color colorRojo = new Color(0.6f, 0f, 0f);
     [SerializeField] private Color colorAzul = new Color(0f, 0.2f, 0.6f);
     [SerializeField] private Color colorBlanco = new Color(0.9f, 0.9f, 0.9f);
     [SerializeField] private Color colorVerde = new Color(0f, 0.4f, 0.2f);
-    // ------------------------------------------------
 
     private CardInstance cardInstance;
     private bool isPlayerUnit;
@@ -31,27 +29,21 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
         cardInstance = instance;
         isPlayerUnit = isPlayer;
         deathAnimation = GetComponent<DeathAnimation>();
-        
-        if (backgroundImage != null)
-{
-    Color c = backgroundImage.color;
-    c.a = 1f;
-    backgroundImage.color = c;
-}
-        
+
         UpdateUI();
         ApplyFactionColor(instance.Data.faction);
     }
 
     private void UpdateUI()
     {
-        if (attackText != null) attackText.text = cardInstance.CurrentAttack.ToString();
+        if (attackText != null) attackText.text = cardInstance.GetAttack().ToString();
         if (healthText != null) healthText.text = cardInstance.CurrentHealth.ToString();
 
         if (keywordText != null)
         {
             if (cardInstance.Data.hasGuard) keywordText.text = "GUARDIA";
             else if (cardInstance.Data.hasBlast) keywordText.text = "RÁFAGA";
+            else if (cardInstance.Data.isFast) keywordText.text = "RÁPIDO";
             else keywordText.text = "";
         }
     }
@@ -70,7 +62,7 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
         if (frameImage != null) frameImage.color = c;
     }
 
-    public int GetAttack() => cardInstance.CurrentAttack;
+    public int GetAttack() => cardInstance.GetAttack();
     public bool IsGuardUnit() => cardInstance != null && cardInstance.Data.hasGuard;
 
     public void Tap()
@@ -92,15 +84,12 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
         if (cardInstance.CurrentHealth <= 0)
         {
             Debug.Log($"[Combate] {cardInstance.Data.cardName} ha muerto.");
-            
-            // Registrar en el historial
             if (ActionLog.Instance != null)
-            {
                 ActionLog.Instance.AddEntry($"{cardInstance.Data.cardName} ha muerto (+1 Núcleo).");
-            }
 
+            // --- NUEVO: Notificar muerte al GameManager (equipo + Núcleo) ---
             if (GameManager.Instance != null)
-                GameManager.Instance.AddCoreEnergy(1);
+                GameManager.Instance.OnUnitDestroyed(isPlayerUnit ? 1 : 2, cardInstance);
 
             if (deathAnimation != null)
             {
@@ -114,19 +103,25 @@ public class UnitView : MonoBehaviour, IPointerClickHandler
         }
     }
 
+    public void Heal(int amount)
+    {
+        cardInstance.Heal(amount);
+        UpdateUI();
+    }
+
     public void SetSelected(bool selected)
     {
         if (backgroundImage != null)
-            backgroundImage.color = selected 
-                ? Color.yellow 
-               : (isPlayerUnit ? Color.white : new Color(1f, 0.6f, 0.6f, 1f)); // Blanco o rojo opaco
+            backgroundImage.color = selected
+                ? Color.yellow
+                : (isPlayerUnit ? Color.white : new Color(1f, 0.6f, 0.6f));
     }
 
     private void UpdateVisualState()
-        {
-            if (backgroundImage != null && isTapped)
-                backgroundImage.color = new Color(0.2f, 0.2f, 0.2f);
-        }
+    {
+        if (backgroundImage != null && isTapped)
+            backgroundImage.color = new Color(0.2f, 0.2f, 0.2f);
+    }
 
     public void OnSummon()
     {

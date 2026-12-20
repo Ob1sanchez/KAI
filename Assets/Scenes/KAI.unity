@@ -2263,8 +2263,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.6, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -10, y: -40}
-  m_SizeDelta: {x: -60, y: 320}
+  m_AnchoredPosition: {x: 2.500002, y: -10}
+  m_SizeDelta: {x: -35.000004, y: -20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &473329101
 MonoBehaviour:
@@ -9571,6 +9571,7 @@ MonoBehaviour:
   playButton: {fileID: 98341366}
   backButton: {fileID: 256320200}
   cardButtonPrefab: {fileID: 7118493776346949945, guid: 8f0fe00afa31f7c47a3db4396360a1fd, type: 3}
+  mulliganPanel: {fileID: 1932733777}
   currentFaction: 1
 --- !u!1 &1734021548
 GameObject:
@@ -10912,7 +10913,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MulliganUI
   confirmButton: {fileID: 1666629298}
   messageText: {fileID: 1694004426}
-  confirmButtonText: {fileID: 1823488166}
 --- !u!114 &1932733780
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11201,8 +11201,8 @@ RectTransform:
   - {fileID: 1932733778}
   - {fileID: 1605677337}
   - {fileID: 544655920}
-  - {fileID: 790147421}
   - {fileID: 1716304879}
+  - {fileID: 790147421}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
