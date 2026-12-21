@@ -39,7 +39,7 @@ public static class ApplyStyleToSceneEditor
         }
 
         // Aplicar a las cartas/prefabs en escena si las hay
-        foreach (var img in Object.FindObjectsByType<Image>(FindObjectsSortMode.None))
+       foreach (var img in Object.FindObjectsByType<Image>(FindObjectsInactive.Include))
         {
             if (img == null) continue;
             if (img.name == "CoreFill" && config.coreRingMask != null)

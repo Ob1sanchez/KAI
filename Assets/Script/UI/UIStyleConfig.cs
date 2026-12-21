@@ -73,6 +73,9 @@ public class UIStyleConfig : ScriptableObject
     public Sprite factionIconBlue;
     public Sprite factionIconGreen;
 
+    [Header("Cartas — Coste")]
+    public Sprite cardCostBg;
+
     [Header("Cartas — Marcos por tipo")]
     public Sprite cardFrameBase;
     public Sprite cardFrameUnit;

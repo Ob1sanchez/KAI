@@ -7,15 +7,33 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [Header("Textos y Fondo")]
     public Text nameText;
     public Text costText;
+    public Text descriptionText;
+    public Text attackText;
+    public Text healthText;
+    public Text typeText;
     public Image backgroundImage;
 
+    [Header("Coste")]
+    [SerializeField] private Image costBadge;
+
     [Header("Arte de Carta")]
+    [SerializeField] private Image artImage;
     [SerializeField] private Image frameImage;
     [SerializeField] private Image factionTint;
+    [SerializeField] private Image factionIcon;
+
+    [Header("Colores de Facción")]
     [SerializeField] private Color colorRojo = new Color(0.6f, 0f, 0f);
     [SerializeField] private Color colorAzul = new Color(0f, 0.2f, 0.6f);
     [SerializeField] private Color colorBlanco = new Color(0.9f, 0.9f, 0.9f);
     [SerializeField] private Color colorVerde = new Color(0f, 0.4f, 0.2f);
+
+    [Header("Marcos por tipo (opcional)")]
+    [SerializeField] private Sprite frameUnit;
+    [SerializeField] private Sprite frameSpell;
+    [SerializeField] private Sprite frameArtifact;
+    [SerializeField] private Sprite frameEquipment;
+    [SerializeField] private Sprite framePassive;
 
     private CardInstance cardInstance;
     private Transform originalParent;
@@ -23,7 +41,6 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     private bool isPlayed = false;
     private bool isSelectedForMulligan = false;
 
-    // --- Callback para DeckBuilder ---
     public System.Action<CardData> OnCardClicked;
 
     public void Setup(CardInstance instance)
@@ -40,8 +57,88 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
 
         if (nameText != null) nameText.text = instance.Data.cardName;
         if (costText != null) costText.text = instance.Data.manaCost.ToString();
+        if (attackText != null) attackText.text = instance.Data.attack.ToString();
+        if (healthText != null) healthText.text = instance.Data.health.ToString();
 
-        // Asegurar que todos los Image de la carta reciban raycast
+        string desc = !string.IsNullOrEmpty(instance.Data.effectDescription)
+            ? instance.Data.effectDescription
+            : instance.Data.description;
+        if (descriptionText != null) descriptionText.text = desc ?? "";
+
+        if (typeText != null)
+        {
+            string kw = instance.Data.keyword != Keyword.None ? $" — {instance.Data.keyword}" : "";
+            typeText.text = $"{instance.Data.cardType}{kw}";
+        }
+
+        // Badge de coste desde UIStyleConfig
+        if (costBadge != null)
+        {
+            var config = UIStyleApplier.Config;
+            if (config != null && config.cardCostBg != null)
+            {
+                costBadge.sprite = config.cardCostBg;
+                costBadge.color = Color.white;
+                costBadge.type = Image.Type.Simple;
+            }
+            else if (costBadge.sprite != null)
+            {
+                costBadge.color = Color.white;
+            }
+        }
+        Debug.Log($"[CardView] {instance.Data.cardName} | costBadge={(costBadge != null)} | sprite={(costBadge != null && costBadge.sprite != null ? costBadge.sprite.name : "NULL")} | color={(costBadge != null ? costBadge.color.ToString() : "-")} | config={(UIStyleApplier.Config != null)}");
+
+        // Arte
+        if (artImage != null)
+        {
+            artImage.sprite = instance.Data.artSprite;
+            artImage.color = instance.Data.artSprite != null ? Color.white : new Color(0.2f, 0.2f, 0.25f, 1f);
+        }
+
+        // Marco desde UIStyleConfig o fallback
+        if (frameImage != null)
+        {
+            Sprite frame = null;
+            var config = UIStyleApplier.Config;
+
+            if (config != null)
+            {
+                switch (instance.Data.cardType)
+                {
+                    case CardType.Unit: frame = config.cardFrameUnit; break;
+                    case CardType.Spell: frame = config.cardFrameSpell; break;
+                    case CardType.Artifact: frame = config.cardFrameArtifact; break;
+                }
+            }
+
+            if (frame == null) frame = GetFrameForType(instance.Data.cardType);
+            if (frame != null)
+            {
+                frameImage.sprite = frame;
+                frameImage.color = Color.white;
+            }
+        }
+
+        // Icono de facción desde UIStyleConfig o fallback a color
+        if (factionIcon != null)
+        {
+            Sprite icon = null;
+            var config = UIStyleApplier.Config;
+            if (config != null) icon = config.GetFactionIcon(instance.Data.faction);
+
+            if (icon != null)
+            {
+                factionIcon.sprite = icon;
+                factionIcon.color = Color.white;
+                factionIcon.enabled = true;
+            }
+            else
+            {
+                factionIcon.sprite = null;
+                factionIcon.color = GetFactionColor(instance.Data.faction);
+            }
+        }
+
         Image[] images = GetComponentsInChildren<Image>(true);
         foreach (var img in images)
         {
@@ -62,19 +159,33 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         }
     }
 
-    private void ApplyFactionColor(Faction faction)
+    private Sprite GetFrameForType(CardType type)
     {
-        Color c = Color.white;
+        switch (type)
+        {
+            case CardType.Unit: return frameUnit;
+            case CardType.Spell: return frameSpell;
+            case CardType.Artifact: return frameArtifact;
+            default: return frameUnit;
+        }
+    }
+
+    private Color GetFactionColor(Faction faction)
+    {
         switch (faction)
         {
-            case Faction.Red_Ash:       c = colorRojo; break;
-            case Faction.Blue_Ethereal: c = colorAzul; break;
-            case Faction.White_Order:   c = colorBlanco; break;
-            case Faction.Green_Weavers: c = colorVerde; break;
-            default:                    c = Color.gray; break;
+            case Faction.Red_Ash: return colorRojo;
+            case Faction.Blue_Ethereal: return colorAzul;
+            case Faction.White_Order: return colorBlanco;
+            case Faction.Green_Weavers: return colorVerde;
+            default: return Color.gray;
         }
-        if (factionTint != null) factionTint.color = c;
-        if (frameImage != null) frameImage.color = c;
+    }
+
+    private void ApplyFactionColor(Faction faction)
+    {
+        Color c = GetFactionColor(faction);
+        if (factionTint != null) factionTint.color = new Color(c.r, c.g, c.b, 0.08f);
     }
 
     private void OnDestroy()
@@ -97,32 +208,31 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
             costText.color = canAfford ? Color.cyan : Color.red;
     }
 
-    // --- CLICK: Mulligan o DeckBuilder ---
     public void OnPointerClick(PointerEventData eventData)
-{
-    // 1) Prioridad: si hay callback de DeckBuilder asignado, úsalo SIEMPRE
-    if (OnCardClicked != null && cardInstance != null)
     {
-        OnCardClicked.Invoke(cardInstance.Data);
-        return;
+        if (OnCardClicked != null && cardInstance != null)
+        {
+            OnCardClicked.Invoke(cardInstance.Data);
+            return;
+        }
+
+        if (GameManager.Instance == null) return;
+
+        if (GameManager.Instance.IsMulliganPhase)
+        {
+            if (cardInstance == null) return;
+
+            isSelectedForMulligan = !isSelectedForMulligan;
+            GameManager.Instance.ToggleMulliganCard(cardInstance);
+
+            if (frameImage != null)
+                frameImage.color = isSelectedForMulligan ? new Color(0.6f, 1f, 0.6f) : Color.white;
+
+            Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
+            return;
+        }
     }
 
-    // 2) Si no hay callback, entonces sí es juego real (Mulligan / etc.)
-    if (GameManager.Instance == null) return;
-
-    if (GameManager.Instance.IsMulliganPhase)
-    {
-        if (cardInstance == null) return;
-        isSelectedForMulligan = !isSelectedForMulligan;
-        GameManager.Instance.ToggleMulliganCard(cardInstance);
-        if (frameImage != null)
-            frameImage.color = isSelectedForMulligan ? new Color(0.6f, 1f, 0.6f) : Color.white;
-        Debug.Log($"[Mulligan] Carta {(isSelectedForMulligan ? "seleccionada" : "deseleccionada")}: {cardInstance.Data.cardName}");
-        return;
-    }
-}
-
-    // --- DRAG & DROP ---
     public void OnBeginDrag(PointerEventData eventData)
     {
         if (GameManager.Instance == null || GameManager.Instance.Player1 == null) return;

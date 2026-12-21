@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 887781751a5256c48bf913a834fc5fa7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7238562834400105871
+    second: ui_faction_icon_blue_0
+  - first:
+      213: -8162137109728182417
+    second: ui_faction_icon_blue_1
+  - first:
+      213: 4658773582212243612
+    second: ui_faction_icon_blue_2
+  - first:
+      213: 5868022808877724591
+    second: ui_faction_icon_blue_3
+  - first:
+      213: 2955518228546346960
+    second: ui_faction_icon_blue_4
+  - first:
+      213: -2860501007476843759
+    second: ui_faction_icon_blue_5
+  - first:
+      213: 422374329803241429
+    second: ui_faction_icon_blue_6
+  - first:
+      213: -5445963445706866046
+    second: ui_faction_icon_blue_7
+  - first:
+      213: -16510565725971514
+    second: ui_faction_icon_blue_8
+  - first:
+      213: -4570941106089794778
+    second: ui_faction_icon_blue_9
+  - first:
+      213: 5289625170795815843
+    second: ui_faction_icon_blue_10
+  - first:
+      213: 5213875496639510862
+    second: ui_faction_icon_blue_11
+  - first:
+      213: 8522428210790951930
+    second: ui_faction_icon_blue_12
+  - first:
+      213: -8087437447357179834
+    second: ui_faction_icon_blue_13
+  - first:
+      213: -4767255571198939776
+    second: ui_faction_icon_blue_14
+  - first:
+      213: -7277568343027619970
+    second: ui_faction_icon_blue_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 473
+        height: 478
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8553ccdb8a847460800000000000000
+      internalID: 7238562834400105871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 501
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f3e962b834abe80800000000000000
+      internalID: -8162137109728182417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 442
+        width: 17
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c902cb8c3e947a040800000000000000
+      internalID: 4658773582212243612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 495
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3fb0197a76f6150800000000000000
+      internalID: 5868022808877724591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_4
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 502
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df52bb7b2c140920800000000000000
+      internalID: 2955518228546346960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_5
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 477
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b12b14d757d48d0800000000000000
+      internalID: -2860501007476843759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_6
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 504
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d77a2217339cd500800000000000000
+      internalID: 422374329803241429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_7
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 498
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28241ee991d0c64b0800000000000000
+      internalID: -5445963445706866046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_8
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 501
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbdcda5ab755cff0800000000000000
+      internalID: -16510565725971514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_9
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 484
+        width: 71
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623694a2841c090c0800000000000000
+      internalID: -4570941106089794778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 486
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3ef343116886940800000000000000
+      internalID: 5289625170795815843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_11
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 482
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49bf40d3286b5840800000000000000
+      internalID: 5213875496639510862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_12
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 480
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb66ffcd4fb54670800000000000000
+      internalID: 8522428210790951930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_13
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 457
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648551f9d76a3cf80800000000000000
+      internalID: -8087437447357179834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_14
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 468
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d6f25e05e47ddb0800000000000000
+      internalID: -4767255571198939776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_faction_icon_blue_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77e5357622e00b90800000000000000
+      internalID: -7277568343027619970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_faction_icon_blue_0: 7238562834400105871
+      ui_faction_icon_blue_1: -8162137109728182417
+      ui_faction_icon_blue_10: 5289625170795815843
+      ui_faction_icon_blue_11: 5213875496639510862
+      ui_faction_icon_blue_12: 8522428210790951930
+      ui_faction_icon_blue_13: -8087437447357179834
+      ui_faction_icon_blue_14: -4767255571198939776
+      ui_faction_icon_blue_15: -7277568343027619970
+      ui_faction_icon_blue_2: 4658773582212243612
+      ui_faction_icon_blue_3: 5868022808877724591
+      ui_faction_icon_blue_4: 2955518228546346960
+      ui_faction_icon_blue_5: -2860501007476843759
+      ui_faction_icon_blue_6: 422374329803241429
+      ui_faction_icon_blue_7: -5445963445706866046
+      ui_faction_icon_blue_8: -16510565725971514
+      ui_faction_icon_blue_9: -4570941106089794778
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

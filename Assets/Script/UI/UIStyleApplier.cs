@@ -1,21 +1,21 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-public class UIStyleConfigLocator : MonoBehaviour
-{
-    public static UIStyleConfigLocator Instance { get; private set; }
-    public UIStyleConfig Config;
 
-    private void Awake()
-    {
-        if (Instance != null && Instance != this) { Destroy(gameObject); return; }
-        Instance = this;
-    }
-}
 
 public static class UIStyleApplier
 {
-    public static UIStyleConfig Config => UIStyleConfigLocator.Instance != null ? UIStyleConfigLocator.Instance.Config : null;
+    public static UIStyleConfig Config
+    {
+        get
+        {
+            if (UIStyleConfigLocator.Instance != null)
+                return UIStyleConfigLocator.Instance.Config;
+
+            var locator = Object.FindAnyObjectByType<UIStyleConfigLocator>();
+            return locator != null ? locator.Config : null;
+        }
+    }
 
     public static void ApplyBackground(Image img, string fieldName)
     {

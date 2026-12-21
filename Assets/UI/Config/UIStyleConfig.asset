@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3141adc070cf60f488e58a757b96f77d, type: 3}
   m_Name: UIStyleConfig
   m_EditorClassIdentifier: Assembly-CSharp::UIStyleConfig
-  buttonPrimaryNormal: {fileID: 0}
-  buttonPrimaryHover: {fileID: 0}
-  buttonPrimaryPressed: {fileID: 0}
-  buttonPrimaryDisabled: {fileID: 0}
+  buttonPrimaryNormal: {fileID: 4272801963903056173, guid: fcb89a5988babd84bb05cac23f4aa8cf, type: 3}
+  buttonPrimaryHover: {fileID: 5336163318632159905, guid: 7a7a1d33dadc25540aef982cbc7c2afb, type: 3}
+  buttonPrimaryPressed: {fileID: 394135150588182588, guid: e5a86e0a8db970341b08cb405b7f238f, type: 3}
+  buttonPrimaryDisabled: {fileID: -3034531690362066465, guid: 67f5f2defc367c54ab99776a1b6245f5, type: 3}
   buttonSecondaryNormal: {fileID: 0}
   buttonSecondaryHover: {fileID: 0}
   buttonSecondaryPressed: {fileID: 0}
@@ -59,14 +59,15 @@ MonoBehaviour:
   factionArtWhite: {fileID: 0}
   factionArtBlue: {fileID: 0}
   factionArtGreen: {fileID: 0}
-  factionIconRed: {fileID: 0}
-  factionIconWhite: {fileID: 0}
-  factionIconBlue: {fileID: 0}
-  factionIconGreen: {fileID: 0}
+  factionIconRed: {fileID: 7789610455381065184, guid: ced1e843fa7d3fb44824a2a71ad4d4ab, type: 3}
+  factionIconWhite: {fileID: 8941620186229050555, guid: 039f7697a3956b24d9f0cd376e877f43, type: 3}
+  factionIconBlue: {fileID: 7238562834400105871, guid: a63d5b9a20e9ba44e820c9a0e45c50e9, type: 3}
+  factionIconGreen: {fileID: -48215001566770370, guid: f5295a22df829e44583bdd20321b9b9d, type: 3}
+  cardCostBg: {fileID: -329727782309572726, guid: 9015915725d66e84585654a93b223d51, type: 3}
   cardFrameBase: {fileID: 0}
-  cardFrameUnit: {fileID: 0}
-  cardFrameSpell: {fileID: 0}
-  cardFrameArtifact: {fileID: 0}
+  cardFrameUnit: {fileID: -5482512013675169873, guid: 7157af8625d522b41973241de73b2056, type: 3}
+  cardFrameSpell: {fileID: -2427358104883041033, guid: 3df3508697f27d448998d1d58f99d14f, type: 3}
+  cardFrameArtifact: {fileID: -5943183798394526774, guid: 6b2665bc86845c14c92a7551c64a6c84, type: 3}
   cardFrameEquipment: {fileID: 0}
   cardFramePassive: {fileID: 0}
   cardBackRed: {fileID: 0}

@@ -4505,7 +4505,8 @@ MonoBehaviour:
   saveButton: {fileID: 92567111}
   playButton: {fileID: 1075291258}
   backButton: {fileID: 194419460}
-  cardButtonPrefab: {fileID: 7118493776346949945, guid: 8f0fe00afa31f7c47a3db4396360a1fd, type: 3}
+  cardButtonPrefab: {fileID: 7471273436762027217, guid: d7f90e7d9a94b414fb7e379b48ad37c6, type: 3}
+  deckRowPrefab: {fileID: 1528205714051079634, guid: 1ff30d55d255b274e934b1c6cf93fe7e, type: 3}
   manaCurveBars:
   - {fileID: 873608061}
   - {fileID: 856979507}
@@ -4522,7 +4523,6 @@ MonoBehaviour:
   - {fileID: 733891030}
   manaCurveMaxHeight: 40
   mulliganPanel: {fileID: 1473408297}
-  currentFaction: 1
   prevPageButton: {fileID: 1725882945}
   nextPageButton: {fileID: 514565188}
   pageText: {fileID: 571010527}
@@ -4533,7 +4533,8 @@ MonoBehaviour:
   - {fileID: 790791000}
   - {fileID: 284001509}
   - {fileID: 74619157}
-  deckRowPrefab: {fileID: 1528205714051079634, guid: 1ff30d55d255b274e934b1c6cf93fe7e, type: 3}
+  filterFactionIndex: -1
+  currentFaction: 1
 --- !u!114 &422771060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14773,7 +14774,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2ce7d05c2cedf44882bbef6b1364554, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DummyBot
-  rivalUnitPrefab: {fileID: 5152516023210254849, guid: 6dbec06510fd7df48b91c8a3668b6c8a, type: 3}
+  rivalUnitPrefab: {fileID: 7471273436762027217, guid: d7f90e7d9a94b414fb7e379b48ad37c6, type: 3}
   rivalSlots:
   - {fileID: 366020137}
   - {fileID: 995184854}
@@ -14900,7 +14901,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a0df84c140cdab049a8a0d08849dfbfc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BoardController
-  unitPrefab: {fileID: 5152516023210254849, guid: 6dbec06510fd7df48b91c8a3668b6c8a, type: 3}
+  unitPrefab: {fileID: 7471273436762027217, guid: d7f90e7d9a94b414fb7e379b48ad37c6, type: 3}
 --- !u!1 &1048118737
 GameObject:
   m_ObjectHideFlags: 0
@@ -16432,7 +16433,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1130701353}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 2058575779}
+  m_Script: {fileID: 11500000, guid: f4f414acfb3870748b7c3da90bac5120, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIStyleConfigLocator
   Config: {fileID: 11400000, guid: 0789a575b09de274aa525933fade7211, type: 2}
@@ -17891,7 +17892,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c10952868dc88c649ac08e987ea8294c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HandController
-  cardPrefab: {fileID: 7118493776346949945, guid: 8f0fe00afa31f7c47a3db4396360a1fd, type: 3}
+  cardPrefab: {fileID: 7471273436762027217, guid: d7f90e7d9a94b414fb7e379b48ad37c6, type: 3}
   playerBoardArea: {fileID: 0}
 --- !u!114 &1247529317
 MonoBehaviour:
@@ -26706,7 +26707,7 @@ MonoBehaviour:
   pageText: {fileID: 345719372}
   prevPageButton: {fileID: 1007340233}
   nextPageButton: {fileID: 2063464519}
-  cardButtonPrefab: {fileID: 7118493776346949945, guid: 8f0fe00afa31f7c47a3db4396360a1fd, type: 3}
+  cardButtonPrefab: {fileID: 7471273436762027217, guid: d7f90e7d9a94b414fb7e379b48ad37c6, type: 3}
   manaCurveBars:
   - {fileID: 1266042022}
   - {fileID: 1721261079}
@@ -28024,21 +28025,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2056861756}
   m_CullTransparentMesh: 1
---- !u!115 &2058575779
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: UIStyleConfigLocator
-  m_Namespace: 
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &2063464517
 GameObject:
   m_ObjectHideFlags: 0

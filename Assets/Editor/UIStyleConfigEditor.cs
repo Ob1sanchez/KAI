@@ -85,6 +85,8 @@ public static class UIStyleConfigEditor
             { "factionIconBlue", "ui_faction_icon_blue" },
             { "factionIconGreen", "ui_faction_icon_green" },
 
+            { "cardCostBg", "ui_card_cost_bg" },
+
             { "cardFrameBase", "card_frame_base" },
             { "cardFrameUnit", "ui_card_frame_unit" },
             { "cardFrameSpell", "ui_card_frame_spell" },
