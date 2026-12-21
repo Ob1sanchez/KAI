@@ -26713,11 +26713,20 @@ MonoBehaviour:
   - {fileID: 1595985594}
   - {fileID: 24480024}
   - {fileID: 123715504}
-  rarityValueTexts: []
   totalText: {fileID: 1107374204}
   addToDeckButton: {fileID: 1097960447}
   createDeckButton: {fileID: 1625524652}
   backButton: {fileID: 50973302}
+  filterPills:
+  - {fileID: 1861850570}
+  - {fileID: 2120233479}
+  - {fileID: 509260063}
+  - {fileID: 902869651}
+  - {fileID: 987770842}
+  - {fileID: 733849601}
+  - {fileID: 2006941441}
+  - {fileID: 737530431}
+  factionFilterButtons: []
   cardsPerPage: 15
 --- !u!114 &1948929593
 MonoBehaviour:
