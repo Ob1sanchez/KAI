@@ -34,7 +34,10 @@ public class MenuPrincipalUI : MonoBehaviour
     private void OnCollection()
     {
         Debug.Log("[MenuPrincipalUI] COLECCIÓN pulsado");
-        // Aquí iría el PanelColeccion si lo creamos
+        if (UIManager.Instance != null)
+            UIManager.Instance.ShowPanel("PanelColeccion");
+        else
+            Debug.LogWarning("[MenuPrincipalUI] UIManager.Instance es null.");
     }
 
     private void OnSettings()
