@@ -266,6 +266,7 @@ public class GameManager : MonoBehaviour
 
     public void AddCoreEnergy(int amount)
     {
+        Debug.Log($"[Núcleo] AddCoreEnergy({amount}) llamado. Antes={CoreEnergy}, desde:\n{System.Environment.StackTrace}");
         if (IsGameOver) return;
         CoreEnergy = Mathf.Min(CoreEnergy + amount, MaxCoreEnergy);
         OnCoreEnergyChanged?.Invoke(CoreEnergy);
@@ -280,14 +281,15 @@ public class GameManager : MonoBehaviour
         OnGameOver?.Invoke(winner);
         Debug.Log($"[FIN DEL JUEGO] El Núcleo ha estallado. Ganador: Jugador {winner}");
 
-        // --- NUEVO: Navegar al PanelResultado con UIManager ---
         if (UIManager.Instance != null)
         {
             UIManager.Instance.ShowPanel("PanelResultado");
+            var resultUI = FindAnyObjectByType<PanelResultadoUI>();
+            if (resultUI != null) resultUI.SetResult(winner);
         }
         else
         {
-            Debug.LogWarning("[GameManager] UIManager.Instance es null. No se puede mostrar el PanelResultado.");
+            Debug.LogWarning("[GameManager] UIManager.Instance es null.");
         }
     }
 }

@@ -1,58 +1,51 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-public class TurnTimer : MonoBehaviour
+public class TurnTimerUI : MonoBehaviour
 {
+    [Header("Referencias")]
     public Text timerText;
-    public float maxTurnTime = 60f;
+
+    [Header("Configuración")]
+    public float turnDuration = 60f; // segundos por turno
+    public bool countdown = true;
+
     private float currentTime;
-    private bool isRunning = false;
 
     private void Start()
     {
-        if (TurnManager.InstanceRef != null)
-        {
-            TurnManager.InstanceRef.OnPhaseChanged.AddListener(OnPhaseChanged);
-        }
-    }
-
-    private void OnPhaseChanged(GamePhase phase)
-    {
-        if (phase == GamePhase.Action)
-        {
-            currentTime = maxTurnTime;
-            isRunning = true;
-        }
-        else
-        {
-            isRunning = false;
-        }
+        currentTime = turnDuration;
+        UpdateText();
     }
 
     private void Update()
     {
-        if (!isRunning) return;
+        if (timerText == null) return;
 
-        currentTime -= Time.deltaTime;
-        if (currentTime <= 0)
+        if (countdown)
         {
-            currentTime = 0;
-            isRunning = false;
-            if (TurnManager.InstanceRef != null)
-                TurnManager.InstanceRef.EndTurn();
+            currentTime -= Time.deltaTime;
+            if (currentTime < 0f) currentTime = 0f;
+        }
+        else
+        {
+            currentTime += Time.deltaTime;
         }
 
-        if (timerText != null)
-        {
-            int minutes = Mathf.FloorToInt(currentTime / 60);
-            int seconds = Mathf.FloorToInt(currentTime % 60);
-            timerText.text = $"{minutes}:{seconds:00}";
-        }
+        UpdateText();
     }
 
-    private void OnDestroy()
+    public void ResetTimer()
     {
-        if (TurnManager.InstanceRef != null)
-            TurnManager.InstanceRef.OnPhaseChanged.RemoveListener(OnPhaseChanged);
+        currentTime = countdown ? turnDuration : 0f;
+        UpdateText();
+    }
+
+    private void UpdateText()
+    {
+        int seconds = Mathf.CeilToInt(currentTime);
+        int minutes = seconds / 60;
+        int secs = seconds % 60;
+        timerText.text = $"{minutes}:{secs:00}";
     }
 }

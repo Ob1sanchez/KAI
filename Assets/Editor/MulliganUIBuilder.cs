@@ -15,13 +15,11 @@ public class MulliganUIBuilder : EditorWindow
             return;
         }
 
-        // Panel principal
         var panel = CreateUIObject("MulliganPanel", canvas.transform);
         Stretch(panel);
         var bg = panel.AddComponent<Image>();
         bg.color = new Color(0.04f, 0.04f, 0.06f, 0.95f);
 
-        // Título
         var titleFrame = CreateUIObject("TitleFrame", panel.transform);
         SetRect(titleFrame, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(520, 70), new Vector2(0, -30));
         var titleFrameImg = titleFrame.AddComponent<Image>();
@@ -32,17 +30,14 @@ public class MulliganUIBuilder : EditorWindow
         title.fontStyle = FontStyle.Bold;
         title.color = new Color(0.95f, 0.85f, 0.6f, 1f);
 
-        // Subtítulo
         var subtitle = CreateText("SubtitleText", panel.transform, "SELECCIONA LAS CARTAS QUE DESEAS CAMBIAR", 20, TextAnchor.MiddleCenter);
         SetRect(subtitle.gameObject, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(700, 30), new Vector2(0, -110));
         subtitle.color = new Color(0.85f, 0.85f, 0.85f, 1f);
 
-        // Timer
         var timer = CreateText("TimerText", panel.transform, "Tiempo restante: 0:25", 18, TextAnchor.MiddleCenter);
         SetRect(timer.gameObject, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(300, 30), new Vector2(0, -150));
         timer.color = new Color(0.9f, 0.9f, 0.9f, 1f);
 
-        // Contenedor de cartas (HorizontalLayoutGroup)
         var cardsContainer = CreateUIObject("CardsContainer", panel.transform);
         SetRect(cardsContainer, new Vector2(0.5f, 0.55f), new Vector2(0.5f, 0.55f), new Vector2(0.5f, 0.5f), new Vector2(1400, 460), Vector2.zero);
         var hlg = cardsContainer.AddComponent<HorizontalLayoutGroup>();
@@ -53,34 +48,28 @@ public class MulliganUIBuilder : EditorWindow
         hlg.childForceExpandWidth = false;
         hlg.childForceExpandHeight = false;
 
-        // Texto inferior
         var message = CreateText("MessageText", panel.transform, "Las cartas seleccionadas volverán al mazo", 18, TextAnchor.MiddleCenter);
         SetRect(message.gameObject, new Vector2(0.5f, 0.15f), new Vector2(0.5f, 0.15f), new Vector2(0.5f, 0.5f), new Vector2(600, 30), Vector2.zero);
         message.color = new Color(0.8f, 0.8f, 0.8f, 1f);
 
-        // Botón CONFIRMAR
         var confirmBtn = CreateButton("ConfirmButton", panel.transform, "CONFIRMAR", new Color(0.8f, 0.55f, 0.15f, 1f));
         SetRect(confirmBtn, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(320, 64), new Vector2(0, 40));
         SetLabelColor(confirmBtn, new Color(1f, 0.9f, 0.6f, 1f), 26);
 
-        // Añadir componente MulliganUI y asignar
         var mulliganUI = panel.AddComponent<MulliganUI>();
         var so = new SerializedObject(mulliganUI);
-
         SetObjectProperty(so, "confirmButton", confirmBtn.GetComponent<Button>());
         SetObjectProperty(so, "messageText", message);
         SetObjectProperty(so, "timerText", timer);
         SetObjectProperty(so, "cardsContainer", cardsContainer.transform);
-        // mulliganCardPrefab se asigna manualmente (o lo creamos aparte)
-
         so.ApplyModifiedProperties();
 
         Selection.activeGameObject = panel;
         EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
         Debug.Log("[KAI] MulliganPanel creado. Asigna el mulliganCardPrefab en MulliganUI (Inspector).");
-    }
 
-    // ---------- Helpers ----------
+        BuilderStyleUtility.ApplyStyle(panel); // <-- AÑADIDO
+    }
 
     private static void SetObjectProperty(SerializedObject so, string propertyName, Object value)
     {
@@ -100,12 +89,7 @@ public class MulliganUIBuilder : EditorWindow
         if (fontSize > 0) txt.fontSize = fontSize;
     }
 
-    private static GameObject CreateUIObject(string name, Transform parent)
-    {
-        var go = new GameObject(name, typeof(RectTransform));
-        go.transform.SetParent(parent, false);
-        return go;
-    }
+    private static GameObject CreateUIObject(string name, Transform parent) { var go = new GameObject(name, typeof(RectTransform)); go.transform.SetParent(parent, false); return go; }
 
     private static Text CreateText(string name, Transform parent, string content, int fontSize, TextAnchor alignment)
     {
@@ -127,18 +111,15 @@ public class MulliganUIBuilder : EditorWindow
         var go = CreateUIObject(name, parent);
         var img = go.AddComponent<Image>();
         img.color = bgColor;
-
         var btn = go.AddComponent<Button>();
         var colors = btn.colors;
         colors.normalColor = Color.white;
         colors.highlightedColor = new Color(1.15f, 1.15f, 1.15f, 1f);
         colors.pressedColor = new Color(0.85f, 0.85f, 0.85f, 1f);
         btn.colors = colors;
-
         var txt = CreateText("Label", go.transform, label, 22, TextAnchor.MiddleCenter);
         Stretch(txt.gameObject);
         txt.fontStyle = FontStyle.Bold;
-
         return go;
     }
 

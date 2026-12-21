@@ -18,35 +18,31 @@ public class MissingPanelsUIBuilder : EditorWindow
 
         Transform canvasRoot = canvas.transform;
 
-        // --- 1. PanelMenuPrincipal (maqueta KAI: LA GRIETA) ---
         CreateMenuPrincipal(canvasRoot);
-
-        // --- 2. PanelResultado (Victoria / Derrota) ---
         CreatePanelResultado(canvasRoot);
-
-        // --- 3. PanelPausa ---
         CreatePanelPausa(canvasRoot);
-
-        // --- 4. PanelAjustes ---
         CreatePanelAjustes(canvasRoot);
 
         EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
         Selection.activeGameObject = canvas.gameObject;
         Debug.Log("[MissingPanelsUIBuilder] 4 paneles creados: PanelMenuPrincipal, PanelResultado, PanelPausa, PanelAjustes.");
+
+        foreach (var panelName in new[] { "PanelMenuPrincipal", "PanelResultado", "PanelPausa", "PanelAjustes" })
+        {
+            var p = GameObject.Find(panelName);
+            if (p != null) BuilderStyleUtility.ApplyStyle(p);
+        }
     }
 
-    // ---------------- PANEL MENÚ PRINCIPAL ----------------
     private static void CreateMenuPrincipal(Transform parent)
     {
         var panel = CreatePanel("PanelMenuPrincipal", parent, new Color(0.08f, 0.06f, 0.05f, 1f));
         Stretch(panel);
 
-        // Título
         var title = CreateText("TitleText", panel.transform, "KAI: LA GRIETA", 80, TextAnchor.MiddleCenter);
         SetRect(title, new Vector2(0.5f, 0.75f), new Vector2(0.5f, 0.75f), new Vector2(0.5f, 0.5f), new Vector2(900, 120), Vector2.zero);
         title.GetComponent<Text>().color = new Color(1f, 0.9f, 0.6f);
 
-        // Botones (columna izquierda, como la maqueta)
         string[] labels = { "JUGAR", "MAZOS", "COLECCIÓN", "AJUSTES", "SALIR" };
         string[] names = { "PlayButton", "DecksButton", "CollectionButton", "SettingsButton", "QuitButton" };
 
@@ -61,7 +57,6 @@ public class MissingPanelsUIBuilder : EditorWindow
             rt.anchoredPosition = Vector2.zero;
         }
 
-        // Núcleo decorativo central
         var core = CreatePanel("CoreDecor", panel.transform, new Color(0.3f, 0.6f, 0.9f, 0.6f));
         var coreRT = core.GetComponent<RectTransform>();
         coreRT.anchorMin = new Vector2(0.55f, 0.5f);
@@ -71,22 +66,18 @@ public class MissingPanelsUIBuilder : EditorWindow
         coreRT.anchoredPosition = Vector2.zero;
     }
 
-    // ---------------- PANEL RESULTADO ----------------
     private static void CreatePanelResultado(Transform parent)
     {
         var panel = CreatePanel("PanelResultado", parent, new Color(0.05f, 0.05f, 0.07f, 0.95f));
         Stretch(panel);
 
-        // Título Victoria/Derrota
         var title = CreateText("ResultTitle", panel.transform, "VICTORIA", 90, TextAnchor.MiddleCenter);
         SetRect(title, new Vector2(0.5f, 0.75f), new Vector2(0.5f, 0.75f), new Vector2(0.5f, 0.5f), new Vector2(800, 130), Vector2.zero);
         title.GetComponent<Text>().color = new Color(1f, 0.85f, 0.4f);
 
-        // Subtítulo
         var sub = CreateText("ResultSubText", panel.transform, "PARTIDA COMPLETADA", 32, TextAnchor.MiddleCenter);
         SetRect(sub, new Vector2(0.5f, 0.62f), new Vector2(0.5f, 0.62f), new Vector2(0.5f, 0.5f), new Vector2(600, 60), Vector2.zero);
 
-        // Botones
         var rematch = CreateButton("RematchButton", panel.transform, "REVANCHA", new Color(0.3f, 0.25f, 0.15f, 0.95f));
         SetRect(rematch, new Vector2(0.3f, 0.25f), new Vector2(0.3f, 0.25f), new Vector2(0.5f, 0.5f), new Vector2(260, 70), Vector2.zero);
 
@@ -97,7 +88,6 @@ public class MissingPanelsUIBuilder : EditorWindow
         SetRect(menu, new Vector2(0.7f, 0.25f), new Vector2(0.7f, 0.25f), new Vector2(0.5f, 0.5f), new Vector2(260, 70), Vector2.zero);
     }
 
-    // ---------------- PANEL PAUSA ----------------
     private static void CreatePanelPausa(Transform parent)
     {
         var panel = CreatePanel("PanelPausa", parent, new Color(0.05f, 0.05f, 0.07f, 0.85f));
@@ -122,7 +112,6 @@ public class MissingPanelsUIBuilder : EditorWindow
         }
     }
 
-    // ---------------- PANEL AJUSTES ----------------
     private static void CreatePanelAjustes(Transform parent)
     {
         var panel = CreatePanel("PanelAjustes", parent, new Color(0.05f, 0.05f, 0.07f, 0.95f));
@@ -132,43 +121,37 @@ public class MissingPanelsUIBuilder : EditorWindow
         SetRect(title, new Vector2(0.5f, 0.82f), new Vector2(0.5f, 0.82f), new Vector2(0.5f, 0.5f), new Vector2(600, 120), Vector2.zero);
         title.GetComponent<Text>().color = new Color(1f, 0.85f, 0.4f);
 
-        // Sección Audio
         var audioLabel = CreateText("AudioLabel", panel.transform, "AUDIO", 36, TextAnchor.MiddleLeft);
         SetRect(audioLabel, new Vector2(0.2f, 0.65f), new Vector2(0.2f, 0.65f), new Vector2(0f, 0.5f), new Vector2(200, 40), Vector2.zero);
 
         var volLabel = CreateText("VolumeLabel", panel.transform, "Volumen", 28, TextAnchor.MiddleLeft);
         SetRect(volLabel, new Vector2(0.2f, 0.58f), new Vector2(0.2f, 0.58f), new Vector2(0f, 0.5f), new Vector2(200, 40), Vector2.zero);
 
-        var volSlider = CreateSlider("VolumeSlider", panel.transform, new Vector2(0.2f, 0.58f), new Vector2(0.2f, 0.58f), new Vector2(300, 30));
+        CreateSlider("VolumeSlider", panel.transform, new Vector2(0.2f, 0.58f), new Vector2(0.2f, 0.58f), new Vector2(300, 30));
 
         var fxLabel = CreateText("EffectsLabel", panel.transform, "Efectos", 28, TextAnchor.MiddleLeft);
         SetRect(fxLabel, new Vector2(0.55f, 0.58f), new Vector2(0.55f, 0.58f), new Vector2(0f, 0.5f), new Vector2(200, 40), Vector2.zero);
 
-        var fxSlider = CreateSlider("EffectsSlider", panel.transform, new Vector2(0.55f, 0.58f), new Vector2(0.55f, 0.58f), new Vector2(300, 30));
+        CreateSlider("EffectsSlider", panel.transform, new Vector2(0.55f, 0.58f), new Vector2(0.55f, 0.58f), new Vector2(300, 30));
 
-        // Sección Gráficos
         var gfxLabel = CreateText("GraphicsLabel", panel.transform, "GRÁFICOS", 36, TextAnchor.MiddleLeft);
         SetRect(gfxLabel, new Vector2(0.2f, 0.45f), new Vector2(0.2f, 0.45f), new Vector2(0f, 0.5f), new Vector2(250, 40), Vector2.zero);
 
         var qualityBtn = CreateButton("QualityButton", panel.transform, "ALTA", new Color(0.2f, 0.2f, 0.25f, 0.95f));
         SetRect(qualityBtn, new Vector2(0.7f, 0.45f), new Vector2(0.7f, 0.45f), new Vector2(0.5f, 0.5f), new Vector2(240, 50), Vector2.zero);
 
-        // Sección Idioma
         var langLabel = CreateText("LanguageLabel", panel.transform, "IDIOMA", 36, TextAnchor.MiddleLeft);
         SetRect(langLabel, new Vector2(0.2f, 0.32f), new Vector2(0.2f, 0.32f), new Vector2(0f, 0.5f), new Vector2(200, 40), Vector2.zero);
 
         var langBtn = CreateButton("LanguageButton", panel.transform, "ESPAÑOL", new Color(0.2f, 0.2f, 0.25f, 0.95f));
         SetRect(langBtn, new Vector2(0.7f, 0.32f), new Vector2(0.7f, 0.32f), new Vector2(0.5f, 0.5f), new Vector2(240, 50), Vector2.zero);
 
-        // Botones inferiores
         var backBtn = CreateButton("BackButton", panel.transform, "VOLVER", new Color(0.25f, 0.25f, 0.3f, 0.95f));
         SetRect(backBtn, new Vector2(0.35f, 0.1f), new Vector2(0.35f, 0.1f), new Vector2(0.5f, 0.5f), new Vector2(260, 60), Vector2.zero);
 
         var applyBtn = CreateButton("ApplyButton", panel.transform, "APLICAR", new Color(0.45f, 0.35f, 0.15f, 0.95f));
         SetRect(applyBtn, new Vector2(0.65f, 0.1f), new Vector2(0.65f, 0.1f), new Vector2(0.5f, 0.5f), new Vector2(260, 60), Vector2.zero);
     }
-
-    // ---------------- HELPERS ----------------
 
     private static GameObject CreatePanel(string name, Transform parent, Color color)
     {
@@ -228,21 +211,21 @@ public class MissingPanelsUIBuilder : EditorWindow
         rt.anchoredPosition = Vector2.zero;
 
         var slider = go.AddComponent<Slider>();
-        // Background
+
         var bg = CreatePanel("Background", go.transform, new Color(0.15f, 0.15f, 0.2f, 1f));
         Stretch(bg);
-        // Fill Area
+
         var fillArea = new GameObject("Fill Area", typeof(RectTransform));
         fillArea.transform.SetParent(go.transform, false);
         Stretch(fillArea);
+
         var fill = CreatePanel("Fill", fillArea.transform, new Color(0.8f, 0.6f, 0.2f, 1f));
         Stretch(fill);
-        // Handle
+
         var handle = CreatePanel("Handle", go.transform, Color.white);
         var handleRT = handle.GetComponent<RectTransform>();
         handleRT.sizeDelta = new Vector2(30, 30);
 
-        // Asignar referencias al Slider
         var so = new SerializedObject(slider);
         so.FindProperty("m_FillRect").objectReferenceValue = fill.GetComponent<RectTransform>();
         so.FindProperty("m_HandleRect").objectReferenceValue = handleRT;

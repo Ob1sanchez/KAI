@@ -1,0 +1,2576 @@
+fileFormatVersion: 2
+guid: f3153b5670f027c48be6898f0b54f1cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8170810998515746364
+    second: ui_global_bar_fill_gradient.png_0
+  - first:
+      213: 8629220076915631509
+    second: ui_global_bar_fill_gradient.png_1
+  - first:
+      213: -7326094871775082173
+    second: ui_global_bar_fill_gradient.png_2
+  - first:
+      213: 3217512452674380781
+    second: ui_global_bar_fill_gradient.png_3
+  - first:
+      213: -768390119257466463
+    second: ui_global_bar_fill_gradient.png_4
+  - first:
+      213: 2440467802773107138
+    second: ui_global_bar_fill_gradient.png_5
+  - first:
+      213: 790462901436441480
+    second: ui_global_bar_fill_gradient.png_6
+  - first:
+      213: 5631818206173635284
+    second: ui_global_bar_fill_gradient.png_7
+  - first:
+      213: 9030851697470573170
+    second: ui_global_bar_fill_gradient.png_8
+  - first:
+      213: -984996250196084210
+    second: ui_global_bar_fill_gradient.png_9
+  - first:
+      213: -3130603569357473043
+    second: ui_global_bar_fill_gradient.png_10
+  - first:
+      213: 8253555276931860532
+    second: ui_global_bar_fill_gradient.png_11
+  - first:
+      213: 4673616684307110968
+    second: ui_global_bar_fill_gradient.png_12
+  - first:
+      213: -4012792720456159607
+    second: ui_global_bar_fill_gradient.png_13
+  - first:
+      213: -2555495461422991387
+    second: ui_global_bar_fill_gradient.png_14
+  - first:
+      213: 5958091735437005185
+    second: ui_global_bar_fill_gradient.png_15
+  - first:
+      213: 7776072076227762032
+    second: ui_global_bar_fill_gradient.png_16
+  - first:
+      213: -5372589872950124577
+    second: ui_global_bar_fill_gradient.png_17
+  - first:
+      213: -1871483612890072972
+    second: ui_global_bar_fill_gradient.png_18
+  - first:
+      213: -6806176679626688194
+    second: ui_global_bar_fill_gradient.png_19
+  - first:
+      213: -2331123598177412124
+    second: ui_global_bar_fill_gradient.png_20
+  - first:
+      213: -7336034973471493421
+    second: ui_global_bar_fill_gradient.png_21
+  - first:
+      213: 6986366701479678186
+    second: ui_global_bar_fill_gradient.png_22
+  - first:
+      213: 2125624494395054056
+    second: ui_global_bar_fill_gradient.png_23
+  - first:
+      213: -1592676744999404186
+    second: ui_global_bar_fill_gradient.png_24
+  - first:
+      213: 4390971038867975802
+    second: ui_global_bar_fill_gradient.png_25
+  - first:
+      213: 5470272889403260077
+    second: ui_global_bar_fill_gradient.png_26
+  - first:
+      213: 3140432239205774425
+    second: ui_global_bar_fill_gradient.png_27
+  - first:
+      213: 8346087252925782871
+    second: ui_global_bar_fill_gradient.png_28
+  - first:
+      213: -2151034793235538580
+    second: ui_global_bar_fill_gradient.png_29
+  - first:
+      213: 6959146662479804727
+    second: ui_global_bar_fill_gradient.png_30
+  - first:
+      213: 2854201205364771733
+    second: ui_global_bar_fill_gradient.png_31
+  - first:
+      213: -4988084446408720424
+    second: ui_global_bar_fill_gradient.png_32
+  - first:
+      213: -6740877291753202944
+    second: ui_global_bar_fill_gradient.png_33
+  - first:
+      213: 7749492159275538152
+    second: ui_global_bar_fill_gradient.png_34
+  - first:
+      213: -6978966682346944901
+    second: ui_global_bar_fill_gradient.png_35
+  - first:
+      213: 6271810791599731754
+    second: ui_global_bar_fill_gradient.png_36
+  - first:
+      213: -2703889282576657983
+    second: ui_global_bar_fill_gradient.png_37
+  - first:
+      213: -8518581047738294911
+    second: ui_global_bar_fill_gradient.png_38
+  - first:
+      213: -4586585442420719113
+    second: ui_global_bar_fill_gradient.png_39
+  - first:
+      213: 5079594670101461207
+    second: ui_global_bar_fill_gradient.png_40
+  - first:
+      213: 7231855969789675173
+    second: ui_global_bar_fill_gradient.png_41
+  - first:
+      213: -1883489975653620985
+    second: ui_global_bar_fill_gradient.png_42
+  - first:
+      213: 8768673491070574685
+    second: ui_global_bar_fill_gradient.png_43
+  - first:
+      213: -1438322368745545794
+    second: ui_global_bar_fill_gradient.png_44
+  - first:
+      213: -886534809241179066
+    second: ui_global_bar_fill_gradient.png_45
+  - first:
+      213: -5364558976790942274
+    second: ui_global_bar_fill_gradient.png_46
+  - first:
+      213: 2731936150165745975
+    second: ui_global_bar_fill_gradient.png_47
+  - first:
+      213: 1900784454394300673
+    second: ui_global_bar_fill_gradient.png_48
+  - first:
+      213: 2643687839227781794
+    second: ui_global_bar_fill_gradient.png_49
+  - first:
+      213: 1780990138661353118
+    second: ui_global_bar_fill_gradient.png_50
+  - first:
+      213: 6081903227119182829
+    second: ui_global_bar_fill_gradient.png_51
+  - first:
+      213: 134682652097988412
+    second: ui_global_bar_fill_gradient.png_52
+  - first:
+      213: 244739618496461586
+    second: ui_global_bar_fill_gradient.png_53
+  - first:
+      213: 3377597526835016430
+    second: ui_global_bar_fill_gradient.png_54
+  - first:
+      213: -4538253543059775133
+    second: ui_global_bar_fill_gradient.png_55
+  - first:
+      213: -8249125749592445828
+    second: ui_global_bar_fill_gradient.png_56
+  - first:
+      213: 1403280170183882102
+    second: ui_global_bar_fill_gradient.png_57
+  - first:
+      213: 7177126473939976825
+    second: ui_global_bar_fill_gradient.png_58
+  - first:
+      213: 6060484707985103587
+    second: ui_global_bar_fill_gradient.png_59
+  - first:
+      213: 3944131270250176050
+    second: ui_global_bar_fill_gradient.png_60
+  - first:
+      213: -5916742499167261601
+    second: ui_global_bar_fill_gradient.png_61
+  - first:
+      213: -2517452440576120403
+    second: ui_global_bar_fill_gradient.png_62
+  - first:
+      213: 3441487222104434953
+    second: ui_global_bar_fill_gradient.png_63
+  - first:
+      213: -1521063414250200963
+    second: ui_global_bar_fill_gradient.png_64
+  - first:
+      213: 761767703721224776
+    second: ui_global_bar_fill_gradient.png_65
+  - first:
+      213: 5977398042940120188
+    second: ui_global_bar_fill_gradient.png_66
+  - first:
+      213: 4052573439519573163
+    second: ui_global_bar_fill_gradient.png_67
+  - first:
+      213: -8465532023422863045
+    second: ui_global_bar_fill_gradient.png_68
+  - first:
+      213: 5065534941366383647
+    second: ui_global_bar_fill_gradient.png_69
+  - first:
+      213: 910660282364986040
+    second: ui_global_bar_fill_gradient.png_70
+  - first:
+      213: -1224960473563117738
+    second: ui_global_bar_fill_gradient.png_71
+  - first:
+      213: 7677452589252706308
+    second: ui_global_bar_fill_gradient.png_72
+  - first:
+      213: -4836491524787186205
+    second: ui_global_bar_fill_gradient.png_73
+  - first:
+      213: -9074590326449501622
+    second: ui_global_bar_fill_gradient.png_74
+  - first:
+      213: 6712228174975362460
+    second: ui_global_bar_fill_gradient.png_75
+  - first:
+      213: -6406552440273867502
+    second: ui_global_bar_fill_gradient.png_76
+  - first:
+      213: -5157031289055299062
+    second: ui_global_bar_fill_gradient.png_77
+  - first:
+      213: -7749681340904813344
+    second: ui_global_bar_fill_gradient.png_78
+  - first:
+      213: -4330933130892222548
+    second: ui_global_bar_fill_gradient.png_79
+  - first:
+      213: -9216150943575418448
+    second: ui_global_bar_fill_gradient.png_80
+  - first:
+      213: -3507142239263287968
+    second: ui_global_bar_fill_gradient.png_81
+  - first:
+      213: -7785274385312723095
+    second: ui_global_bar_fill_gradient.png_82
+  - first:
+      213: -9069197376241216666
+    second: ui_global_bar_fill_gradient.png_83
+  - first:
+      213: 7344779742047666648
+    second: ui_global_bar_fill_gradient.png_84
+  - first:
+      213: -8035835421525071082
+    second: ui_global_bar_fill_gradient.png_85
+  - first:
+      213: -6594351724999766330
+    second: ui_global_bar_fill_gradient.png_86
+  - first:
+      213: -5436252863230200897
+    second: ui_global_bar_fill_gradient.png_87
+  - first:
+      213: 8745840889746388611
+    second: ui_global_bar_fill_gradient.png_88
+  - first:
+      213: 4299210605310202629
+    second: ui_global_bar_fill_gradient.png_89
+  - first:
+      213: 4627455177110451806
+    second: ui_global_bar_fill_gradient.png_90
+  - first:
+      213: -4919886293709088181
+    second: ui_global_bar_fill_gradient.png_91
+  - first:
+      213: 1535623873404700612
+    second: ui_global_bar_fill_gradient.png_92
+  - first:
+      213: 2698595126484293669
+    second: ui_global_bar_fill_gradient.png_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 114
+        width: 36
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c93d9a00b27b9e80800000000000000
+      internalID: -8170810998515746364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 171
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595a93db0f521c770800000000000000
+      internalID: 8629220076915631509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 164
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3490909878b745a90800000000000000
+      internalID: -7326094871775082173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_3
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 1416
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de36d025786e6ac20800000000000000
+      internalID: 3217512452674380781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 144
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a91db4f1412655f0800000000000000
+      internalID: -768390119257466463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_5
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 164
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1b11659884ed120800000000000000
+      internalID: 2440467802773107138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_6
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 164
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8836e3022d948fa00800000000000000
+      internalID: 790462901436441480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_7
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 165
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2ae82e1dc382e40800000000000000
+      internalID: 5631818206173635284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_8
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 158
+        width: 52
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a87f675c7045d70800000000000000
+      internalID: 9030851697470573170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_9
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 164
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a78f111279452f0800000000000000
+      internalID: -984996250196084210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_10
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 164
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deab0ebe3acdd84d0800000000000000
+      internalID: -3130603569357473043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_11
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 146
+        width: 84
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438039f8bc48a8270800000000000000
+      internalID: 8253555276931860532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_12
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cd67ccc950cd040800000000000000
+      internalID: 4673616684307110968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_13
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 139
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98eefeb0842bf48c0800000000000000
+      internalID: -4012792720456159607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_14
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 153
+        width: 65
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e772ccda6e098cd0800000000000000
+      internalID: -2555495461422991387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_15
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 138
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181d9e5bdd46fa250800000000000000
+      internalID: 5958091735437005185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_16
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 149
+        width: 91
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077d36b9a582aeb60800000000000000
+      internalID: 7776072076227762032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_17
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 146
+        width: 8
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf52fac9f9b075b0800000000000000
+      internalID: -5372589872950124577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_18
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 174
+        width: 165
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478f8b2d1972706e0800000000000000
+      internalID: -1871483612890072972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_19
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39bd4cde5a9b81a0800000000000000
+      internalID: -6806176679626688194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_20
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 147
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebda13307f26afd0800000000000000
+      internalID: -2331123598177412124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_21
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 159
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2b3624f0b213a90800000000000000
+      internalID: -7336034973471493421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_22
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 139
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae05058ef7f84f060800000000000000
+      internalID: 6986366701479678186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_23
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 148
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e75942373cbf7d10800000000000000
+      internalID: 2125624494395054056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_24
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 144
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66df84450fca5e9e0800000000000000
+      internalID: -1592676744999404186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_25
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 140
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ee0ce35ecdfec30800000000000000
+      internalID: 4390971038867975802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_26
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacb45dc5305aeb40800000000000000
+      internalID: 5470272889403260077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_27
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 138
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9547b0b9b7e059b20800000000000000
+      internalID: 3140432239205774425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_28
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 152
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b9e07132243d370800000000000000
+      internalID: 8346087252925782871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_29
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 149
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d90b1904df522e0800000000000000
+      internalID: -2151034793235538580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_30
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 149
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73934f4b40bd39060800000000000000
+      internalID: 6959146662479804727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_31
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 152
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b4243cfd82c9720800000000000000
+      internalID: 2854201205364771733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_32
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 138
+        width: 43
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df382ebf93c6cab0800000000000000
+      internalID: -4988084446408720424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_33
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 144
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b9d8e51d79372a0800000000000000
+      internalID: -6740877291753202944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_34
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 138
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e61b4f6f0abb8b60800000000000000
+      internalID: 7749492159275538152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_35
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 148
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b768c6f47cab52f90800000000000000
+      internalID: -6978966682346944901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_36
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 146
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2473cb7fa2f90750800000000000000
+      internalID: 6271810791599731754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_37
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 144
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c15808f50bd97ad0800000000000000
+      internalID: -2703889282576657983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_38
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d1f23ababe7c980800000000000000
+      internalID: -8518581047738294911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_39
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 144
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1098447dc2950c0800000000000000
+      internalID: -4586585442420719113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_40
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 144
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d87d5a80785e7640800000000000000
+      internalID: 5079594670101461207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_41
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a60a1240b6bc5460800000000000000
+      internalID: 7231855969789675173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_42
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 139
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7032827a8df7cd5e0800000000000000
+      internalID: -1883489975653620985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_43
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 144
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5065aae41690b970800000000000000
+      internalID: 8768673491070574685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_44
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 139
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf5c6a1d6d0a0ce0800000000000000
+      internalID: -1438322368745545794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_45
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c292eb94562b3f0800000000000000
+      internalID: -886534809241179066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_46
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 139
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd2eb388024d85b0800000000000000
+      internalID: -5364558976790942274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_47
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 139
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7317da34479c9e520800000000000000
+      internalID: 2731936150165745975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_48
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 139
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109c1c6f361f06a10800000000000000
+      internalID: 1900784454394300673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_49
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 139
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2213a351440b420800000000000000
+      internalID: 2643687839227781794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_50
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 139
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e963263581957b810800000000000000
+      internalID: 1780990138661353118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_51
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 139
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3adb203c2476450800000000000000
+      internalID: 6081903227119182829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_52
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 138
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3745b3982d7ed100800000000000000
+      internalID: 134682652097988412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_53
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 138
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b32f6e26d756300800000000000000
+      internalID: 244739618496461586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_54
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 138
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee23d3d2e03afde20800000000000000
+      internalID: 3377597526835016430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_55
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 139
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361a3418272e401c0800000000000000
+      internalID: -4538253543059775133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_56
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 138
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ca30426d7358d80800000000000000
+      internalID: -8249125749592445828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_57
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 10
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675f82041e3797310800000000000000
+      internalID: 1403280170183882102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_58
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 28
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9728e3380864a9360800000000000000
+      internalID: 7177126473939976825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_59
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 19
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea932a6bba2b1450800000000000000
+      internalID: 6060484707985103587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_60
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 22
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e95ce4e7e5cb630800000000000000
+      internalID: 3944131270250176050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_61
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 18
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cada59b0283eda0800000000000000
+      internalID: -5916742499167261601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_62
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 10
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da92584e756301dd0800000000000000
+      internalID: -2517452440576120403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_63
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 16
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909a49c056e92cf20800000000000000
+      internalID: 3441487222104434953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_64
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 0
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7026c832e814eae0800000000000000
+      internalID: -1521063414250200963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_65
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 17
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a2ba5c0b7529a00800000000000000
+      internalID: 761767703721224776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_66
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 12
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c9f86b9dbf3f250800000000000000
+      internalID: 5977398042940120188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_67
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba44fb06212ad3830800000000000000
+      internalID: 4052573439519573163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_68
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 8
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39bf2d1a73648a80800000000000000
+      internalID: -8465532023422863045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_69
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 14
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14f879d0356c4640800000000000000
+      internalID: 5065534941366383647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_70
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 12
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b20c61b3b053ac00800000000000000
+      internalID: 910660282364986040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_71
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 16
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657406d70f0100fe0800000000000000
+      internalID: -1224960473563117738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_72
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 14
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4008f4af37acb8a60800000000000000
+      internalID: 7677452589252706308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_73
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 2
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e55fd1459451ecb0800000000000000
+      internalID: -4836491524787186205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_74
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 16
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a08c56d24901280800000000000000
+      internalID: -9074590326449501622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_75
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 19
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9566c456ff962d50800000000000000
+      internalID: 6712228174975362460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_76
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d609abf7a5717a0800000000000000
+      internalID: -6406552440273867502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_77
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 0
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ab840ad5b8e68b0800000000000000
+      internalID: -5157031289055299062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_78
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 10
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec45e841e9937490800000000000000
+      internalID: -7749681340904813344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_79
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 3
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafd233834f65e3c0800000000000000
+      internalID: -4330933130892222548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_80
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b95ecbcb87a91080800000000000000
+      internalID: -9216150943575418448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_81
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 5
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06591fb07b0245fc0800000000000000
+      internalID: -3507142239263287968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_82
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 10
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fcc78d13625f390800000000000000
+      internalID: -7785274385312723095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_83
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663dc37790db32280800000000000000
+      internalID: -9069197376241216666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_84
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 0
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d18c36d246ede560800000000000000
+      internalID: 7344779742047666648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_85
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b2f72824afa7090800000000000000
+      internalID: -8035835421525071082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_86
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 2
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce87636b082c74a0800000000000000
+      internalID: -6594351724999766330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_87
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 2
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3b6f9c2dc8e84b0800000000000000
+      internalID: -5436252863230200897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_88
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3867b67a3f77f5970800000000000000
+      internalID: 8745840889746388611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_89
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5035b10744dd9ab30800000000000000
+      internalID: 4299210605310202629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_90
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 3
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56f5bd57f5083040800000000000000
+      internalID: 4627455177110451806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_91
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a18288b7d09bbb0800000000000000
+      internalID: -4919886293709088181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_92
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c785ead6c1af4510800000000000000
+      internalID: 1535623873404700612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_bar_fill_gradient.png_93
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52852b248f5537520800000000000000
+      internalID: 2698595126484293669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_global_bar_fill_gradient.png_0: -8170810998515746364
+      ui_global_bar_fill_gradient.png_1: 8629220076915631509
+      ui_global_bar_fill_gradient.png_10: -3130603569357473043
+      ui_global_bar_fill_gradient.png_11: 8253555276931860532
+      ui_global_bar_fill_gradient.png_12: 4673616684307110968
+      ui_global_bar_fill_gradient.png_13: -4012792720456159607
+      ui_global_bar_fill_gradient.png_14: -2555495461422991387
+      ui_global_bar_fill_gradient.png_15: 5958091735437005185
+      ui_global_bar_fill_gradient.png_16: 7776072076227762032
+      ui_global_bar_fill_gradient.png_17: -5372589872950124577
+      ui_global_bar_fill_gradient.png_18: -1871483612890072972
+      ui_global_bar_fill_gradient.png_19: -6806176679626688194
+      ui_global_bar_fill_gradient.png_2: -7326094871775082173
+      ui_global_bar_fill_gradient.png_20: -2331123598177412124
+      ui_global_bar_fill_gradient.png_21: -7336034973471493421
+      ui_global_bar_fill_gradient.png_22: 6986366701479678186
+      ui_global_bar_fill_gradient.png_23: 2125624494395054056
+      ui_global_bar_fill_gradient.png_24: -1592676744999404186
+      ui_global_bar_fill_gradient.png_25: 4390971038867975802
+      ui_global_bar_fill_gradient.png_26: 5470272889403260077
+      ui_global_bar_fill_gradient.png_27: 3140432239205774425
+      ui_global_bar_fill_gradient.png_28: 8346087252925782871
+      ui_global_bar_fill_gradient.png_29: -2151034793235538580
+      ui_global_bar_fill_gradient.png_3: 3217512452674380781
+      ui_global_bar_fill_gradient.png_30: 6959146662479804727
+      ui_global_bar_fill_gradient.png_31: 2854201205364771733
+      ui_global_bar_fill_gradient.png_32: -4988084446408720424
+      ui_global_bar_fill_gradient.png_33: -6740877291753202944
+      ui_global_bar_fill_gradient.png_34: 7749492159275538152
+      ui_global_bar_fill_gradient.png_35: -6978966682346944901
+      ui_global_bar_fill_gradient.png_36: 6271810791599731754
+      ui_global_bar_fill_gradient.png_37: -2703889282576657983
+      ui_global_bar_fill_gradient.png_38: -8518581047738294911
+      ui_global_bar_fill_gradient.png_39: -4586585442420719113
+      ui_global_bar_fill_gradient.png_4: -768390119257466463
+      ui_global_bar_fill_gradient.png_40: 5079594670101461207
+      ui_global_bar_fill_gradient.png_41: 7231855969789675173
+      ui_global_bar_fill_gradient.png_42: -1883489975653620985
+      ui_global_bar_fill_gradient.png_43: 8768673491070574685
+      ui_global_bar_fill_gradient.png_44: -1438322368745545794
+      ui_global_bar_fill_gradient.png_45: -886534809241179066
+      ui_global_bar_fill_gradient.png_46: -5364558976790942274
+      ui_global_bar_fill_gradient.png_47: 2731936150165745975
+      ui_global_bar_fill_gradient.png_48: 1900784454394300673
+      ui_global_bar_fill_gradient.png_49: 2643687839227781794
+      ui_global_bar_fill_gradient.png_5: 2440467802773107138
+      ui_global_bar_fill_gradient.png_50: 1780990138661353118
+      ui_global_bar_fill_gradient.png_51: 6081903227119182829
+      ui_global_bar_fill_gradient.png_52: 134682652097988412
+      ui_global_bar_fill_gradient.png_53: 244739618496461586
+      ui_global_bar_fill_gradient.png_54: 3377597526835016430
+      ui_global_bar_fill_gradient.png_55: -4538253543059775133
+      ui_global_bar_fill_gradient.png_56: -8249125749592445828
+      ui_global_bar_fill_gradient.png_57: 1403280170183882102
+      ui_global_bar_fill_gradient.png_58: 7177126473939976825
+      ui_global_bar_fill_gradient.png_59: 6060484707985103587
+      ui_global_bar_fill_gradient.png_6: 790462901436441480
+      ui_global_bar_fill_gradient.png_60: 3944131270250176050
+      ui_global_bar_fill_gradient.png_61: -5916742499167261601
+      ui_global_bar_fill_gradient.png_62: -2517452440576120403
+      ui_global_bar_fill_gradient.png_63: 3441487222104434953
+      ui_global_bar_fill_gradient.png_64: -1521063414250200963
+      ui_global_bar_fill_gradient.png_65: 761767703721224776
+      ui_global_bar_fill_gradient.png_66: 5977398042940120188
+      ui_global_bar_fill_gradient.png_67: 4052573439519573163
+      ui_global_bar_fill_gradient.png_68: -8465532023422863045
+      ui_global_bar_fill_gradient.png_69: 5065534941366383647
+      ui_global_bar_fill_gradient.png_7: 5631818206173635284
+      ui_global_bar_fill_gradient.png_70: 910660282364986040
+      ui_global_bar_fill_gradient.png_71: -1224960473563117738
+      ui_global_bar_fill_gradient.png_72: 7677452589252706308
+      ui_global_bar_fill_gradient.png_73: -4836491524787186205
+      ui_global_bar_fill_gradient.png_74: -9074590326449501622
+      ui_global_bar_fill_gradient.png_75: 6712228174975362460
+      ui_global_bar_fill_gradient.png_76: -6406552440273867502
+      ui_global_bar_fill_gradient.png_77: -5157031289055299062
+      ui_global_bar_fill_gradient.png_78: -7749681340904813344
+      ui_global_bar_fill_gradient.png_79: -4330933130892222548
+      ui_global_bar_fill_gradient.png_8: 9030851697470573170
+      ui_global_bar_fill_gradient.png_80: -9216150943575418448
+      ui_global_bar_fill_gradient.png_81: -3507142239263287968
+      ui_global_bar_fill_gradient.png_82: -7785274385312723095
+      ui_global_bar_fill_gradient.png_83: -9069197376241216666
+      ui_global_bar_fill_gradient.png_84: 7344779742047666648
+      ui_global_bar_fill_gradient.png_85: -8035835421525071082
+      ui_global_bar_fill_gradient.png_86: -6594351724999766330
+      ui_global_bar_fill_gradient.png_87: -5436252863230200897
+      ui_global_bar_fill_gradient.png_88: 8745840889746388611
+      ui_global_bar_fill_gradient.png_89: 4299210605310202629
+      ui_global_bar_fill_gradient.png_9: -984996250196084210
+      ui_global_bar_fill_gradient.png_90: 4627455177110451806
+      ui_global_bar_fill_gradient.png_91: -4919886293709088181
+      ui_global_bar_fill_gradient.png_92: 1535623873404700612
+      ui_global_bar_fill_gradient.png_93: 2698595126484293669
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

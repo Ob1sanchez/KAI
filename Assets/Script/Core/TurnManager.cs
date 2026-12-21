@@ -25,6 +25,7 @@ public class TurnManager : MonoBehaviour
 
     public void StartTurn(int playerId)
     {
+        Debug.Log($"[TurnManager] StartTurn({playerId}). Phase antes={CurrentPhase}");
         if (GameManager.Instance.IsGameOver) return;
 
         ActivePlayerID = playerId;
@@ -111,7 +112,8 @@ public class TurnManager : MonoBehaviour
     }
 
     public void EndTurn()
-    {
+    {   
+        Debug.Log($"[TurnManager] EndTurn llamado. Phase={CurrentPhase}, ActivePlayer={ActivePlayerID}");
         if (CurrentPhase != GamePhase.Action || GameManager.Instance.IsGameOver) return;
 
         ChangePhase(GamePhase.End);

@@ -46,7 +46,6 @@ public class UIBuilderEditor : EditorWindow
         rivalRT.sizeDelta = new Vector2(0, 320);
         rivalRT.anchoredPosition = Vector2.zero;
 
-        // Rival Portrait
         var rivalPortrait = CreatePanel("RivalPortrait", rivalZone.transform, new Color(1f, 0.3f, 0.3f, 0.35f));
         var rivalPortraitRT = rivalPortrait.GetComponent<RectTransform>();
         rivalPortraitRT.anchorMin = new Vector2(0, 0);
@@ -55,7 +54,6 @@ public class UIBuilderEditor : EditorWindow
         rivalPortraitRT.sizeDelta = new Vector2(360, -40);
         rivalPortraitRT.anchoredPosition = new Vector2(20, 0);
 
-        // RivalHand (cartas boca abajo)
         var rivalHand = CreateUIObject("RivalHand", rivalZone.transform);
         var rivalHandRT = rivalHand.GetComponent<RectTransform>();
         rivalHandRT.anchorMin = new Vector2(0.5f, 0.5f);
@@ -72,7 +70,6 @@ public class UIBuilderEditor : EditorWindow
         rivalHandHLG.childControlHeight = true;
         rivalHand.AddComponent<RivalHandController>();
 
-        // RivalBoard (5 slots)
         var rivalBoard = CreateUIObject("RivalBoard", rivalZone.transform);
         var rivalBoardRT = rivalBoard.GetComponent<RectTransform>();
         rivalBoardRT.anchorMin = new Vector2(0.5f, 0.5f);
@@ -113,7 +110,6 @@ public class UIBuilderEditor : EditorWindow
         playerRT.sizeDelta = new Vector2(0, 480);
         playerRT.anchoredPosition = Vector2.zero;
 
-        // Player Portrait
         var playerPortrait = CreatePanel("PlayerPortrait", playerZone.transform, new Color(0.3f, 0.5f, 1f, 0.35f));
         var playerPortraitRT = playerPortrait.GetComponent<RectTransform>();
         playerPortraitRT.anchorMin = new Vector2(0, 0);
@@ -122,7 +118,6 @@ public class UIBuilderEditor : EditorWindow
         playerPortraitRT.sizeDelta = new Vector2(360, -40);
         playerPortraitRT.anchoredPosition = new Vector2(20, 0);
 
-        // PlayerBoard
         var playerBoard = CreateUIObject("PlayerBoard", playerZone.transform);
         var playerBoardRT = playerBoard.GetComponent<RectTransform>();
         playerBoardRT.anchorMin = new Vector2(0.5f, 1);
@@ -152,7 +147,6 @@ public class UIBuilderEditor : EditorWindow
             slotUI.unitContainer = container.transform;
         }
 
-        // PlayerHand
         var playerHand = CreateUIObject("PlayerHand", playerZone.transform);
         var playerHandRT = playerHand.GetComponent<RectTransform>();
         playerHandRT.anchorMin = new Vector2(0.5f, 0);
@@ -160,8 +154,8 @@ public class UIBuilderEditor : EditorWindow
         playerHandRT.pivot = new Vector2(0.5f, 0);
         playerHandRT.sizeDelta = new Vector2(1300, 230);
         playerHandRT.anchoredPosition = new Vector2(0, 10);
-        var handFan = playerHand.AddComponent<HandFanLayout>();
-        var handController = playerHand.AddComponent<HandController>();
+        playerHand.AddComponent<HandFanLayout>();
+        playerHand.AddComponent<HandController>();
 
         // --- ZONA CENTRAL ---
         var centerZone = CreateUIObject("CenterZone", root.transform);
@@ -171,7 +165,6 @@ public class UIBuilderEditor : EditorWindow
         centerRT.offsetMin = new Vector2(0, 480);
         centerRT.offsetMax = new Vector2(0, -320);
 
-        // CoreContainer
         var coreContainer = CreateUIObject("CoreContainer", centerZone.transform);
         var coreContainerRT = coreContainer.GetComponent<RectTransform>();
         coreContainerRT.anchorMin = new Vector2(0.5f, 0.5f);
@@ -219,13 +212,11 @@ public class UIBuilderEditor : EditorWindow
         nucleoRT.anchoredPosition = new Vector2(0, -110);
 
         var coreRadialUI = coreContainer.AddComponent<CoreRadialUI>();
-        // Asignamos las referencias privadas vía SerializedObject
         var so = new SerializedObject(coreRadialUI);
         so.FindProperty("fillImage").objectReferenceValue = coreFillImage;
         so.FindProperty("coreText").objectReferenceValue = coreTextGO.GetComponent<Text>();
         so.ApplyModifiedProperties();
 
-        // TurnText
         var turnText = CreateText("TurnText", centerZone.transform, "TU TURNO", 36, TextAnchor.MiddleCenter);
         var turnRT = turnText.GetComponent<RectTransform>();
         turnRT.anchorMin = new Vector2(0.5f, 0.5f);
@@ -235,7 +226,6 @@ public class UIBuilderEditor : EditorWindow
         turnRT.anchoredPosition = new Vector2(-420, 0);
         turnText.GetComponent<Text>().color = new Color(1f, 0.95f, 0.6f, 1f);
 
-        // EndTurnButton
         var endTurnBtn = CreateButton("EndTurnButton", centerZone.transform, "FIN DE TURNO", new Color(0.85f, 0.25f, 0.25f, 1f));
         var endTurnRT = endTurnBtn.GetComponent<RectTransform>();
         endTurnRT.anchorMin = new Vector2(0.5f, 0.5f);
@@ -244,7 +234,21 @@ public class UIBuilderEditor : EditorWindow
         endTurnRT.sizeDelta = new Vector2(340, 110);
         endTurnRT.anchoredPosition = new Vector2(420, 0);
 
-        // Esquinas
+        // --- TURN TIMER TEXT (debajo de FIN DE TURNO) ---
+        var turnTimerGO = CreateText("TurnTimerText", centerZone.transform, "0:00", 24, TextAnchor.MiddleCenter);
+        var turnTimerRT = turnTimerGO.GetComponent<RectTransform>();
+        turnTimerRT.anchorMin = new Vector2(0.5f, 0.5f);
+        turnTimerRT.anchorMax = new Vector2(0.5f, 0.5f);
+        turnTimerRT.pivot = new Vector2(0.5f, 0.5f);
+        turnTimerRT.sizeDelta = new Vector2(200, 40);
+        turnTimerRT.anchoredPosition = new Vector2(420, -80);
+        var turnTimerTextComp = turnTimerGO.GetComponent<Text>();
+        turnTimerTextComp.color = new Color(0.9f, 0.9f, 0.9f, 1f);
+
+        var turnTimerUI = turnTimerGO.AddComponent<TurnTimerUI>();
+        turnTimerUI.timerText = turnTimerTextComp;
+
+        // --- Esquinas ---
         var surrenderBtn = CreateButton("SurrenderButton", root.transform, "RENDIRSE", new Color(0.4f, 0.4f, 0.45f, 0.9f));
         var surrenderRT = surrenderBtn.GetComponent<RectTransform>();
         surrenderRT.anchorMin = new Vector2(0, 1);
@@ -298,10 +302,10 @@ public class UIBuilderEditor : EditorWindow
         // --- Manager ---
         var managerGO = new GameObject("Manager");
         Undo.RegisterCreatedObjectUndo(managerGO, "Create Manager");
-        var gm = managerGO.AddComponent<GameManager>();
-        var tm = managerGO.AddComponent<TurnManager>();
-        var cm = managerGO.AddComponent<CombatManager>();
-        var al = managerGO.AddComponent<ActionLog>();
+        managerGO.AddComponent<GameManager>();
+        managerGO.AddComponent<TurnManager>();
+        managerGO.AddComponent<CombatManager>();
+        managerGO.AddComponent<ActionLog>();
         var bot = managerGO.AddComponent<DummyBot>();
         bot.rivalUnitPrefab = null;
         bot.rivalSlots = rivalUnitContainers;
@@ -312,14 +316,17 @@ public class UIBuilderEditor : EditorWindow
         soUI.FindProperty("turnText").objectReferenceValue = turnText.GetComponent<Text>();
         soUI.FindProperty("coreText").objectReferenceValue = coreTextGO.GetComponent<Text>();
         soUI.FindProperty("endTurnButton").objectReferenceValue = endTurnBtn.GetComponent<Button>();
+        // Si UIController tiene campo turnTimerText, lo asignamos; si no, no pasa nada.
+        var timerProp = soUI.FindProperty("turnTimerText");
+        if (timerProp != null) timerProp.objectReferenceValue = turnTimerTextComp;
         soUI.ApplyModifiedProperties();
 
         Selection.activeGameObject = canvasGO;
         EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
         Debug.Log("[KAI] Escena reconstruida con UI completa v2.0. Asigna los Prefabs (Card_Prefab, Unidad) en HandController y DummyBot.");
-    }
 
-    // ---------------- Helpers ----------------
+        BuilderStyleUtility.ApplyStyle(canvasGO);
+    }
 
     private static GameObject CreateUIObject(string name, Transform parent)
     {

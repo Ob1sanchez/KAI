@@ -5,7 +5,8 @@ public class UIController : MonoBehaviour
 {
     [Header("Referencias UI")]
     public Text turnText;           
-    public Text coreText;           
+    public Text coreText; 
+    public Text turnTimerText;          
     public Button endTurnButton;    
 
     private TurnManager turnManager;
@@ -13,6 +14,18 @@ public class UIController : MonoBehaviour
     private void Start()
     {
         Debug.Log("[UIController] Start ejecutado");
+
+        if (endTurnButton != null)
+        {
+            endTurnButton.onClick.RemoveAllListeners();
+            endTurnButton.onClick.AddListener(() =>
+            {
+                Debug.Log("[UIController] FIN DE TURNO pulsado");
+                var tm = FindAnyObjectByType<TurnManager>();
+                if (tm != null) tm.EndTurn();
+                else Debug.LogWarning("[UIController] TurnManager no encontrado.");
+            });
+        }
 
         turnManager = FindAnyObjectByType<TurnManager>();
         if (turnManager == null)

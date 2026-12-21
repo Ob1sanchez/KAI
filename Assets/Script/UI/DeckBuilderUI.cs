@@ -9,10 +9,16 @@ public class DeckBuilderUI : MonoBehaviour
     public Transform deckList;
     public Text deckCountText;
     public Text factionText;
+    public Image manaBarFill;               // barra de progreso del mazo
     public Button saveButton;
     public Button playButton;
     public Button backButton;
     public GameObject cardButtonPrefab;
+
+    [Header("Curva de maná")]
+    public Image[] manaCurveBars;           // 6 barras: coste 1..6+
+    public Text[] manaCurveCounts;          // 6 textos opcionales (conteo o etiquetas)
+    public float manaCurveMaxHeight = 40f;  // altura máxima de la barra más alta
 
     [Header("Panel de Mulligan")]
     public GameObject mulliganPanel;
@@ -129,8 +135,53 @@ public class DeckBuilderUI : MonoBehaviour
             }
         }
 
+        UpdateDeckCountText();
+        UpdateManaBar();
+        RefreshManaCurve();
+    }
+
+    private void UpdateDeckCountText()
+    {
         if (deckCountText != null)
             deckCountText.text = $"{currentDeck.Count}/{DeckManager.DECK_SIZE}";
+    }
+
+    private void UpdateManaBar()
+    {
+        if (manaBarFill != null)
+            manaBarFill.fillAmount = (float)currentDeck.Count / DeckManager.DECK_SIZE;
+    }
+
+    private void RefreshManaCurve()
+    {
+        if (manaCurveBars == null || manaCurveBars.Length < 6) return;
+
+        int[] counts = new int[6];
+        foreach (var card in currentDeck)
+        {
+            if (card == null) continue;
+            int cost = Mathf.Clamp(card.manaCost, 1, 6);
+            counts[cost - 1]++;
+        }
+
+        int maxCount = 1;
+        for (int i = 0; i < 6; i++)
+            maxCount = Mathf.Max(maxCount, counts[i]);
+
+        for (int i = 0; i < 6; i++)
+        {
+            float ratio = (float)counts[i] / maxCount;
+            float height = Mathf.Max(4f, ratio * manaCurveMaxHeight);
+
+            if (manaCurveBars[i] != null)
+            {
+                var rt = manaCurveBars[i].rectTransform;
+                rt.sizeDelta = new Vector2(rt.sizeDelta.x, height);
+            }
+
+            if (manaCurveCounts != null && i < manaCurveCounts.Length && manaCurveCounts[i] != null)
+                manaCurveCounts[i].text = counts[i].ToString();
+        }
     }
 
     private void TryAddCard(CardData card)
@@ -174,36 +225,30 @@ public class DeckBuilderUI : MonoBehaviour
     }
 
     private void PlayGame()
+    {
+        if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
         {
-            Debug.Log("[DeckBuilderUI] PlayGame() llamado. currentDeck.Count = " + currentDeck.Count);
-            if (!DeckManager.ValidateDeck(currentDeck, currentFaction, out string error))
-            {
-                Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
-                return;
-            }
-
-            DeckStorage.SaveDeck(currentFaction, currentDeck);
-
-            // Ocultar el DeckBuilderPanel
-            gameObject.SetActive(false);
-
-            // Mostrar el MulliganPanel
-            if (mulliganPanel != null)
-            {
-                mulliganPanel.SetActive(true);
-                CanvasGroup cg = mulliganPanel.GetComponent<CanvasGroup>();
-                if (cg != null) { cg.alpha = 1f; cg.interactable = true; cg.blocksRaycasts = true; }
-            }
-
-            // Iniciar la partida
-            GameManager.Instance.StartNewGameWithFaction(currentFaction);
+            Debug.LogError($"[DeckBuilderUI] No se puede jugar: {error}");
+            return;
         }
+
+        DeckStorage.SaveDeck(currentFaction, currentDeck);
+
+        gameObject.SetActive(false);
+
+        if (mulliganPanel != null) mulliganPanel.SetActive(true);
+
+        GameManager.Instance.StartNewGameWithFaction(currentFaction);
+    }
 
     private void BackToFactionSelection()
     {
-        if (UIManager.Instance != null)
+        var factionUI = FindAnyObjectByType<FactionSelectionUI>();
+        if (factionUI != null)
         {
-            UIManager.Instance.ShowPanel("FactionSelectionPanel");
+            gameObject.SetActive(false);
+            if (factionUI.factionSelectionPanel != null)
+                factionUI.factionSelectionPanel.SetActive(true);
         }
         else
         {

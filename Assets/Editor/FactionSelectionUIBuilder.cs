@@ -8,7 +8,6 @@ public class FactionSelectionUIBuilder : EditorWindow
     [MenuItem("Tools/KAI/Build Faction Selection UI (Maqueta)")]
     public static void BuildFactionSelectionUI()
     {
-        // 1. Canvas
         Canvas canvas = Object.FindAnyObjectByType<Canvas>();
         if (canvas == null)
         {
@@ -23,13 +22,11 @@ public class FactionSelectionUIBuilder : EditorWindow
             scaler.matchWidthOrHeight = 0.5f;
         }
 
-        // 2. Panel principal (fondo oscuro)
         var panel = CreateUIObject("FactionSelectionPanel", canvas.transform);
         Stretch(panel);
         var panelImage = panel.AddComponent<Image>();
         panelImage.color = new Color(0.04f, 0.04f, 0.06f, 0.97f);
 
-        // 3. Cabecera: Título con marco
         var titleFrame = CreateUIObject("TitleFrame", panel.transform);
         SetRect(titleFrame, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(760, 80), new Vector2(0, -25));
         var titleFrameImg = titleFrame.AddComponent<Image>();
@@ -44,32 +41,11 @@ public class FactionSelectionUIBuilder : EditorWindow
         SetRect(subtitle.gameObject, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(600, 30), new Vector2(0, -115));
         subtitle.color = new Color(0.85f, 0.85f, 0.85f, 1f);
 
-        // 4. Tarjetas 2x2
-        var redCard = CreateFactionCard(
-            panel.transform, "RedButton", "HIJOS DE LA CENIZA",
-            "Poder del fuego, sacrificio y ceniza ancestral.",
-            new Vector2(0.25f, 0.72f), new Vector2(560, 230),
-            new Color(0.35f, 0.1f, 0.05f, 1f), new Color(0.9f, 0.45f, 0.15f, 1f));
+        var redCard = CreateFactionCard(panel.transform, "RedButton", "HIJOS DE LA CENIZA", "Poder del fuego, sacrificio y ceniza ancestral.", new Vector2(0.25f, 0.72f), new Vector2(560, 230), new Color(0.35f, 0.1f, 0.05f, 1f), new Color(0.9f, 0.45f, 0.15f, 1f));
+        var whiteCard = CreateFactionCard(panel.transform, "WhiteButton", "ORDEN DEL BORDE", "Defensa inquebrantable, honor y disciplina militar.", new Vector2(0.75f, 0.72f), new Vector2(560, 230), new Color(0.25f, 0.22f, 0.1f, 1f), new Color(0.9f, 0.8f, 0.45f, 1f));
+        var blueCard = CreateFactionCard(panel.transform, "BlueButton", "CÓNCLAVE ETÉREO", "Secretos astrales, espectros y flujo espiritual.", new Vector2(0.25f, 0.42f), new Vector2(560, 230), new Color(0.05f, 0.15f, 0.3f, 1f), new Color(0.3f, 0.75f, 0.95f, 1f));
+        var greenCard = CreateFactionCard(panel.transform, "GreenButton", "TEJEDORES DEL FLUJO", "Manipulación de energía, corrientes y flujo arcano.", new Vector2(0.75f, 0.42f), new Vector2(560, 230), new Color(0.05f, 0.25f, 0.2f, 1f), new Color(0.3f, 0.9f, 0.8f, 1f));
 
-        var whiteCard = CreateFactionCard(
-            panel.transform, "WhiteButton", "ORDEN DEL BORDE",
-            "Defensa inquebrantable, honor y disciplina militar.",
-            new Vector2(0.75f, 0.72f), new Vector2(560, 230),
-            new Color(0.25f, 0.22f, 0.1f, 1f), new Color(0.9f, 0.8f, 0.45f, 1f));
-
-        var blueCard = CreateFactionCard(
-            panel.transform, "BlueButton", "CÓNCLAVE ETÉREO",
-            "Secretos astrales, espectros y flujo espiritual.",
-            new Vector2(0.25f, 0.42f), new Vector2(560, 230),
-            new Color(0.05f, 0.15f, 0.3f, 1f), new Color(0.3f, 0.75f, 0.95f, 1f));
-
-        var greenCard = CreateFactionCard(
-            panel.transform, "GreenButton", "TEJEDORES DEL FLUJO",
-            "Manipulación de energía, corrientes y flujo arcano.",
-            new Vector2(0.75f, 0.42f), new Vector2(560, 230),
-            new Color(0.05f, 0.25f, 0.2f, 1f), new Color(0.3f, 0.9f, 0.8f, 1f));
-
-        // 5. Botón confirmar (centro inferior)
         var confirmFrame = CreateUIObject("ConfirmFrame", panel.transform);
         SetRect(confirmFrame, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(420, 70), new Vector2(0, 25));
         var confirmBg = confirmFrame.AddComponent<Image>();
@@ -79,7 +55,6 @@ public class FactionSelectionUIBuilder : EditorWindow
         Stretch(confirmBtn);
         SetLabelColor(confirmBtn, new Color(0.95f, 0.85f, 0.5f, 1f), 26);
 
-        // 6. Botones inferiores
         var backBtn = CreateButton("BackButton", panel.transform, "VOLVER", new Color(0.2f, 0.15f, 0.1f, 1f));
         SetRect(backBtn, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0, 0), new Vector2(190, 55), new Vector2(30, 30));
         SetLabelColor(backBtn, new Color(0.95f, 0.85f, 0.6f, 1f));
@@ -92,7 +67,6 @@ public class FactionSelectionUIBuilder : EditorWindow
         SetRect(helpBtn, new Vector2(1, 0), new Vector2(1, 0), new Vector2(1, 0), new Vector2(150, 55), new Vector2(-30, 30));
         SetLabelColor(helpBtn, new Color(0.9f, 0.9f, 0.9f, 1f));
 
-        // 7. Panel de ayuda (oculto)
         var helpPanel = CreateUIObject("HelpPanel", panel.transform);
         SetRect(helpPanel, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(650, 420), Vector2.zero);
         var helpBg = helpPanel.AddComponent<Image>();
@@ -111,7 +85,6 @@ public class FactionSelectionUIBuilder : EditorWindow
         closeHelpBtn.GetComponent<Button>().onClick.AddListener(() => helpPanel.SetActive(false));
         helpPanel.SetActive(false);
 
-        // 8. Componente FactionSelectionUI y asignaciones seguras
         var factionUI = panel.AddComponent<FactionSelectionUI>();
         var so = new SerializedObject(factionUI);
 
@@ -134,21 +107,11 @@ public class FactionSelectionUIBuilder : EditorWindow
         Selection.activeGameObject = panel;
         EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
         Debug.Log("[KAI] FactionSelectionPanel creado (maqueta). Asigna las imágenes de arte a las tarjetas cuando las tengas.");
+
+        BuilderStyleUtility.ApplyStyle(panel); // <-- AÑADIDO
     }
 
-    // ============================================================
-    // HELPERS
-    // ============================================================
-
-    private static GameObject CreateFactionCard(
-        Transform parent,
-        string name,
-        string title,
-        string description,
-        Vector2 anchor,
-        Vector2 size,
-        Color bgColor,
-        Color accentColor)
+    private static GameObject CreateFactionCard(Transform parent, string name, string title, string description, Vector2 anchor, Vector2 size, Color bgColor, Color accentColor)
     {
         var card = CreateUIObject(name, parent);
         SetRect(card, anchor, anchor, new Vector2(0.5f, 0.5f), size, Vector2.zero);
@@ -163,7 +126,6 @@ public class FactionSelectionUIBuilder : EditorWindow
         colors.pressedColor = new Color(0.85f, 0.85f, 0.85f, 1f);
         btn.colors = colors;
 
-        // Barra de título
         var headerBg = CreateUIObject("HeaderBg", card.transform);
         SetRect(headerBg, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), new Vector2(0, 50), Vector2.zero);
         var headerImg = headerBg.AddComponent<Image>();
@@ -175,17 +137,25 @@ public class FactionSelectionUIBuilder : EditorWindow
         titleText.fontStyle = FontStyle.Bold;
         titleText.color = new Color(accentColor.r, accentColor.g, accentColor.b, 1f);
 
-        // Placeholder para arte
         var artPlaceholder = CreateUIObject("ArtPlaceholder", card.transform);
         SetRect(artPlaceholder, new Vector2(0.05f, 0.12f), new Vector2(0.95f, 0.82f), new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
         var artImg = artPlaceholder.AddComponent<Image>();
         artImg.color = new Color(0, 0, 0, 0.35f);
         artImg.raycastTarget = false;
 
-        // Descripción
         var descText = CreateText("CardDescription", card.transform, description, 16, TextAnchor.MiddleCenter);
         SetRect(descText.gameObject, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 40), new Vector2(0, 5));
         descText.color = new Color(0.95f, 0.95f, 0.95f, 1f);
+
+        // (Opcional) sprite de facción del UIStyleConfig
+        var config = BuilderStyleUtility.GetConfig();
+        if (config != null)
+        {
+            if (name == "RedButton" && config.factionCardRed != null) { img.sprite = config.factionCardRed; img.color = Color.white; }
+            if (name == "WhiteButton" && config.factionCardWhite != null) { img.sprite = config.factionCardWhite; img.color = Color.white; }
+            if (name == "BlueButton" && config.factionCardBlue != null) { img.sprite = config.factionCardBlue; img.color = Color.white; }
+            if (name == "GreenButton" && config.factionCardGreen != null) { img.sprite = config.factionCardGreen; img.color = Color.white; }
+        }
 
         return card;
     }
@@ -193,14 +163,8 @@ public class FactionSelectionUIBuilder : EditorWindow
     private static void SetObjectProperty(SerializedObject so, string propertyName, Object value)
     {
         var prop = so.FindProperty(propertyName);
-        if (prop != null)
-        {
-            prop.objectReferenceValue = value;
-        }
-        else
-        {
-            Debug.LogWarning($"[FactionSelectionUIBuilder] Propiedad '{propertyName}' no encontrada en FactionSelectionUI.");
-        }
+        if (prop != null) prop.objectReferenceValue = value;
+        else Debug.LogWarning($"[FactionSelectionUIBuilder] Propiedad '{propertyName}' no encontrada en FactionSelectionUI.");
     }
 
     private static void SetLabelColor(GameObject buttonGO, Color color, int fontSize = -1)
@@ -214,12 +178,7 @@ public class FactionSelectionUIBuilder : EditorWindow
         if (fontSize > 0) txt.fontSize = fontSize;
     }
 
-    private static GameObject CreateUIObject(string name, Transform parent)
-    {
-        var go = new GameObject(name, typeof(RectTransform));
-        go.transform.SetParent(parent, false);
-        return go;
-    }
+    private static GameObject CreateUIObject(string name, Transform parent) { var go = new GameObject(name, typeof(RectTransform)); go.transform.SetParent(parent, false); return go; }
 
     private static Text CreateText(string name, Transform parent, string content, int fontSize, TextAnchor alignment)
     {
@@ -241,18 +200,15 @@ public class FactionSelectionUIBuilder : EditorWindow
         var go = CreateUIObject(name, parent);
         var img = go.AddComponent<Image>();
         img.color = bgColor;
-
         var btn = go.AddComponent<Button>();
         var colors = btn.colors;
         colors.normalColor = Color.white;
         colors.highlightedColor = new Color(1.15f, 1.15f, 1.15f, 1f);
         colors.pressedColor = new Color(0.85f, 0.85f, 0.85f, 1f);
         btn.colors = colors;
-
         var txt = CreateText("Label", go.transform, label, 22, TextAnchor.MiddleCenter);
         Stretch(txt.gameObject);
         txt.fontStyle = FontStyle.Bold;
-
         return go;
     }
 

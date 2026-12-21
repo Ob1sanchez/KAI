@@ -8,14 +8,12 @@ public class MulliganCardPrefabBuilder : EditorWindow
     [MenuItem("Tools/KAI/Build Mulligan Card Prefab")]
     public static void BuildMulliganCardPrefab()
     {
-        // 1. Crear raíz
         var root = new GameObject("MulliganCard", typeof(RectTransform));
         var rootRT = root.GetComponent<RectTransform>();
         rootRT.sizeDelta = new Vector2(260, 380);
 
         var cardUI = root.AddComponent<MulliganCardUI>();
 
-        // 2. CardRoot con CardView
         var cardRoot = new GameObject("CardRoot", typeof(RectTransform));
         cardRoot.transform.SetParent(root.transform, false);
         var cardRootRT = cardRoot.GetComponent<RectTransform>();
@@ -30,14 +28,12 @@ public class MulliganCardPrefabBuilder : EditorWindow
 
         var cardView = cardRoot.AddComponent<CardView>();
 
-        // Textos de la carta
         var nameText = CreateText("NameText", cardRoot.transform, "Nombre", 20, TextAnchor.MiddleCenter);
         SetRect(nameText.gameObject, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(220, 30), new Vector2(0, 10));
 
         var costText = CreateText("CostText", cardRoot.transform, "1", 24, TextAnchor.MiddleCenter);
         SetRect(costText.gameObject, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(40, 40), new Vector2(10, -10));
 
-        // Imagen de facción / marco
         var frameGO = new GameObject("FrameImage", typeof(RectTransform));
         frameGO.transform.SetParent(cardRoot.transform, false);
         var frameImg = frameGO.AddComponent<Image>();
@@ -50,12 +46,10 @@ public class MulliganCardPrefabBuilder : EditorWindow
         factionTint.color = new Color(1, 1, 1, 0.2f);
         SetRect(factionTintGO, new Vector2(0, 0), new Vector2(1, 1), new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
 
-        // Asignar referencias a CardView
         cardView.nameText = nameText;
         cardView.costText = costText;
         cardView.backgroundImage = cardBg;
 
-        // 3. Botón Toggle (MANTENER / CAMBIAR)
         var toggleGO = new GameObject("ToggleButton", typeof(RectTransform));
         toggleGO.transform.SetParent(root.transform, false);
         var toggleRT = toggleGO.GetComponent<RectTransform>();
@@ -74,13 +68,19 @@ public class MulliganCardPrefabBuilder : EditorWindow
         Stretch(toggleLabel.gameObject);
         toggleLabel.fontStyle = FontStyle.Bold;
 
-        // 4. Asignar referencias a MulliganCardUI
         cardUI.cardView = cardView;
         cardUI.toggleButton = toggleBtn;
         cardUI.toggleLabel = toggleLabel;
         cardUI.toggleBackground = toggleImg;
 
-        // 5. Guardar prefab
+        // Aplicar estilos si existe UIStyleConfig
+        var config = BuilderStyleUtility.GetConfig();
+        if (config != null)
+        {
+            if (config.mulliganBtnKeep != null) { toggleImg.sprite = config.mulliganBtnKeep; toggleImg.color = Color.white; }
+            if (config.mulliganCardFrame != null) { frameImg.sprite = config.mulliganCardFrame; frameImg.color = Color.white; }
+        }
+
         string dir = "Assets/Prefabs";
         if (!Directory.Exists(dir)) Directory.CreateDirectory(dir);
 

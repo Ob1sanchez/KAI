@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3141adc070cf60f488e58a757b96f77d, type: 3}
+  m_Name: UIStyleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::UIStyleConfig
+  buttonPrimaryNormal: {fileID: 0}
+  buttonPrimaryHover: {fileID: 0}
+  buttonPrimaryPressed: {fileID: 0}
+  buttonPrimaryDisabled: {fileID: 0}
+  buttonSecondaryNormal: {fileID: 0}
+  buttonSecondaryHover: {fileID: 0}
+  buttonSecondaryPressed: {fileID: 0}
+  buttonSecondaryDisabled: {fileID: 0}
+  framePanel: {fileID: 0}
+  frameHeader: {fileID: 0}
+  frameButtonOrnament: {fileID: 0}
+  checkboxOn: {fileID: 0}
+  checkboxOff: {fileID: 0}
+  barBg: {fileID: 0}
+  barFill: {fileID: 0}
+  sliderBg: {fileID: 0}
+  sliderFill: {fileID: 0}
+  sliderHandle: {fileID: 0}
+  iconMana: {fileID: 0}
+  iconCore: {fileID: 0}
+  iconDeck: {fileID: 0}
+  iconGraveyard: {fileID: 0}
+  iconPause: {fileID: 0}
+  iconAttack: {fileID: 0}
+  iconHealth: {fileID: 0}
+  iconCost: {fileID: 0}
+  bgMenu: {fileID: 0}
+  bgFactionSelection: {fileID: 0}
+  bgDeckBuilder: {fileID: 0}
+  bgMulligan: {fileID: 0}
+  bgBoard: {fileID: 0}
+  bgResult: {fileID: 0}
+  bgPause: {fileID: 0}
+  bgSettings: {fileID: 0}
+  bgArenaRed: {fileID: 0}
+  bgArenaWhite: {fileID: 0}
+  bgArenaBlue: {fileID: 0}
+  bgArenaGreen: {fileID: 0}
+  factionCardRed: {fileID: 0}
+  factionCardWhite: {fileID: 0}
+  factionCardBlue: {fileID: 0}
+  factionCardGreen: {fileID: 0}
+  factionCardSelectedGlow: {fileID: 0}
+  factionArtRed: {fileID: 0}
+  factionArtWhite: {fileID: 0}
+  factionArtBlue: {fileID: 0}
+  factionArtGreen: {fileID: 0}
+  factionIconRed: {fileID: 0}
+  factionIconWhite: {fileID: 0}
+  factionIconBlue: {fileID: 0}
+  factionIconGreen: {fileID: 0}
+  cardFrameBase: {fileID: 0}
+  cardFrameUnit: {fileID: 0}
+  cardFrameSpell: {fileID: 0}
+  cardFrameArtifact: {fileID: 0}
+  cardFrameEquipment: {fileID: 0}
+  cardFramePassive: {fileID: 0}
+  cardBackRed: {fileID: 0}
+  cardBackWhite: {fileID: 0}
+  cardBackBlue: {fileID: 0}
+  cardBackGreen: {fileID: 0}
+  portraitPlayer: {fileID: 0}
+  portraitRival: {fileID: 0}
+  coreRingBase: {fileID: 0}
+  coreRingMask: {fileID: 0}
+  mulliganCardFrame: {fileID: 0}
+  mulliganCardGlowChange: {fileID: 0}
+  mulliganBtnKeep: {fileID: 0}
+  mulliganBtnChange: {fileID: 0}
+  colorRed: {r: 0.6, g: 0.1, b: 0.05, a: 1}
+  colorWhite: {r: 0.75, g: 0.65, b: 0.35, a: 1}
+  colorBlue: {r: 0.1, g: 0.35, b: 0.65, a: 1}
+  colorGreen: {r: 0.1, g: 0.55, b: 0.45, a: 1}
+  defaultFont: {fileID: 0}
