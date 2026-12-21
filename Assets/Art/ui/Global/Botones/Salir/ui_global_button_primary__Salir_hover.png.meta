@@ -1,0 +1,1146 @@
+fileFormatVersion: 2
+guid: 3bc4f68b828ece648a191acbc59b3502
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4778651511678288702
+    second: ui_global_button_primary__Salir_hover_0
+  - first:
+      213: -570219615845921441
+    second: ui_global_button_primary__Salir_hover_1
+  - first:
+      213: 8790936944197288020
+    second: ui_global_button_primary__Salir_hover_2
+  - first:
+      213: 5813782326442359014
+    second: ui_global_button_primary__Salir_hover_3
+  - first:
+      213: 7714422710725249272
+    second: ui_global_button_primary__Salir_hover_4
+  - first:
+      213: -5365802224969219381
+    second: ui_global_button_primary__Salir_hover_5
+  - first:
+      213: 8277751885613728170
+    second: ui_global_button_primary__Salir_hover_6
+  - first:
+      213: -8164836717702974101
+    second: ui_global_button_primary__Salir_hover_7
+  - first:
+      213: -8797658574556751280
+    second: ui_global_button_primary__Salir_hover_8
+  - first:
+      213: -6572378573746890358
+    second: ui_global_button_primary__Salir_hover_9
+  - first:
+      213: 4666937144635634057
+    second: ui_global_button_primary__Salir_hover_10
+  - first:
+      213: 3207431722883823886
+    second: ui_global_button_primary__Salir_hover_11
+  - first:
+      213: -710609878474228115
+    second: ui_global_button_primary__Salir_hover_12
+  - first:
+      213: -2170559449146685121
+    second: ui_global_button_primary__Salir_hover_13
+  - first:
+      213: -2061662115083962363
+    second: ui_global_button_primary__Salir_hover_14
+  - first:
+      213: 8513159057985990388
+    second: ui_global_button_primary__Salir_hover_15
+  - first:
+      213: -9010010170753353087
+    second: ui_global_button_primary__Salir_hover_16
+  - first:
+      213: 843172687948442080
+    second: ui_global_button_primary__Salir_hover_17
+  - first:
+      213: 3964313102092569113
+    second: ui_global_button_primary__Salir_hover_18
+  - first:
+      213: -1287335909503324901
+    second: ui_global_button_primary__Salir_hover_19
+  - first:
+      213: 2318924257431375803
+    second: ui_global_button_primary__Salir_hover_20
+  - first:
+      213: -7614098967067764136
+    second: ui_global_button_primary__Salir_hover_21
+  - first:
+      213: -5614932327091485048
+    second: ui_global_button_primary__Salir_hover_22
+  - first:
+      213: -4966659719587522003
+    second: ui_global_button_primary__Salir_hover_23
+  - first:
+      213: 7119249597298498908
+    second: ui_global_button_primary__Salir_hover_24
+  - first:
+      213: 5907531475686103814
+    second: ui_global_button_primary__Salir_hover_25
+  - first:
+      213: -5585123587145135543
+    second: ui_global_button_primary__Salir_hover_26
+  - first:
+      213: 9142241259224378626
+    second: ui_global_button_primary__Salir_hover_27
+  - first:
+      213: -7804608976601112709
+    second: ui_global_button_primary__Salir_hover_28
+  - first:
+      213: 6728956377802755526
+    second: ui_global_button_primary__Salir_hover_29
+  - first:
+      213: -3517977246118691102
+    second: ui_global_button_primary__Salir_hover_30
+  - first:
+      213: 5742916554571373149
+    second: ui_global_button_primary__Salir_hover_31
+  - first:
+      213: 7325142418044922954
+    second: ui_global_button_primary__Salir_hover_32
+  - first:
+      213: 4475378375198752914
+    second: ui_global_button_primary__Salir_hover_33
+  - first:
+      213: 7609657793695528193
+    second: ui_global_button_primary__Salir_hover_34
+  - first:
+      213: 3258282292364862544
+    second: ui_global_button_primary__Salir_hover_35
+  - first:
+      213: 8585048788883877816
+    second: ui_global_button_primary__Salir_hover_36
+  - first:
+      213: -5528236854781453970
+    second: ui_global_button_primary__Salir_hover_37
+  - first:
+      213: 4307396319456926087
+    second: ui_global_button_primary__Salir_hover_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1001
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc380db4c1deadb0800000000000000
+      internalID: -4778651511678288702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_1
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d4b81d74c2618f0800000000000000
+      internalID: -570219615845921441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_2
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 256
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450ccb9039eaff970800000000000000
+      internalID: 8790936944197288020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_3
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 254
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e87a012934bea050800000000000000
+      internalID: 5813782326442359014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_4
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 255
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f80cf725922f0b60800000000000000
+      internalID: 7714422710725249272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_5
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 220
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc285bd3e47d885b0800000000000000
+      internalID: -5365802224969219381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 236
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa183d88b7b70e270800000000000000
+      internalID: 8277751885613728170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_7
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 238
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b657f30b34ca0be80800000000000000
+      internalID: -8164836717702974101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_8
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 241
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a1060732078e580800000000000000
+      internalID: -8797658574556751280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_9
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 242
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a899d6652883ac4a0800000000000000
+      internalID: -6572378573746890358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_10
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 238
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98135174b9a44c040800000000000000
+      internalID: 4666937144635634057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_11
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 242
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e093fc38826138c20800000000000000
+      internalID: 3207431722883823886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_12
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 238
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ef8ab94186326f0800000000000000
+      internalID: -710609878474228115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_13
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 239
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f398ebd5eaf90e1e0800000000000000
+      internalID: -2170559449146685121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_14
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 244
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5083a8fba318363e0800000000000000
+      internalID: -2061662115083962363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_15
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 240
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe67affe01d42670800000000000000
+      internalID: 8513159057985990388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_16
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 238
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18af69d9c7306f280800000000000000
+      internalID: -9010010170753353087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_17
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 243
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e96a75a71d83bb00800000000000000
+      internalID: 843172687948442080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_18
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 244
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a87a433c1140730800000000000000
+      internalID: 3964313102092569113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_19
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 238
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d23779fc6722ee0800000000000000
+      internalID: -1287335909503324901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_20
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 229
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfcb3173597e2020800000000000000
+      internalID: 2318924257431375803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_21
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 232
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ad147a459455690800000000000000
+      internalID: -7614098967067764136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_22
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 236
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886cad53cc0c312b0800000000000000
+      internalID: -5614932327091485048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_23
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 230
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a9ebdac41e21bb0800000000000000
+      internalID: -4966659719587522003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_24
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 233
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dd1521ac7acc260800000000000000
+      internalID: 7119249597298498908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_25
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 232
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b95b3e394cbf150800000000000000
+      internalID: 5907531475686103814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_26
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 231
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a0f8150b7ad72b0800000000000000
+      internalID: -5585123587145135543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_27
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 230
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d2df2dcf3cfde70800000000000000
+      internalID: 9142241259224378626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_28
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 234
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f9dd28c7570b390800000000000000
+      internalID: -7804608976601112709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_29
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 231
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd48009c2e026d50800000000000000
+      internalID: 6728956377802755526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_30
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 232
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee303d6552ad2fc0800000000000000
+      internalID: -3517977246118691102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_31
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 232
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5adfe9dd20f2bf40800000000000000
+      internalID: 5742916554571373149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_32
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 229
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ca6bc083228a560800000000000000
+      internalID: 7325142418044922954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_33
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 236
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290cf21bbecbb1e30800000000000000
+      internalID: 4475378375198752914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_34
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 229
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1053187127fea9960800000000000000
+      internalID: 7609657793695528193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_35
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 229
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0546a565b7eb73d20800000000000000
+      internalID: 3258282292364862544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_36
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 233
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf22d05368342770800000000000000
+      internalID: 8585048788883877816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_37
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 229
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e695784ded1c743b0800000000000000
+      internalID: -5528236854781453970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Salir_hover_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 229
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7891e088122f6cb30800000000000000
+      internalID: 4307396319456926087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_global_button_primary__Salir_hover_0: -4778651511678288702
+      ui_global_button_primary__Salir_hover_1: -570219615845921441
+      ui_global_button_primary__Salir_hover_10: 4666937144635634057
+      ui_global_button_primary__Salir_hover_11: 3207431722883823886
+      ui_global_button_primary__Salir_hover_12: -710609878474228115
+      ui_global_button_primary__Salir_hover_13: -2170559449146685121
+      ui_global_button_primary__Salir_hover_14: -2061662115083962363
+      ui_global_button_primary__Salir_hover_15: 8513159057985990388
+      ui_global_button_primary__Salir_hover_16: -9010010170753353087
+      ui_global_button_primary__Salir_hover_17: 843172687948442080
+      ui_global_button_primary__Salir_hover_18: 3964313102092569113
+      ui_global_button_primary__Salir_hover_19: -1287335909503324901
+      ui_global_button_primary__Salir_hover_2: 8790936944197288020
+      ui_global_button_primary__Salir_hover_20: 2318924257431375803
+      ui_global_button_primary__Salir_hover_21: -7614098967067764136
+      ui_global_button_primary__Salir_hover_22: -5614932327091485048
+      ui_global_button_primary__Salir_hover_23: -4966659719587522003
+      ui_global_button_primary__Salir_hover_24: 7119249597298498908
+      ui_global_button_primary__Salir_hover_25: 5907531475686103814
+      ui_global_button_primary__Salir_hover_26: -5585123587145135543
+      ui_global_button_primary__Salir_hover_27: 9142241259224378626
+      ui_global_button_primary__Salir_hover_28: -7804608976601112709
+      ui_global_button_primary__Salir_hover_29: 6728956377802755526
+      ui_global_button_primary__Salir_hover_3: 5813782326442359014
+      ui_global_button_primary__Salir_hover_30: -3517977246118691102
+      ui_global_button_primary__Salir_hover_31: 5742916554571373149
+      ui_global_button_primary__Salir_hover_32: 7325142418044922954
+      ui_global_button_primary__Salir_hover_33: 4475378375198752914
+      ui_global_button_primary__Salir_hover_34: 7609657793695528193
+      ui_global_button_primary__Salir_hover_35: 3258282292364862544
+      ui_global_button_primary__Salir_hover_36: 8585048788883877816
+      ui_global_button_primary__Salir_hover_37: -5528236854781453970
+      ui_global_button_primary__Salir_hover_38: 4307396319456926087
+      ui_global_button_primary__Salir_hover_4: 7714422710725249272
+      ui_global_button_primary__Salir_hover_5: -5365802224969219381
+      ui_global_button_primary__Salir_hover_6: 8277751885613728170
+      ui_global_button_primary__Salir_hover_7: -8164836717702974101
+      ui_global_button_primary__Salir_hover_8: -8797658574556751280
+      ui_global_button_primary__Salir_hover_9: -6572378573746890358
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 4956580494405f74cbad5261cc8380ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1008224749894209418
+    second: ui_global_button_primary__Ajuste_Hover_0
+  - first:
+      213: -1339707891866432708
+    second: ui_global_button_primary__Ajuste_Hover_1
+  - first:
+      213: 291086239419254542
+    second: ui_global_button_primary__Ajuste_Hover_2
+  - first:
+      213: -1669831212925092752
+    second: ui_global_button_primary__Ajuste_Hover_3
+  - first:
+      213: 2481837555553122049
+    second: ui_global_button_primary__Ajuste_Hover_4
+  - first:
+      213: -5450851445619230752
+    second: ui_global_button_primary__Ajuste_Hover_5
+  - first:
+      213: 6520867484279353026
+    second: ui_global_button_primary__Ajuste_Hover_6
+  - first:
+      213: 3947597657380800197
+    second: ui_global_button_primary__Ajuste_Hover_7
+  - first:
+      213: -6113006176762725277
+    second: ui_global_button_primary__Ajuste_Hover_8
+  - first:
+      213: -7707833349512197691
+    second: ui_global_button_primary__Ajuste_Hover_9
+  - first:
+      213: 9107800705344807267
+    second: ui_global_button_primary__Ajuste_Hover_10
+  - first:
+      213: 8531597242756887828
+    second: ui_global_button_primary__Ajuste_Hover_11
+  - first:
+      213: 1987483348228854235
+    second: ui_global_button_primary__Ajuste_Hover_12
+  - first:
+      213: 2732643966607792871
+    second: ui_global_button_primary__Ajuste_Hover_13
+  - first:
+      213: -3874253272096538073
+    second: ui_global_button_primary__Ajuste_Hover_14
+  - first:
+      213: 2145398815872499474
+    second: ui_global_button_primary__Ajuste_Hover_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1001
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6707cc88ee01202f0800000000000000
+      internalID: -1008224749894209418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_1
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 236
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b838a35c6686de0800000000000000
+      internalID: -1339707891866432708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_2
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 236
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07c69b74652a0400800000000000000
+      internalID: 291086239419254542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_3
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 229
+        width: 64
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c7db6eb5193d8e0800000000000000
+      internalID: -1669831212925092752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_4
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 241
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107b7f08b12417220800000000000000
+      internalID: 2481837555553122049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_5
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7f0747d7faa54b0800000000000000
+      internalID: -5450851445619230752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_6
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 234
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceaddb8d66ce7a50800000000000000
+      internalID: 6520867484279353026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6c854772fa8c630800000000000000
+      internalID: 3947597657380800197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 54
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cf944354d3a2ba0800000000000000
+      internalID: -6113006176762725277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_9
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c98a6e0866480590800000000000000
+      internalID: -7707833349512197691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_10
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 28
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361212f7c78656e70800000000000000
+      internalID: 9107800705344807267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415f93d6d72566670800000000000000
+      internalID: 8531597242756887828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd15f283395f49b10800000000000000
+      internalID: 1987483348228854235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_13
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea954f953d4ce520800000000000000
+      internalID: 2732643966607792871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_14
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7228acafc23eb3ac0800000000000000
+      internalID: -3874253272096538073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_global_button_primary__Ajuste_Hover_15
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fbf913bdcf5cd10800000000000000
+      internalID: 2145398815872499474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_global_button_primary__Ajuste_Hover_0: -1008224749894209418
+      ui_global_button_primary__Ajuste_Hover_1: -1339707891866432708
+      ui_global_button_primary__Ajuste_Hover_10: 9107800705344807267
+      ui_global_button_primary__Ajuste_Hover_11: 8531597242756887828
+      ui_global_button_primary__Ajuste_Hover_12: 1987483348228854235
+      ui_global_button_primary__Ajuste_Hover_13: 2732643966607792871
+      ui_global_button_primary__Ajuste_Hover_14: -3874253272096538073
+      ui_global_button_primary__Ajuste_Hover_15: 2145398815872499474
+      ui_global_button_primary__Ajuste_Hover_2: 291086239419254542
+      ui_global_button_primary__Ajuste_Hover_3: -1669831212925092752
+      ui_global_button_primary__Ajuste_Hover_4: 2481837555553122049
+      ui_global_button_primary__Ajuste_Hover_5: -5450851445619230752
+      ui_global_button_primary__Ajuste_Hover_6: 6520867484279353026
+      ui_global_button_primary__Ajuste_Hover_7: 3947597657380800197
+      ui_global_button_primary__Ajuste_Hover_8: -6113006176762725277
+      ui_global_button_primary__Ajuste_Hover_9: -7707833349512197691
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
