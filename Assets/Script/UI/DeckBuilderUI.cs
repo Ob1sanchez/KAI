@@ -26,6 +26,18 @@ public class DeckBuilderUI : MonoBehaviour
     [Header("Configuración")]
     public Faction currentFaction = Faction.Red_Ash;
 
+    [Header("Paginador")]
+    public Button prevPageButton;
+    public Button nextPageButton;
+    public Text pageText;
+    public int cardsPerPage = 15; // 5 columnas x 3 filas
+    private int currentPage = 0;
+
+    [Header("Filtros")]
+    public InputField searchInput;
+    public Button[] factionFilterButtons; // 4 botones: F1..F4 (Red, White, Blue, Green)
+    public Faction? filterFaction = null; // null = todas las facciones                                                                                                                             
+
     private CardLibrary library;
     private List<CardData> allCards;
     private List<CardData> currentDeck = new List<CardData>();
@@ -36,6 +48,70 @@ public class DeckBuilderUI : MonoBehaviour
         if (saveButton != null) saveButton.onClick.AddListener(SaveDeck);
         if (playButton != null) playButton.onClick.AddListener(PlayGame);
         if (backButton != null) backButton.onClick.AddListener(BackToFactionSelection);
+        if (prevPageButton != null) prevPageButton.onClick.AddListener(PrevPage);
+        if (nextPageButton != null) nextPageButton.onClick.AddListener(NextPage);
+        if (searchInput != null)
+        {
+            searchInput.onValueChanged.RemoveAllListeners();
+            searchInput.onValueChanged.AddListener(OnSearchChanged);
+        }
+
+        if (factionFilterButtons != null)
+        {
+            for (int i = 0; i < factionFilterButtons.Length; i++)
+            {
+                int idx = i; // captura para el closure
+                if (factionFilterButtons[i] != null)
+                {
+                    factionFilterButtons[i].onClick.RemoveAllListeners();
+                    factionFilterButtons[i].onClick.AddListener(() => OnFilterClicked(idx));
+                }
+            }
+        }
+    }
+
+    private void OnSearchChanged(string query)
+    {
+        currentPage = 0;
+        RefreshCollection();
+    }
+
+    private void OnFilterClicked(int index)
+    {
+        // Toggle: si ya está seleccionado, vuelve a "todas"
+        Faction[] order = { Faction.Red_Ash, Faction.White_Order, Faction.Blue_Ethereal, Faction.Green_Weavers };
+        Faction clicked = order[Mathf.Clamp(index, 0, 3)];
+
+        if (filterFaction == clicked) filterFaction = null;
+        else filterFaction = clicked;
+
+        currentPage = 0;
+        RefreshCollection();
+    }
+
+    private void PrevPage()
+    {
+        if (currentPage > 0)
+        {
+            currentPage--;
+            RefreshCollection();
+        }
+    }
+
+    private void NextPage()
+    {
+        int totalPages = Mathf.Max(1, Mathf.CeilToInt((float)allCards.Count / cardsPerPage));
+        if (currentPage < totalPages - 1)
+        {
+            currentPage++;
+            RefreshCollection();
+        }
+    }
+
+    private void UpdatePageText(int totalPages)
+    {
+        if (pageText != null)
+            pageText.text = $"Página {currentPage + 1} / {totalPages}";
     }
 
     private void OnEnable()
@@ -94,16 +170,43 @@ public class DeckBuilderUI : MonoBehaviour
         return sanitized;
     }
 
-    private void RefreshCollection()
+   private void RefreshCollection()
     {
         if (collectionGrid == null) return;
 
         foreach (Transform child in collectionGrid) Destroy(child.gameObject);
 
+        string query = searchInput != null ? searchInput.text.Trim().ToLower() : "";
+
+        List<CardData> filtered = new List<CardData>();
         foreach (var card in allCards)
         {
-            if (card.faction != currentFaction && card.faction != Faction.None) continue;
+            if (card == null) continue;
 
+            // Filtro de facción por botón (si está activo)
+            if (filterFaction.HasValue && card.faction != filterFaction.Value && card.faction != Faction.None)
+                continue;
+
+            // Filtro de facción base (si no hay filtro de botón, muestra la facción actual + neutrales)
+            if (!filterFaction.HasValue && card.faction != currentFaction && card.faction != Faction.None)
+                continue;
+
+            // Filtro de buscador
+            if (!string.IsNullOrEmpty(query) && !card.cardName.ToLower().Contains(query))
+                continue;
+
+            filtered.Add(card);
+        }
+
+        int totalPages = Mathf.Max(1, Mathf.CeilToInt((float)filtered.Count / cardsPerPage));
+        currentPage = Mathf.Clamp(currentPage, 0, totalPages - 1);
+
+        int start = currentPage * cardsPerPage;
+        int end = Mathf.Min(start + cardsPerPage, filtered.Count);
+
+        for (int i = start; i < end; i++)
+        {
+            var card = filtered[i];
             GameObject btnGO = Instantiate(cardButtonPrefab, collectionGrid);
             CardView view = btnGO.GetComponent<CardView>();
             if (view != null)
@@ -116,6 +219,8 @@ public class DeckBuilderUI : MonoBehaviour
                 };
             }
         }
+
+        UpdatePageText(totalPages);
     }
 
     private void RefreshDeckList()
@@ -243,16 +348,15 @@ public class DeckBuilderUI : MonoBehaviour
 
     private void BackToFactionSelection()
     {
-        var factionUI = FindAnyObjectByType<FactionSelectionUI>();
-        if (factionUI != null)
+        if (UIManager.Instance != null)
         {
-            gameObject.SetActive(false);
-            if (factionUI.factionSelectionPanel != null)
-                factionUI.factionSelectionPanel.SetActive(true);
+            UIManager.Instance.ShowPanel("FactionSelectionPanel");
         }
         else
         {
-            UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+            var factionUI = FindAnyObjectByType<FactionSelectionUI>();
+            if (factionUI != null && factionUI.factionSelectionPanel != null)
+                factionUI.factionSelectionPanel.SetActive(true);
         }
     }
 }

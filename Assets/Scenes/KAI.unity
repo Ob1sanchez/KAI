@@ -3778,6 +3778,16 @@ MonoBehaviour:
   manaCurveMaxHeight: 40
   mulliganPanel: {fileID: 1473408297}
   currentFaction: 1
+  prevPageButton: {fileID: 1725882945}
+  nextPageButton: {fileID: 514565188}
+  pageText: {fileID: 571010527}
+  cardsPerPage: 15
+  searchInput: {fileID: 55121010}
+  factionFilterButtons:
+  - {fileID: 1167134681}
+  - {fileID: 790791000}
+  - {fileID: 284001509}
+  - {fileID: 74619157}
 --- !u!114 &422771060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7194,7 +7204,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &646643098
 RectTransform:
   m_ObjectHideFlags: 0
