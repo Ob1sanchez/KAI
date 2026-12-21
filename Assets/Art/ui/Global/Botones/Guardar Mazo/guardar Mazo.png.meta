@@ -1,0 +1,808 @@
+fileFormatVersion: 2
+guid: f4b73e000a5fd6548a9af74c703dcc61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2485119899496967364
+    second: guardar Mazo_0
+  - first:
+      213: -877361631186650950
+    second: guardar Mazo_1
+  - first:
+      213: 5728703981453005309
+    second: guardar Mazo_2
+  - first:
+      213: -1412622068722459046
+    second: guardar Mazo_3
+  - first:
+      213: -5231738439086762619
+    second: guardar Mazo_4
+  - first:
+      213: -7494208607865445539
+    second: guardar Mazo_5
+  - first:
+      213: -4937428142176205568
+    second: guardar Mazo_6
+  - first:
+      213: 5480187427460223714
+    second: guardar Mazo_7
+  - first:
+      213: 5005400991586941395
+    second: guardar Mazo_8
+  - first:
+      213: 6918224552962612536
+    second: guardar Mazo_9
+  - first:
+      213: -4136920912980222441
+    second: guardar Mazo_10
+  - first:
+      213: 3820899788280779002
+    second: guardar Mazo_11
+  - first:
+      213: 1934911243992201180
+    second: guardar Mazo_12
+  - first:
+      213: 4971861547141512932
+    second: guardar Mazo_13
+  - first:
+      213: -1972433348530868120
+    second: guardar Mazo_14
+  - first:
+      213: -8407038348813035673
+    second: guardar Mazo_15
+  - first:
+      213: -7111578128006021848
+    second: guardar Mazo_16
+  - first:
+      213: 5759449610297982770
+    second: guardar Mazo_17
+  - first:
+      213: -3561549348602035271
+    second: guardar Mazo_18
+  - first:
+      213: 3621782672668164895
+    second: guardar Mazo_19
+  - first:
+      213: 3709195340121352637
+    second: guardar Mazo_20
+  - first:
+      213: 6432996778201330674
+    second: guardar Mazo_21
+  - first:
+      213: 80982028586072688
+    second: guardar Mazo_22
+  - first:
+      213: 4284489611587517749
+    second: guardar Mazo_23
+  - first:
+      213: -200011919075456499
+    second: guardar Mazo_24
+  - first:
+      213: 5956261100670795621
+    second: guardar Mazo_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: guardar Mazo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1057
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c339a3e3e94138dd0800000000000000
+      internalID: -2485119899496967364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_1
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 239
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8ff81be3cf2d3f0800000000000000
+      internalID: -877361631186650950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_2
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 234
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df15fdd4be1708f40800000000000000
+      internalID: 5728703981453005309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_3
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e9bef76bb556ce0800000000000000
+      internalID: -1412622068722459046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_4
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 242
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5851a7ccb912567b0800000000000000
+      internalID: -5231738439086762619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 239
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5361872af83ff790800000000000000
+      internalID: -7494208607865445539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_6
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 234
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0050299a34bba7bb0800000000000000
+      internalID: -4937428142176205568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_7
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 236
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e214541e698d0c40800000000000000
+      internalID: 5480187427460223714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 233
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d97ded9ea1c67540800000000000000
+      internalID: 5005400991586941395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_9
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 232
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dd8bb9398720060800000000000000
+      internalID: 6918224552962612536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_10
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 227
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71edde51954b696c0800000000000000
+      internalID: -4136920912980222441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_11
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 235
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af057da0d10960530800000000000000
+      internalID: 3820899788280779002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_12
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 232
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7701a568f2ada10800000000000000
+      internalID: 1934911243992201180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_13
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 227
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee3bcd2cb99ff440800000000000000
+      internalID: 4971861547141512932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_14
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 223
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860fea5e15280a4e0800000000000000
+      internalID: -1972433348530868120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_15
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 227
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76799e50a23345b80800000000000000
+      internalID: -8407038348813035673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_16
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 223
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d73cf0f599e4d90800000000000000
+      internalID: -7111578128006021848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_17
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 226
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fb29bd7ecadef40800000000000000
+      internalID: 5759449610297982770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 222
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b34d82ccb5d29ec0800000000000000
+      internalID: -3561549348602035271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 222
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f130d0ad628234230800000000000000
+      internalID: 3621782672668164895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_20
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 227
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9a77a7285b97330800000000000000
+      internalID: 3709195340121352637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_21
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 223
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f33ced7c78964950800000000000000
+      internalID: 6432996778201330674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_22
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 224
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a3017d9b4bf1100800000000000000
+      internalID: 80982028586072688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_23
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 96
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d768ef990957b30800000000000000
+      internalID: 4284489611587517749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_24
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ac9a4283a693df0800000000000000
+      internalID: -200011919075456499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guardar Mazo_25
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fb5f6d9e3e8a250800000000000000
+      internalID: 5956261100670795621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      guardar Mazo_0: -2485119899496967364
+      guardar Mazo_1: -877361631186650950
+      guardar Mazo_10: -4136920912980222441
+      guardar Mazo_11: 3820899788280779002
+      guardar Mazo_12: 1934911243992201180
+      guardar Mazo_13: 4971861547141512932
+      guardar Mazo_14: -1972433348530868120
+      guardar Mazo_15: -8407038348813035673
+      guardar Mazo_16: -7111578128006021848
+      guardar Mazo_17: 5759449610297982770
+      guardar Mazo_18: -3561549348602035271
+      guardar Mazo_19: 3621782672668164895
+      guardar Mazo_2: 5728703981453005309
+      guardar Mazo_20: 3709195340121352637
+      guardar Mazo_21: 6432996778201330674
+      guardar Mazo_22: 80982028586072688
+      guardar Mazo_23: 4284489611587517749
+      guardar Mazo_24: -200011919075456499
+      guardar Mazo_25: 5956261100670795621
+      guardar Mazo_3: -1412622068722459046
+      guardar Mazo_4: -5231738439086762619
+      guardar Mazo_5: -7494208607865445539
+      guardar Mazo_6: -4937428142176205568
+      guardar Mazo_7: 5480187427460223714
+      guardar Mazo_8: 5005400991586941395
+      guardar Mazo_9: 6918224552962612536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

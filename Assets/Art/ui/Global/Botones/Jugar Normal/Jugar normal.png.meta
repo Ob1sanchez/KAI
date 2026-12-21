@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: b416e8d77833f224b8bb13c5745f333e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5665984828621908659
+    second: Jugar normal_0
+  - first:
+      213: -5444150567351148635
+    second: Jugar normal_1
+  - first:
+      213: 5712727968151482792
+    second: Jugar normal_2
+  - first:
+      213: -4621710517565332143
+    second: Jugar normal_3
+  - first:
+      213: 6486677814662721688
+    second: Jugar normal_4
+  - first:
+      213: -8664804729918994852
+    second: Jugar normal_5
+  - first:
+      213: 7537761891583629396
+    second: Jugar normal_6
+  - first:
+      213: 3447501705629575430
+    second: Jugar normal_7
+  - first:
+      213: -1045483140137773748
+    second: Jugar normal_8
+  - first:
+      213: 1824304962222912013
+    second: Jugar normal_9
+  - first:
+      213: -8193324879528320415
+    second: Jugar normal_10
+  - first:
+      213: -3451228235190308821
+    second: Jugar normal_11
+  - first:
+      213: -2558873612295769174
+    second: Jugar normal_12
+  - first:
+      213: -3575557140617672093
+    second: Jugar normal_13
+  - first:
+      213: -7847451001031506752
+    second: Jugar normal_14
+  - first:
+      213: -5603081925586225003
+    second: Jugar normal_15
+  - first:
+      213: 8477605241269692299
+    second: Jugar normal_16
+  - first:
+      213: 5473075798490137247
+    second: Jugar normal_17
+  - first:
+      213: 8987004481509932705
+    second: Jugar normal_18
+  - first:
+      213: 8192075338537434087
+    second: Jugar normal_19
+  - first:
+      213: -775318520106257998
+    second: Jugar normal_20
+  - first:
+      213: 3776069724691761679
+    second: Jugar normal_21
+  - first:
+      213: 3609409253472846935
+    second: Jugar normal_22
+  - first:
+      213: 6504840929000355419
+    second: Jugar normal_23
+  - first:
+      213: -8287139994493251288
+    second: Jugar normal_24
+  - first:
+      213: -4480878618162483426
+    second: Jugar normal_25
+  - first:
+      213: -4146989507589865923
+    second: Jugar normal_26
+  - first:
+      213: -3257505066233352700
+    second: Jugar normal_27
+  - first:
+      213: 2660173054994938362
+    second: Jugar normal_28
+  - first:
+      213: -8425993819379931996
+    second: Jugar normal_29
+  - first:
+      213: 3259891410891526211
+    second: Jugar normal_30
+  - first:
+      213: 562051675299420420
+    second: Jugar normal_31
+  - first:
+      213: 5824138017648954320
+    second: Jugar normal_32
+  - first:
+      213: 8462705682436493630
+    second: Jugar normal_33
+  - first:
+      213: -6846806630693266626
+    second: Jugar normal_34
+  - first:
+      213: -875607776471916874
+    second: Jugar normal_35
+  - first:
+      213: -6040904384685107944
+    second: Jugar normal_36
+  - first:
+      213: -1447000158781864005
+    second: Jugar normal_37
+  - first:
+      213: -1979251313821434982
+    second: Jugar normal_38
+  - first:
+      213: 4857204984902569361
+    second: Jugar normal_39
+  - first:
+      213: 5613514910744114652
+    second: Jugar normal_40
+  - first:
+      213: -6713458976336737768
+    second: Jugar normal_41
+  - first:
+      213: 6214314749473564356
+    second: Jugar normal_42
+  - first:
+      213: -9131929836633029045
+    second: Jugar normal_43
+  - first:
+      213: -8756313250598173976
+    second: Jugar normal_44
+  - first:
+      213: 1568778291623452860
+    second: Jugar normal_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jugar normal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1040
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bae2c49e2f91ae40800000000000000
+      internalID: 5665984828621908659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_1
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 233
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af1b4147ed7274b0800000000000000
+      internalID: -5444150567351148635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_2
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 227
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1bb18d1dfa74f40800000000000000
+      internalID: 5712727968151482792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_3
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 233
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155e4d965c26cdfb0800000000000000
+      internalID: -4621710517565332143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_4
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 229
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890f063ca1f450a50800000000000000
+      internalID: 6486677814662721688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_5
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56cd09910e60c780800000000000000
+      internalID: -8664804729918994852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_6
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 239
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458915de0828b9860800000000000000
+      internalID: 7537761891583629396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_7
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 229
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609aa9e198cf7df20800000000000000
+      internalID: 3447501705629575430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_8
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c459d6d8f92bd71f0800000000000000
+      internalID: -1045483140137773748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_9
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 222
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02774392bb315910800000000000000
+      internalID: 1824304962222912013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_10
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 227
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1622852ae667b4e80800000000000000
+      internalID: -8193324879528320415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_11
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 222
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20feaa9436ca10d0800000000000000
+      internalID: -3451228235190308821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_12
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 229
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa37df1d10e0d7cd0800000000000000
+      internalID: -2558873612295769174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_13
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 223
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a4f5789b1116ec0800000000000000
+      internalID: -3575557140617672093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_14
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 227
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4cb3364e0481390800000000000000
+      internalID: -7847451001031506752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_15
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 229
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5987502dcaadd32b0800000000000000
+      internalID: -5603081925586225003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_16
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 229
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87aed7fc0186a570800000000000000
+      internalID: 8477605241269692299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_17
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92cacde07544fb40800000000000000
+      internalID: 5473075798490137247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_18
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 223
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae3e33f5f048bc70800000000000000
+      internalID: 8987004481509932705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_19
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 222
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebf2ceed1910b170800000000000000
+      internalID: 8192075338537434087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_20
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 227
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1f84de9e38d35f0800000000000000
+      internalID: -775318520106257998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_21
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 232
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a0c5b786b476430800000000000000
+      internalID: 3776069724691761679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_22
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 227
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754c142b792371230800000000000000
+      internalID: 3609409253472846935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_23
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 229
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56fc7d5c56d54a50800000000000000
+      internalID: 6504840929000355419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_24
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 228
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8211c48051a2efc80800000000000000
+      internalID: -8287139994493251288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_25
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 227
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f28c233a8b0d1c0800000000000000
+      internalID: -4480878618162483426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_26
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 229
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e75d8b30fe276c0800000000000000
+      internalID: -4146989507589865923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_27
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 227
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e2029b6640bc2d0800000000000000
+      internalID: -3257505066233352700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_28
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 229
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9f900ac45dae420800000000000000
+      internalID: 2660173054994938362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_29
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 228
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4e83c934bd01b80800000000000000
+      internalID: -8425993819379931996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_30
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 222
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340598077f57d3d20800000000000000
+      internalID: 3259891410891526211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_31
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 223
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40992a3550fccc700800000000000000
+      internalID: 562051675299420420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_32
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 223
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db40d06bae73d050800000000000000
+      internalID: 5824138017648954320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_33
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 222
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e319e481bf1917570800000000000000
+      internalID: 8462705682436493630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_34
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 222
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b1db335a14bf0a0800000000000000
+      internalID: -6846806630693266626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_35
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 224
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be52d0dd5739d3f0800000000000000
+      internalID: -875607776471916874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_36
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 223
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8159ebcd7756a2ca0800000000000000
+      internalID: -6040904384685107944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_37
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 223
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb78fd9a5093bebe0800000000000000
+      internalID: -1447000158781864005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_38
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 222
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bb276aa694884e0800000000000000
+      internalID: -1979251313821434982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_39
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 223
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dcf5ef232486340800000000000000
+      internalID: 4857204984902569361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_40
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 223
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5f244d11637ed40800000000000000
+      internalID: 5613514910744114652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_41
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 222
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a8a4561a005d2a0800000000000000
+      internalID: -6713458976336737768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_42
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 223
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6a7dcf65ead3650800000000000000
+      internalID: 6214314749473564356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_43
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 223
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4682b5523ed44180800000000000000
+      internalID: -9131929836633029045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_44
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 223
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2cc04dd735b7680800000000000000
+      internalID: -8756313250598173976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jugar normal_45
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 223
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb06f836b8b65c510800000000000000
+      internalID: 1568778291623452860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jugar normal_0: 5665984828621908659
+      Jugar normal_1: -5444150567351148635
+      Jugar normal_10: -8193324879528320415
+      Jugar normal_11: -3451228235190308821
+      Jugar normal_12: -2558873612295769174
+      Jugar normal_13: -3575557140617672093
+      Jugar normal_14: -7847451001031506752
+      Jugar normal_15: -5603081925586225003
+      Jugar normal_16: 8477605241269692299
+      Jugar normal_17: 5473075798490137247
+      Jugar normal_18: 8987004481509932705
+      Jugar normal_19: 8192075338537434087
+      Jugar normal_2: 5712727968151482792
+      Jugar normal_20: -775318520106257998
+      Jugar normal_21: 3776069724691761679
+      Jugar normal_22: 3609409253472846935
+      Jugar normal_23: 6504840929000355419
+      Jugar normal_24: -8287139994493251288
+      Jugar normal_25: -4480878618162483426
+      Jugar normal_26: -4146989507589865923
+      Jugar normal_27: -3257505066233352700
+      Jugar normal_28: 2660173054994938362
+      Jugar normal_29: -8425993819379931996
+      Jugar normal_3: -4621710517565332143
+      Jugar normal_30: 3259891410891526211
+      Jugar normal_31: 562051675299420420
+      Jugar normal_32: 5824138017648954320
+      Jugar normal_33: 8462705682436493630
+      Jugar normal_34: -6846806630693266626
+      Jugar normal_35: -875607776471916874
+      Jugar normal_36: -6040904384685107944
+      Jugar normal_37: -1447000158781864005
+      Jugar normal_38: -1979251313821434982
+      Jugar normal_39: 4857204984902569361
+      Jugar normal_4: 6486677814662721688
+      Jugar normal_40: 5613514910744114652
+      Jugar normal_41: -6713458976336737768
+      Jugar normal_42: 6214314749473564356
+      Jugar normal_43: -9131929836633029045
+      Jugar normal_44: -8756313250598173976
+      Jugar normal_45: 1568778291623452860
+      Jugar normal_5: -8664804729918994852
+      Jugar normal_6: 7537761891583629396
+      Jugar normal_7: 3447501705629575430
+      Jugar normal_8: -1045483140137773748
+      Jugar normal_9: 1824304962222912013
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

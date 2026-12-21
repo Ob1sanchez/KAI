@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: f29b4cec2f9a7f1448bb4070ed8af2c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4611359684127324470
+    second: Guardar Mazo Hover_0
+  - first:
+      213: 5018236961772490952
+    second: Guardar Mazo Hover_1
+  - first:
+      213: -5617240645298496601
+    second: Guardar Mazo Hover_2
+  - first:
+      213: -8990890456381455699
+    second: Guardar Mazo Hover_3
+  - first:
+      213: -5509037587610789067
+    second: Guardar Mazo Hover_4
+  - first:
+      213: 4768107332421187059
+    second: Guardar Mazo Hover_5
+  - first:
+      213: -1257976382130153979
+    second: Guardar Mazo Hover_6
+  - first:
+      213: -974906938199985684
+    second: Guardar Mazo Hover_7
+  - first:
+      213: -135785086385151002
+    second: Guardar Mazo Hover_8
+  - first:
+      213: 3914830040661036514
+    second: Guardar Mazo Hover_9
+  - first:
+      213: 1765166634943660565
+    second: Guardar Mazo Hover_10
+  - first:
+      213: 7205858406450545383
+    second: Guardar Mazo Hover_11
+  - first:
+      213: 7860165618174860141
+    second: Guardar Mazo Hover_12
+  - first:
+      213: -7793206385015445846
+    second: Guardar Mazo Hover_13
+  - first:
+      213: -1915766531727896903
+    second: Guardar Mazo Hover_14
+  - first:
+      213: 305251286116357245
+    second: Guardar Mazo Hover_15
+  - first:
+      213: -8520158681738830145
+    second: Guardar Mazo Hover_16
+  - first:
+      213: 5044331221428093415
+    second: Guardar Mazo Hover_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 1057
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac68800acc82100c0800000000000000
+      internalID: -4611359684127324470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_1
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 235
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c05f21ddeb54a540800000000000000
+      internalID: 5018236961772490952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_2
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 237
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abd81ff46d8b02b0800000000000000
+      internalID: -5617240645298496601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_3
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 242
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da20fe404c0f93380800000000000000
+      internalID: -8990890456381455699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_4
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 234
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b1f209087fb83b0800000000000000
+      internalID: -5509037587610789067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_5
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 237
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f576e73b58bb2240800000000000000
+      internalID: 4768107332421187059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_6
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 237
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5061d4f3525ca8ee0800000000000000
+      internalID: -1257976382130153979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_7
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 230
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1b6831e4f6872f0800000000000000
+      internalID: -974906938199985684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_8
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 241
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3a730fe289d1ef0800000000000000
+      internalID: -135785086385151002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_9
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 234
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed01a92e25445630800000000000000
+      internalID: 3914830040661036514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 235
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5124035c3b12f7810800000000000000
+      internalID: 1765166634943660565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 234
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e24f3ada0a500460800000000000000
+      internalID: 7205858406450545383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_12
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 234
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b1d0b1cfae41d60800000000000000
+      internalID: 7860165618174860141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_13
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 233
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa629df3518f8d390800000000000000
+      internalID: -7793206385015445846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_14
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 233
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bec6c35d74d965e0800000000000000
+      internalID: -1915766531727896903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_15
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 232
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74523c6d687c3400800000000000000
+      internalID: 305251286116357245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_16
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 233
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe1ff812d052c980800000000000000
+      internalID: -8520158681738830145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Guardar Mazo Hover_17
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e142a61580110640800000000000000
+      internalID: 5044331221428093415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Guardar Mazo Hover_0: -4611359684127324470
+      Guardar Mazo Hover_1: 5018236961772490952
+      Guardar Mazo Hover_10: 1765166634943660565
+      Guardar Mazo Hover_11: 7205858406450545383
+      Guardar Mazo Hover_12: 7860165618174860141
+      Guardar Mazo Hover_13: -7793206385015445846
+      Guardar Mazo Hover_14: -1915766531727896903
+      Guardar Mazo Hover_15: 305251286116357245
+      Guardar Mazo Hover_16: -8520158681738830145
+      Guardar Mazo Hover_17: 5044331221428093415
+      Guardar Mazo Hover_2: -5617240645298496601
+      Guardar Mazo Hover_3: -8990890456381455699
+      Guardar Mazo Hover_4: -5509037587610789067
+      Guardar Mazo Hover_5: 4768107332421187059
+      Guardar Mazo Hover_6: -1257976382130153979
+      Guardar Mazo Hover_7: -974906938199985684
+      Guardar Mazo Hover_8: -135785086385151002
+      Guardar Mazo Hover_9: 3914830040661036514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

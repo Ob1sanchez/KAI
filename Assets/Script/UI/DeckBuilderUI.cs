@@ -223,20 +223,48 @@ public class DeckBuilderUI : MonoBehaviour
         UpdatePageText(totalPages);
     }
 
+    [Header("Prefabs")]
+    public GameObject deckRowPrefab;
+
     private void RefreshDeckList()
     {
         if (deckList == null) return;
 
         foreach (Transform child in deckList) Destroy(child.gameObject);
 
+        // Contar copias por carta para mostrar xN
+        Dictionary<CardData, int> counts = new Dictionary<CardData, int>();
         foreach (var card in currentDeck)
         {
-            GameObject btnGO = Instantiate(cardButtonPrefab, deckList);
-            CardView view = btnGO.GetComponent<CardView>();
-            if (view != null)
+            if (card == null) continue;
+            if (!counts.ContainsKey(card)) counts[card] = 0;
+            counts[card]++;
+        }
+
+        foreach (var kvp in counts)
+        {
+            var card = kvp.Key;
+            int copies = kvp.Value;
+
+            if (deckRowPrefab != null)
             {
-                view.Setup(new CardInstance(card));
-                view.OnCardClicked += (data) => TryRemoveCard(data);
+                var rowGO = Instantiate(deckRowPrefab, deckList);
+                var row = rowGO.GetComponent<DeckRowUI>();
+                if (row != null)
+                {
+                    row.Setup(card, copies, (data) => TryRemoveCard(data));
+                }
+            }
+            else
+            {
+                // fallback: usar cardButtonPrefab si no hay deckRowPrefab
+                var btnGO = Instantiate(cardButtonPrefab, deckList);
+                var view = btnGO.GetComponent<CardView>();
+                if (view != null)
+                {
+                    view.Setup(new CardInstance(card));
+                    view.OnCardClicked += (data) => TryRemoveCard(data);
+                }
             }
         }
 
