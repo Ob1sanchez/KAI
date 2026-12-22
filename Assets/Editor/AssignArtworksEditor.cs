@@ -5,10 +5,57 @@ using System.Collections.Generic;
 
 public class AssignArtworksEditor : EditorWindow
 {
+    // ================= RED ASH =================
     [MenuItem("Tools/KAI/Assign Red_Ash Artworks")]
     public static void AssignRedAshArtworks()
     {
-        string artFolder = "Assets/Art/UI/Cards/Art/Red_Ash";
+        AssignArtworksForFaction(
+            "Assets/Art/UI/Cards/Art/Red_Ash",
+            "card_red_",
+            Faction.Red_Ash,
+            "Red_Ash"
+        );
+    }
+
+    // ================= BLUE ETHEREAL =================
+    [MenuItem("Tools/KAI/Assign Blue_Ethereal Artworks")]
+    public static void AssignBlueEtherealArtworks()
+    {
+        AssignArtworksForFaction(
+            "Assets/Art/UI/Cards/Art/Blue_Ethereal",
+            "card_blue_",
+            Faction.Blue_Ethereal,
+            "Blue_Ethereal"
+        );
+    }
+
+    // ================= WHITE ORDER =================
+    [MenuItem("Tools/KAI/Assign White_Order Artworks")]
+    public static void AssignWhiteOrderArtworks()
+    {
+        AssignArtworksForFaction(
+            "Assets/Art/UI/Cards/Art/White_Order",
+            "card_white_",
+            Faction.White_Order,
+            "White_Order"
+        );
+    }
+
+    // ================= GREEN WEAVERS =================
+    [MenuItem("Tools/KAI/Assign Green_Weavers Artworks")]
+    public static void AssignGreenWeaversArtworks()
+    {
+        AssignArtworksForFaction(
+            "Assets/Art/UI/Cards/Art/Green_Weavers",
+            "card_green_",
+            Faction.Green_Weavers,
+            "Green_Weavers"
+        );
+    }
+
+    // ================= CORE =================
+    private static void AssignArtworksForFaction(string artFolder, string prefix, Faction faction, string factionName)
+    {
         CardArtDatabase db = AssetDatabase.LoadAssetAtPath<CardArtDatabase>("Assets/Data/CardArtDatabase.asset");
         if (db == null)
         {
@@ -16,26 +63,25 @@ public class AssignArtworksEditor : EditorWindow
             return;
         }
 
-        // Generar las 40 cartas de Red_Ash en el mismo orden que la lista
         CardLibrary library = ScriptableObject.CreateInstance<CardLibrary>();
-        List<CardData> redCards = library.CreateRedAshCards();
+        List<CardData> cards = library.CreateCardsForFaction(faction);
 
-        if (redCards.Count != 40)
+        if (cards.Count != 40)
         {
-            Debug.LogError($"[AssignArtworks] Se esperaban 40 cartas, pero CreateRedAshCards() devolvió {redCards.Count}.");
+            Debug.LogError($"[AssignArtworks] Se esperaban 40 cartas para {factionName}, pero CreateCardsForFaction devolvió {cards.Count}.");
             return;
         }
 
-        db.entries.Clear();
+        // Eliminar entradas existentes de esta facción (por si re-ejecutas)
+        db.entries.RemoveAll(e => e.cardName != null && cards.Exists(c => c.cardName == e.cardName));
 
         int assigned = 0;
         int missing = 0;
 
-        for (int i = 0; i < redCards.Count; i++)
+        for (int i = 0; i < cards.Count; i++)
         {
-            // Nombre esperado: card_red_001_art.jpeg, card_red_002_art.jpeg, ...
-            string indexStr = (i + 1).ToString("D3"); // 001, 002, ...
-            string expectedName = $"card_red_{indexStr}_art.jpeg";
+            string indexStr = (i + 1).ToString("D3");
+            string expectedName = $"{prefix}{indexStr}_art.jpeg";
             string fullPath = artFolder + "/" + expectedName;
 
             Sprite sprite = AssetDatabase.LoadAssetAtPath<Sprite>(fullPath);
@@ -43,22 +89,22 @@ public class AssignArtworksEditor : EditorWindow
             {
                 db.entries.Add(new CardArtDatabase.Entry
                 {
-                    cardName = redCards[i].cardName,
+                    cardName = cards[i].cardName,
                     artwork = sprite
                 });
                 assigned++;
-                Debug.Log($"[AssignArtworks] Asignado arte a '{redCards[i].cardName}' desde {expectedName}");
+                Debug.Log($"[AssignArtworks] {factionName} - Asignado '{cards[i].cardName}' desde {expectedName}");
             }
             else
             {
                 missing++;
-                Debug.LogWarning($"[AssignArtworks] No se encontró arte para '{redCards[i].cardName}' en {fullPath}");
+                Debug.LogWarning($"[AssignArtworks] {factionName} - No se encontró '{cards[i].cardName}' en {fullPath}");
             }
         }
 
         EditorUtility.SetDirty(db);
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
-        Debug.Log($"[AssignArtworks] Proceso completado: {assigned} asignados, {missing} faltantes.");
+        Debug.Log($"[AssignArtworks] {factionName} completado: {assigned} asignados, {missing} faltantes. Total en DB: {db.entries.Count}");
     }
 }

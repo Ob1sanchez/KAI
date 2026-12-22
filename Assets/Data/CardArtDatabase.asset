@@ -93,3 +93,83 @@ MonoBehaviour:
     artwork: {fileID: 2763299390911199817, guid: a12c0ea0ced4b7f40ae4f28536d655bd, type: 3}
   - cardName: "Detonaci\xF3n de la Grieta"
     artwork: {fileID: -3151811750047475797, guid: 1f276b7776df93645ba02dd5dcade727, type: 3}
+  - cardName: Escriba de Tiza
+    artwork: {fileID: 5288794195674055071, guid: 91537e6003130a54299dfcfe06b1b5ff, type: 3}
+  - cardName: Mensajero de Glifo
+    artwork: {fileID: -5722541569625973725, guid: c6e8dadfac5452b4d9f71b868de900c4, type: 3}
+  - cardName: "Ac\xF3lito del Margen"
+    artwork: {fileID: -8834585769687134596, guid: d66159cf5d4fc464aa96e2ebfbf2f336, type: 3}
+  - cardName: "Par\xE9ntesis de Luz"
+    artwork: {fileID: 7607166118093422639, guid: 5b4ebbfb86313854188e119167260c78, type: 3}
+  - cardName: Cesura de Tinta
+    artwork: {fileID: 5511760966014921553, guid: 149005acb0014f44999ccd46d7ee683b, type: 3}
+  - cardName: "Estilete de \xC9ter"
+    artwork: {fileID: 70053206075344914, guid: b2ee2f72be63efd43aec79a945ed0acf, type: 3}
+  - cardName: "Int\xE9rprete de Ceniza"
+    artwork: {fileID: -5928376585376303711, guid: c6beb5e94d2bc964b80b067605825f26, type: 3}
+  - cardName: Copista de Umbral
+    artwork: {fileID: 7761250531482875697, guid: e471d36b3da840349ad6115fc5853965, type: 3}
+  - cardName: Lector de Fractura
+    artwork: {fileID: 5445556006421011478, guid: 50f3b3e1d0a87c2439afa904287d4de4, type: 3}
+  - cardName: Declamador de KAI
+    artwork: {fileID: -438120116975550387, guid: dafa1916d944283479052c10f281b4fd, type: 3}
+  - cardName: Analista de Carril
+    artwork: {fileID: 6072347300222161994, guid: 476c7592045c7564fb81fd4a41244f10, type: 3}
+  - cardName: Lectura Forzada
+    artwork: {fileID: -5215049255643432460, guid: b778c340b4e7b7f45868440546f8e52c, type: 3}
+  - cardName: Prisma de Nota
+    artwork: {fileID: 8110942899745085147, guid: 42cfbb21ed3234541b5f71050d2f0761, type: 3}
+  - cardName: Glosa de Cierre
+    artwork: {fileID: -4067186601435163728, guid: 2dee7e3654699f946921d22008189511, type: 3}
+  - cardName: "Gram\xE1tico del Vac\xEDo"
+    artwork: {fileID: -5647594938847513128, guid: cbcda03c2c5aef444abf379c243a6fd3, type: 3}
+  - cardName: Celador de la Coma
+    artwork: {fileID: 7267654779967033836, guid: 855425560bad61d49a7c35d16af1c92b, type: 3}
+  - cardName: Escoliasta de Bruma
+    artwork: {fileID: -5773850900087029863, guid: 514090584cbecd343a8ea502190ebd01, type: 3}
+  - cardName: Recitador de Cifras
+    artwork: {fileID: -5794329421578612260, guid: cbf4c42a0fef90943918861ccfed676d, type: 3}
+  - cardName: "Refutaci\xF3n Menor"
+    artwork: {fileID: -4653246816941147006, guid: 1f1bcdd18dae6e04889798a2b44f6b7f, type: 3}
+  - cardName: Pulso de Lexema
+    artwork: {fileID: 3845167062402649429, guid: c9b9e2518d6417d499e9ec6c2eb8997a, type: 3}
+  - cardName: "Atlas del C\xF3nclave"
+    artwork: {fileID: 2566367029629682248, guid: d661840a65f9d7b44be2aff09e0bf958, type: 3}
+  - cardName: "C\xE1lamo de Cristal"
+    artwork: {fileID: -5234249946630437090, guid: c61579eddea775a459455b6ef5d1873c, type: 3}
+  - cardName: Archivero de Grieta
+    artwork: {fileID: -429621604933244471, guid: 1107f3abab03a434bba0b06cc0dc4352, type: 3}
+  - cardName: Centinela del Glosario
+    artwork: {fileID: -4665433690105029768, guid: e3608ae1643fc844a821890578fac7a9, type: 3}
+  - cardName: "Orador de la S\xEDntesis"
+    artwork: {fileID: 239471169914316896, guid: eef8fb30829d002448bb91db13867f75, type: 3}
+  - cardName: "Inquisidor de S\xEDmbolos"
+    artwork: {fileID: 1028955143370511948, guid: 439b7900f3d6a3342b498d80ca63f0dc, type: 3}
+  - cardName: Disonancia Arcana
+    artwork: {fileID: -4091313476302075500, guid: 0f5f77096e42a814ea840310c99e2522, type: 3}
+  - cardName: "Redacci\xF3n Final"
+    artwork: {fileID: 4459085943457928466, guid: c517e2e7b4de8ed42b01b1ca4a315a30, type: 3}
+  - cardName: "Comp\xE1s de Silencio"
+    artwork: {fileID: 2226814265013474644, guid: 72371fecd2a55cb4cb46e54142e0360b, type: 3}
+  - cardName: Maestro de la Glosa
+    artwork: {fileID: 1399190501825453417, guid: fadfae081a2002c4c81d3434a5fa9d47, type: 3}
+  - cardName: "Basti\xF3n de Pergamino"
+    artwork: {fileID: 4043115280926835273, guid: eb785701665025e40a401e0746875f02, type: 3}
+  - cardName: Traductor de Ruina
+    artwork: {fileID: -997901219649611698, guid: 5e3383fc2432e2849a7646dd6385da13, type: 3}
+  - cardName: Veredicto de KAI
+    artwork: {fileID: 5122151830645054468, guid: 79f2944e44313254caa0a197401d0361, type: 3}
+  - cardName: "Observatorio de \xC9ter"
+    artwork: {fileID: -7639438804617416159, guid: 5491588a4a1a39b4dbc90029340d67a5, type: 3}
+  - cardName: Arconte de Sintaxis
+    artwork: {fileID: -7713156220527469531, guid: 8b2639a2e853c494e96bfc6c7eac7a18, type: 3}
+  - cardName: Custodio del Cierre
+    artwork: {fileID: -1216154445958350309, guid: 587ebf7ae6501d940a798b950b06aebf, type: 3}
+  - cardName: Canon de Ruptura
+    artwork: {fileID: 218814163937998964, guid: 39b3639b3e4d59e43991d380b37e8498, type: 3}
+  - cardName: "C\xF3dice de Contenci\xF3n"
+    artwork: {fileID: -8324962714986293555, guid: 4d290b948b85e2e4f9c679a744c6b5fe, type: 3}
+  - cardName: "Soberano del Lexic\xF3n"
+    artwork: {fileID: 6611964012607151679, guid: 4c73117b826851640b338a86e3c92ed7, type: 3}
+  - cardName: "Clausura Sint\xE1ctica"
+    artwork: {fileID: 4408507091594282431, guid: a6488faa146854a499191a75a9d52cfd, type: 3}
