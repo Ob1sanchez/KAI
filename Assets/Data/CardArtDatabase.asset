@@ -253,3 +253,83 @@ MonoBehaviour:
     artwork: {fileID: -5020426974975027703, guid: 984d512affdad66409c8eefa5791539a, type: 3}
   - cardName: "Sello de Contenci\xF3n"
     artwork: {fileID: -8950673352303905026, guid: c941714550a36fe4898de52c88a85466, type: 3}
+  - cardName: Aprendiz de Bobina
+    artwork: {fileID: 7873809821276126999, guid: 63cd05ed3a598054ba5ba684d0c9da9e, type: 3}
+  - cardName: Mensajero de Bobina
+    artwork: {fileID: -7136629988116608203, guid: 748c4cb0fc2847747a4178e4c8dbf845, type: 3}
+  - cardName: "Vig\xEDa de Borne"
+    artwork: {fileID: 652481266046550846, guid: abc6505f7dc2d1747bd5dbaea42fbf0f, type: 3}
+  - cardName: "Derivaci\xF3n R\xE1pida"
+    artwork: {fileID: -2283663853204105365, guid: 444f66bc0a5269d4894b16b4d7ebd6a3, type: 3}
+  - cardName: Cortocircuito
+    artwork: {fileID: -3418272734063008608, guid: 129876326e4f7ee4f811f1015c087177, type: 3}
+  - cardName: Pinza de Cobre
+    artwork: {fileID: 3269826082138856097, guid: 7f4e6b4d5f8f09b45bd63d1f4f64ccea, type: 3}
+  - cardName: Remachador de Flujo
+    artwork: {fileID: -640121824525992034, guid: 5a626667ccd8eb342aec94b4c23f32f6, type: 3}
+  - cardName: Soldador de Carril
+    artwork: {fileID: -5582902495640812174, guid: 337d9673385c89d49b80f664cae28839, type: 3}
+  - cardName: "Guardi\xE1n de Enlace"
+    artwork: {fileID: 3552817831056513912, guid: 2741db047c07b9546973f08cd8962ca8, type: 3}
+  - cardName: Tejedor de Hilos
+    artwork: {fileID: 7475834641604890684, guid: 8199fef483db9c146bc2c2958a951816, type: 3}
+  - cardName: Calibrador de Pulso
+    artwork: {fileID: 4273831848463301243, guid: 46fe460b50da0774d971f0281dbf4eb1, type: 3}
+  - cardName: "Puente de Tensi\xF3n"
+    artwork: {fileID: -5940387502753939110, guid: 90a781d99f65ed94a84d71d49fdda9d9, type: 3}
+  - cardName: Empalme de Reserva
+    artwork: {fileID: 6813624668860767057, guid: 2b63e9fae154bd145bea857234663906, type: 3}
+  - cardName: "Condensador Port\xE1til"
+    artwork: {fileID: 228849198856741797, guid: ce7e47c4fe46a684591390b63174bfac, type: 3}
+  - cardName: Ingeniero de Red
+    artwork: {fileID: 3831645132940783890, guid: 08952dad0bee69d4e8f8295637e148fd, type: 3}
+  - cardName: "Basti\xF3n de Bobinado"
+    artwork: {fileID: -7991086238371640989, guid: 76e3923cfa9a3aa4ebf6388da8a18702, type: 3}
+  - cardName: Trazador de Circuito
+    artwork: {fileID: 3940404569588688331, guid: 5436f4288d027614da81145a641f6519, type: 3}
+  - cardName: Recolector de Chispa
+    artwork: {fileID: 1816906457375510592, guid: 671b8608de6830644ad2a33984c649c3, type: 3}
+  - cardName: "Sobrecarga de L\xEDnea"
+    artwork: {fileID: -4034064197225839111, guid: ad9788c995c1f6047bec55881a17550e, type: 3}
+  - cardName: Tender Tendido
+    artwork: {fileID: 132938217372784475, guid: e55e8f7a960a21047aa40526cf3f88b7, type: 3}
+  - cardName: "Bus de Contenci\xF3n"
+    artwork: {fileID: 2103920787429450523, guid: 5ec96a5d486e1ed4d909e602b71e21ff, type: 3}
+  - cardName: "Exoesqueleto de Lat\xF3n"
+    artwork: {fileID: 7630402271951732009, guid: 3150a10eb3b408a4fb7edb5d61003237, type: 3}
+  - cardName: Maestro de Compuertas
+    artwork: {fileID: 3375945892056745551, guid: 9da51a4cc97a6574cb3c1e0216ef162a, type: 3}
+  - cardName: Centinela de Turbina
+    artwork: {fileID: 7033065144856514745, guid: b284dfa453d28fc4f8c4742b37797dea, type: 3}
+  - cardName: Cortador de Enlaces
+    artwork: {fileID: -1985608869746140448, guid: 39644f8aa3d393c4aae3b9b2d3de676f, type: 3}
+  - cardName: Forjador de Matrices
+    artwork: {fileID: 5943905172927631699, guid: 83af7210aa0a385409629871ac2cc51e, type: 3}
+  - cardName: Descarga Colectiva
+    artwork: {fileID: 2425451505211165135, guid: a787627a6293122459385552a0b18bdb, type: 3}
+  - cardName: Reconfigurar Red
+    artwork: {fileID: -5418107717025963060, guid: 40b27e3caf9d6e74a9d9b5d1d9ae588f, type: 3}
+  - cardName: "Arn\xE9s de Inducci\xF3n"
+    artwork: {fileID: -7929002655354368826, guid: 2cfc1c034e9215a4fa33493d91f3e2aa, type: 3}
+  - cardName: Conductor de Descarga
+    artwork: {fileID: 8373256166678940968, guid: 98acdb957303ec84a9f497653252e6cc, type: 3}
+  - cardName: "Pil\xF3n de Estabilizaci\xF3n"
+    artwork: {fileID: 7363223714388843259, guid: a6066929e40d0704891494217e8b73af, type: 3}
+  - cardName: Arquitecto del Voltio
+    artwork: {fileID: 5364186612340948435, guid: bc0f89fca5ab2644a8801e1bee787733, type: 3}
+  - cardName: Pulso de Ruptura
+    artwork: {fileID: 5379840034094512238, guid: 8dc4b903f6cda3d43b9fb6539b5e5125, type: 3}
+  - cardName: Matriz de Flujo Vivo
+    artwork: {fileID: -3839890794293937990, guid: d49b8a4ec9b93bd42a16f1a3a4f87b2b, type: 3}
+  - cardName: Titan de Bobinado
+    artwork: {fileID: -3163525880732843887, guid: 683d91fc910fa054689af60ccba513b9, type: 3}
+  - cardName: Soberano del Circuito
+    artwork: {fileID: 15501167130672062, guid: 1bb48b1ad066d4b4482a3dd2028889e0, type: 3}
+  - cardName: "Subestaci\xF3n de KAI"
+    artwork: {fileID: -5931734959076567234, guid: a2d06b076fdc8b942b7f16cc81aa11aa, type: 3}
+  - cardName: Corona de Conductores
+    artwork: {fileID: -7089430235790741268, guid: 1a18d631bc6672b49ab4e25da54ea451, type: 3}
+  - cardName: Coloso de la Red
+    artwork: {fileID: -412802497029636134, guid: c0ef2df7bbe936c45bd643339e0c9dda, type: 3}
+  - cardName: "Derivaci\xF3n del N\xFAcleo"
+    artwork: {fileID: 8655114400571115381, guid: 0e6d46abbc5e00240b208b554cc36af0, type: 3}
