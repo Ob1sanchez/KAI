@@ -109,6 +109,7 @@ public static class UIStyleConfigEditor
             { "mulliganCardGlowChange", "ui_mulligan_card_glow_change" },
             { "mulliganBtnKeep", "ui_mulligan_btn_keep" },
             { "mulliganBtnChange", "ui_mulligan_btn_change" },
+            { "cardBg", "ui_card_bg" },
         };
 
         var type = typeof(UIStyleConfig);

@@ -20675,7 +20675,7 @@ MonoBehaviour:
   messageText: {fileID: 1348310961}
   timerText: {fileID: 981913920}
   cardsContainer: {fileID: 971773999}
-  mulliganCardPrefab: {fileID: 452416902815586943, guid: 0e4987cca957f42498741438610949bf, type: 3}
+  mulliganCardPrefab: {fileID: 7471273436762027217, guid: d7f90e7d9a94b414fb7e379b48ad37c6, type: 3}
   mulliganTime: 25
 --- !u!114 &1473408300
 MonoBehaviour:

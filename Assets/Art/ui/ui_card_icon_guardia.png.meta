@@ -1,28 +1,22 @@
 fileFormatVersion: 2
-guid: 5e5922d4f2c4a4346b364971c0c45542
+guid: 3adba7c56eb743e4e809876d91f8b693
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -329727782309572726
-    second: ui_card_cost_bg_0
+      213: 4925189916593499264
+    second: ui_card_icon_guardia_0
   - first:
-      213: -7482459632845718007
-    second: ui_card_cost_bg_1
+      213: 1815037718261229906
+    second: ui_card_icon_guardia_1
   - first:
-      213: 7632967058398681239
-    second: ui_card_cost_bg_2
+      213: -7570722652592143070
+    second: ui_card_icon_guardia_2
   - first:
-      213: 1994316794816646307
-    second: ui_card_cost_bg_3
+      213: -908944164676552455
+    second: ui_card_icon_guardia_3
   - first:
-      213: -5301512470810538139
-    second: ui_card_cost_bg_4
-  - first:
-      213: 7502333712614167659
-    second: ui_card_cost_bg_5
-  - first:
-      213: -4605771900269509369
-    second: ui_card_cost_bg_6
+      213: -3883084154082582583
+    second: ui_card_icon_guardia_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -133,13 +127,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ui_card_cost_bg_0
+      name: ui_card_icon_guardia_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 312
-        width: 17
-        height: 22
+        y: 38
+        width: 430
+        height: 432
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -148,20 +142,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a8f4cd634529c6bf0800000000000000
-      internalID: -329727782309572726
+      spriteID: 08c24e5622ac95440800000000000000
+      internalID: 4925189916593499264
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_card_cost_bg_1
+      name: ui_card_icon_guardia_1
       rect:
         serializedVersion: 2
         x: 0
-        y: 246
-        width: 32
-        height: 70
+        y: 352
+        width: 25
+        height: 58
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -170,20 +164,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 90ef7029b96f82890800000000000000
-      internalID: -7482459632845718007
+      spriteID: 25965e2303f403910800000000000000
+      internalID: 1815037718261229906
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_card_cost_bg_2
+      name: ui_card_icon_guardia_2
       rect:
         serializedVersion: 2
-        x: 2
-        y: 35
-        width: 474
-        height: 441
+        x: 24
+        y: 368
+        width: 6
+        height: 6
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -192,18 +186,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7989c12391fbde960800000000000000
-      internalID: 7632967058398681239
+      spriteID: 2250e3fdbd36fe690800000000000000
+      internalID: -7570722652592143070
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_card_cost_bg_3
+      name: ui_card_icon_guardia_3
       rect:
         serializedVersion: 2
-        x: 9
-        y: 310
+        x: 1
+        y: 357
         width: 7
         height: 6
       alignment: 0
@@ -214,20 +208,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3ac44acfe8c3dab10800000000000000
-      internalID: 1994316794816646307
+      spriteID: 9f83ac71918c263f0800000000000000
+      internalID: -908944164676552455
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_card_cost_bg_4
+      name: ui_card_icon_guardia_4
       rect:
         serializedVersion: 2
-        x: 0
-        y: 294
-        width: 9
-        height: 15
+        x: 17
+        y: 354
+        width: 12
+        height: 9
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -236,52 +230,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 56fc8051f7e3d66b0800000000000000
-      internalID: -5301512470810538139
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_card_cost_bg_5
-      rect:
-        serializedVersion: 2
-        x: 11
-        y: 291
-        width: 13
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b641ec633c4ad1860800000000000000
-      internalID: 7502333712614167659
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_card_cost_bg_6
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 279
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 705c5ffebd20510c0800000000000000
-      internalID: -4605771900269509369
+      spriteID: 9cf95fa09838c1ac0800000000000000
+      internalID: -3883084154082582583
       vertices: []
       indices: 
       edges: []
@@ -300,13 +250,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ui_card_cost_bg_0: -329727782309572726
-      ui_card_cost_bg_1: -7482459632845718007
-      ui_card_cost_bg_2: 7632967058398681239
-      ui_card_cost_bg_3: 1994316794816646307
-      ui_card_cost_bg_4: -5301512470810538139
-      ui_card_cost_bg_5: 7502333712614167659
-      ui_card_cost_bg_6: -4605771900269509369
+      ui_card_icon_guardia_0: 4925189916593499264
+      ui_card_icon_guardia_1: 1815037718261229906
+      ui_card_icon_guardia_2: -7570722652592143070
+      ui_card_icon_guardia_3: -908944164676552455
+      ui_card_icon_guardia_4: -3883084154082582583
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

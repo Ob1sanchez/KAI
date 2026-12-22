@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: 4446527e60eb6ce4f9dfe4b4bfe2d2d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3776045941233891319
+    second: ui_card_icon_rafaga_0
+  - first:
+      213: 556008833042726956
+    second: ui_card_icon_rafaga_1
+  - first:
+      213: -3658659778190786386
+    second: ui_card_icon_rafaga_2
+  - first:
+      213: -375364828743487793
+    second: ui_card_icon_rafaga_3
+  - first:
+      213: 3115502075320850815
+    second: ui_card_icon_rafaga_4
+  - first:
+      213: 7651677519419429417
+    second: ui_card_icon_rafaga_5
+  - first:
+      213: 9023774696110488521
+    second: ui_card_icon_rafaga_6
+  - first:
+      213: -3021538593998623306
+    second: ui_card_icon_rafaga_7
+  - first:
+      213: 5367731789456731687
+    second: ui_card_icon_rafaga_8
+  - first:
+      213: -8532385122258157871
+    second: ui_card_icon_rafaga_9
+  - first:
+      213: -6998804509336801161
+    second: ui_card_icon_rafaga_10
+  - first:
+      213: 4172054236738629616
+    second: ui_card_icon_rafaga_11
+  - first:
+      213: -1265048728316012204
+    second: ui_card_icon_rafaga_12
+  - first:
+      213: -1780385814053014906
+    second: ui_card_icon_rafaga_13
+  - first:
+      213: 4047981300690375164
+    second: ui_card_icon_rafaga_14
+  - first:
+      213: 2055680047815899281
+    second: ui_card_icon_rafaga_15
+  - first:
+      213: 2867739508442790082
+    second: ui_card_icon_rafaga_16
+  - first:
+      213: 5630518367675952526
+    second: ui_card_icon_rafaga_17
+  - first:
+      213: 482045550099502614
+    second: ui_card_icon_rafaga_18
+  - first:
+      213: 2887023719412457998
+    second: ui_card_icon_rafaga_19
+  - first:
+      213: 2981674238014069556
+    second: ui_card_icon_rafaga_20
+  - first:
+      213: 7544421899882657048
+    second: ui_card_icon_rafaga_21
+  - first:
+      213: 2503901353094553912
+    second: ui_card_icon_rafaga_22
+  - first:
+      213: -1890766036995162111
+    second: ui_card_icon_rafaga_23
+  - first:
+      213: -5201604442136138310
+    second: ui_card_icon_rafaga_24
+  - first:
+      213: 2060681078296796790
+    second: ui_card_icon_rafaga_25
+  - first:
+      213: -170315861693269714
+    second: ui_card_icon_rafaga_26
+  - first:
+      213: -2639582263020292814
+    second: ui_card_icon_rafaga_27
+  - first:
+      213: 6354521325093064408
+    second: ui_card_icon_rafaga_28
+  - first:
+      213: -1112100728361372654
+    second: ui_card_icon_rafaga_29
+  - first:
+      213: -5790797233382644611
+    second: ui_card_icon_rafaga_30
+  - first:
+      213: 4507368485360376549
+    second: ui_card_icon_rafaga_31
+  - first:
+      213: 6203724278179024582
+    second: ui_card_icon_rafaga_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12
+        width: 479
+        height: 500
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f73dc6f6c5376430800000000000000
+      internalID: 3776045941233891319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 395
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20cd79761757b700800000000000000
+      internalID: 556008833042726956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_2
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 405
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0cdeee054d93dc0800000000000000
+      internalID: -3658659778190786386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 392
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcea1915daf6acaf0800000000000000
+      internalID: -375364828743487793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 388
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79dd7081ac7c3b20800000000000000
+      internalID: 3115502075320850815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_5
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 388
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92256d0e928303a60800000000000000
+      internalID: 7651677519419429417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 382
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbf2dea643ea3d70800000000000000
+      internalID: 9023774696110488521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_7
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 384
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd249558a65116d0800000000000000
+      internalID: -3021538593998623306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 391
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ee3208f930e7a40800000000000000
+      internalID: 5367731789456731687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 377
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de79f410f0e69980800000000000000
+      internalID: -8532385122258157871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 382
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770f39841604fde90800000000000000
+      internalID: -6998804509336801161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 364
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff287c493d16e930800000000000000
+      internalID: 4172054236738629616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 379
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4591a2552e4a17ee0800000000000000
+      internalID: -1265048728316012204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 378
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682b936f88cca47e0800000000000000
+      internalID: -1780385814053014906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1d21dbb815d2830800000000000000
+      internalID: 4047981300690375164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 373
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198bcedac1e378c10800000000000000
+      internalID: 2055680047815899281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 363
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8f51593e14cc720800000000000000
+      internalID: 2867739508442790082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_17
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 371
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d23a6af9e932e40800000000000000
+      internalID: 5630518367675952526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_18
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 368
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6161d33bfd190b600800000000000000
+      internalID: 482045550099502614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 360
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02e4b5d6c4c01820800000000000000
+      internalID: 2887023719412457998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b13c00ce8016920800000000000000
+      internalID: 2981674238014069556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 338
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815fe22febb23b860800000000000000
+      internalID: 7544421899882657048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_22
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 344
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83122dfa305afb220800000000000000
+      internalID: 2503901353094553912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 347
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100c78b9e46a2c5e0800000000000000
+      internalID: -1890766036995162111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_24
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 335
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abda164b15030d7b0800000000000000
+      internalID: -5201604442136138310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_25
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 336
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67edf33d582099c10800000000000000
+      internalID: 2060681078296796790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 319
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29782c40aae2adf0800000000000000
+      internalID: -170315861693269714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_27
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 326
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235f049bae15e5bd0800000000000000
+      internalID: -2639582263020292814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_28
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 317
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de01db3a7bcf2850800000000000000
+      internalID: 6354521325093064408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214319b97460190f0800000000000000
+      internalID: -1112100728361372654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_30
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 208
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74a9e1e894f2afa0800000000000000
+      internalID: -5790797233382644611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea12b1a1c36d8e30800000000000000
+      internalID: 4507368485360376549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_card_icon_rafaga_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 144
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cec35dbc5e081650800000000000000
+      internalID: 6203724278179024582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_card_icon_rafaga_0: 3776045941233891319
+      ui_card_icon_rafaga_1: 556008833042726956
+      ui_card_icon_rafaga_10: -6998804509336801161
+      ui_card_icon_rafaga_11: 4172054236738629616
+      ui_card_icon_rafaga_12: -1265048728316012204
+      ui_card_icon_rafaga_13: -1780385814053014906
+      ui_card_icon_rafaga_14: 4047981300690375164
+      ui_card_icon_rafaga_15: 2055680047815899281
+      ui_card_icon_rafaga_16: 2867739508442790082
+      ui_card_icon_rafaga_17: 5630518367675952526
+      ui_card_icon_rafaga_18: 482045550099502614
+      ui_card_icon_rafaga_19: 2887023719412457998
+      ui_card_icon_rafaga_2: -3658659778190786386
+      ui_card_icon_rafaga_20: 2981674238014069556
+      ui_card_icon_rafaga_21: 7544421899882657048
+      ui_card_icon_rafaga_22: 2503901353094553912
+      ui_card_icon_rafaga_23: -1890766036995162111
+      ui_card_icon_rafaga_24: -5201604442136138310
+      ui_card_icon_rafaga_25: 2060681078296796790
+      ui_card_icon_rafaga_26: -170315861693269714
+      ui_card_icon_rafaga_27: -2639582263020292814
+      ui_card_icon_rafaga_28: 6354521325093064408
+      ui_card_icon_rafaga_29: -1112100728361372654
+      ui_card_icon_rafaga_3: -375364828743487793
+      ui_card_icon_rafaga_30: -5790797233382644611
+      ui_card_icon_rafaga_31: 4507368485360376549
+      ui_card_icon_rafaga_32: 6203724278179024582
+      ui_card_icon_rafaga_4: 3115502075320850815
+      ui_card_icon_rafaga_5: 7651677519419429417
+      ui_card_icon_rafaga_6: 9023774696110488521
+      ui_card_icon_rafaga_7: -3021538593998623306
+      ui_card_icon_rafaga_8: 5367731789456731687
+      ui_card_icon_rafaga_9: -8532385122258157871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

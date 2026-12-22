@@ -35,6 +35,10 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [SerializeField] private Sprite frameEquipment;
     [SerializeField] private Sprite framePassive;
 
+    [Header("Stats")]
+    [SerializeField] private Image attackBadge;
+    [SerializeField] private Image healthBadge;
+
     private CardInstance cardInstance;
     private Transform originalParent;
     private CanvasGroup canvasGroup;
@@ -60,6 +64,29 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         if (attackText != null) attackText.text = instance.Data.attack.ToString();
         if (healthText != null) healthText.text = instance.Data.health.ToString();
 
+        if (attackBadge != null)
+        {
+            var config = UIStyleApplier.Config;
+            if (config != null && config.cardAttackBadge != null)
+            {
+                attackBadge.sprite = config.cardAttackBadge;
+                attackBadge.color = Color.white;
+            }
+        }
+        if (healthBadge != null)
+        {
+            var config = UIStyleApplier.Config;
+            if (config != null && config.cardHealthBadge != null)
+            {
+                healthBadge.sprite = config.cardHealthBadge;
+                healthBadge.color = Color.white;
+            }
+        }
+
+        bool isUnit = instance.Data.cardType == CardType.Unit;
+        if (attackBadge != null) attackBadge.gameObject.SetActive(isUnit);
+        if (healthBadge != null) healthBadge.gameObject.SetActive(isUnit);
+
         string desc = !string.IsNullOrEmpty(instance.Data.effectDescription)
             ? instance.Data.effectDescription
             : instance.Data.description;
@@ -79,7 +106,6 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
             {
                 costBadge.sprite = config.cardCostBg;
                 costBadge.color = Color.white;
-                costBadge.type = Image.Type.Simple;
             }
             else if (costBadge.sprite != null)
             {

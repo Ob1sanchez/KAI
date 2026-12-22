@@ -113,6 +113,13 @@ public class UIStyleConfig : ScriptableObject
     [Header("Fuente (opcional)")]
     public Font defaultFont;
 
+    [Header("Cartas — Stats")]
+    public Sprite cardAttackBadge;
+    public Sprite cardHealthBadge;
+
+    [Header("Cartas — Fondo")]
+    public Sprite cardBg;
+
     private Dictionary<string, Sprite> _cache;
 
     private void BuildCache()

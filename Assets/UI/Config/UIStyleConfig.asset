@@ -35,7 +35,7 @@ MonoBehaviour:
   iconDeck: {fileID: 0}
   iconGraveyard: {fileID: 0}
   iconPause: {fileID: 0}
-  iconAttack: {fileID: 0}
+  iconAttack: {fileID: -4374056542279215732, guid: 9c647068f3a396543bb02b232fb217ae, type: 3}
   iconHealth: {fileID: 0}
   iconCost: {fileID: 0}
   bgMenu: {fileID: 0}
@@ -63,7 +63,7 @@ MonoBehaviour:
   factionIconWhite: {fileID: 8941620186229050555, guid: 039f7697a3956b24d9f0cd376e877f43, type: 3}
   factionIconBlue: {fileID: 7238562834400105871, guid: a63d5b9a20e9ba44e820c9a0e45c50e9, type: 3}
   factionIconGreen: {fileID: -48215001566770370, guid: f5295a22df829e44583bdd20321b9b9d, type: 3}
-  cardCostBg: {fileID: -329727782309572726, guid: 9015915725d66e84585654a93b223d51, type: 3}
+  cardCostBg: {fileID: 7632967058398681239, guid: 9015915725d66e84585654a93b223d51, type: 3}
   cardFrameBase: {fileID: 0}
   cardFrameUnit: {fileID: -5482512013675169873, guid: 7157af8625d522b41973241de73b2056, type: 3}
   cardFrameSpell: {fileID: -2427358104883041033, guid: 3df3508697f27d448998d1d58f99d14f, type: 3}
@@ -87,3 +87,6 @@ MonoBehaviour:
   colorBlue: {r: 0.1, g: 0.35, b: 0.65, a: 1}
   colorGreen: {r: 0.1, g: 0.55, b: 0.45, a: 1}
   defaultFont: {fileID: 0}
+  cardAttackBadge: {fileID: 0}
+  cardHealthBadge: {fileID: 0}
+  cardBg: {fileID: -9168640722054282988, guid: 4269235c6c5f1c24eabc57048025a0a8, type: 3}
