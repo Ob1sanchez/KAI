@@ -63,7 +63,7 @@ MonoBehaviour:
   factionIconWhite: {fileID: 8941620186229050555, guid: 039f7697a3956b24d9f0cd376e877f43, type: 3}
   factionIconBlue: {fileID: 7238562834400105871, guid: a63d5b9a20e9ba44e820c9a0e45c50e9, type: 3}
   factionIconGreen: {fileID: -48215001566770370, guid: f5295a22df829e44583bdd20321b9b9d, type: 3}
-  cardCostBg: {fileID: 7632967058398681239, guid: 9015915725d66e84585654a93b223d51, type: 3}
+  cardCostBg: {fileID: -329727782309572726, guid: 9015915725d66e84585654a93b223d51, type: 3}
   cardFrameBase: {fileID: 0}
   cardFrameUnit: {fileID: -5482512013675169873, guid: 7157af8625d522b41973241de73b2056, type: 3}
   cardFrameSpell: {fileID: -2427358104883041033, guid: 3df3508697f27d448998d1d58f99d14f, type: 3}

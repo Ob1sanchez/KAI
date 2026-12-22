@@ -22,6 +22,9 @@ public class CardData : ScriptableObject
     [TextArea(2, 4)] public string description;
     public Sprite artSprite;
 
+    [Header("Arte")]
+    public Sprite artwork;
+
     [Header("Efectos Especiales")]
     public bool hasBlast = false;
     public bool hasGuard = false;

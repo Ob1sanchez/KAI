@@ -17,6 +17,8 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [SerializeField] private Image costBadge;
 
     [Header("Arte de Carta")]
+    [SerializeField] private Image artworkImage; // <-- NUEVO
+    [SerializeField] private CardArtDatabase artDatabase;
     [SerializeField] private Image artImage;
     [SerializeField] private Image frameImage;
     [SerializeField] private Image factionTint;
@@ -58,6 +60,17 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         Debug.Log("[CardView] Setup ejecutado para " + instance.Data.cardName);
 
         cardInstance = instance;
+        // Asignar arte
+        if (artworkImage != null && artDatabase != null)
+            {
+                Sprite art = artDatabase.GetArt(instance.Data.cardName);
+                if (art != null)
+                {
+                    artworkImage.sprite = art;
+                    artworkImage.color = Color.white;
+                    artworkImage.preserveAspect = true;
+                }
+            }
 
         if (nameText != null) nameText.text = instance.Data.cardName;
         if (costText != null) costText.text = instance.Data.manaCost.ToString();
