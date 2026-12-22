@@ -173,3 +173,83 @@ MonoBehaviour:
     artwork: {fileID: 6611964012607151679, guid: 4c73117b826851640b338a86e3c92ed7, type: 3}
   - cardName: "Clausura Sint\xE1ctica"
     artwork: {fileID: 4408507091594282431, guid: a6488faa146854a499191a75a9d52cfd, type: 3}
+  - cardName: Recluta del Dique
+    artwork: {fileID: -4120605851610527415, guid: 203c365ae335b4b4cb828cd828eb4d52, type: 3}
+  - cardName: "Vig\xEDa de Vanguardia"
+    artwork: {fileID: 6497105672948362785, guid: 64e2e0a8654a13048a2fb19e5ed16be3, type: 3}
+  - cardName: Portero de Piedra
+    artwork: {fileID: 1265570601583573604, guid: 308edd3808bc75e4385ca26a9a55fe91, type: 3}
+  - cardName: Velo de Cal
+    artwork: {fileID: 8372852310291292981, guid: fa6bf1c8f5fc2bc4eb0891282104acc4, type: 3}
+  - cardName: Reparo Urgente
+    artwork: {fileID: -8195181591712919381, guid: 2601e774166c0564aa019603d96500fc, type: 3}
+  - cardName: Brazal de Argamasa
+    artwork: {fileID: 2054779865740906714, guid: 9cdccc03ce024d34d98c16374be043f1, type: 3}
+  - cardName: "Escudero de la L\xEDnea"
+    artwork: {fileID: -3550084764529669979, guid: a442f47b2b4469d4c9696ad99a2ab0b1, type: 3}
+  - cardName: Martillo del Borde
+    artwork: {fileID: 8659552010099450920, guid: 930ea79e563585a4c8dec801d419251d, type: 3}
+  - cardName: Custodio de Mortero
+    artwork: {fileID: 1755349374304392994, guid: 192366a9768a46d4bb85ebf123b92dd7, type: 3}
+  - cardName: Sentinela del Foso
+    artwork: {fileID: 3929592282214401820, guid: 5319e490d4e481d459cad99c9de949ea, type: 3}
+  - cardName: Jurado de la Muralla
+    artwork: {fileID: 5734182496251765105, guid: 0d80931bf1bd0ae4280ade9bcd22c387, type: 3}
+  - cardName: "Contenci\xF3n Breve"
+    artwork: {fileID: 8338560231268336673, guid: 31b873c5cc892934b9ed78334521254e, type: 3}
+  - cardName: "Consagraci\xF3n Menor"
+    artwork: {fileID: 301583973133580062, guid: c0b94e7d000dce745967cb9fe53c9519, type: 3}
+  - cardName: Grapa del Borde
+    artwork: {fileID: -6601577071061910480, guid: ac168367946c8b0428091b128d18d08e, type: 3}
+  - cardName: "Alf\xE9rez del Basti\xF3n"
+    artwork: {fileID: 2740837916470832206, guid: 9cef363914ef943458f747da8d0067b6, type: 3}
+  - cardName: "Cantero de Contenci\xF3n"
+    artwork: {fileID: -4594608812255610850, guid: 990292b059a10eb40a93852acd3f3a6a, type: 3}
+  - cardName: "Cl\xE9rigo del Umbral"
+    artwork: {fileID: 6668546185728629068, guid: 4d94a090e82333743be528cacb12364e, type: 3}
+  - cardName: Hoplita de Salitre
+    artwork: {fileID: 1366386888687824719, guid: 24d34580660c9f9428fb38a0a9c2125a, type: 3}
+  - cardName: Purga de Escorias
+    artwork: {fileID: -563321110454338495, guid: 8c1530ebce081354d9952990b5ed178b, type: 3}
+  - cardName: Voto de Estabilidad
+    artwork: {fileID: 7402422289809855586, guid: ec76e5ab77a279e4a889e49b45900210, type: 3}
+  - cardName: Pilastra de Marfil
+    artwork: {fileID: -2807891276011401495, guid: c5033484a128a7f418b74acc2aa13aed, type: 3}
+  - cardName: Pavesa de Hierro Blanco
+    artwork: {fileID: -8743252758969599245, guid: ac42b24286d0018439a42283ffdde0bc, type: 3}
+  - cardName: "Guardi\xE1n de la Presa"
+    artwork: {fileID: 8550001386942569737, guid: c58e82ba7cf0c674d9f4abfe9409594e, type: 3}
+  - cardName: Preceptora del Borde
+    artwork: {fileID: 3843366098914823391, guid: 0489eb6ef6b2cb94080ba8da72d90016, type: 3}
+  - cardName: Martillador de Cimientos
+    artwork: {fileID: 7784278467211460715, guid: 0484da6dcb4097a4c9e2eb29adf85068, type: 3}
+  - cardName: Baluarte de Ceniza Blanca
+    artwork: {fileID: -5579862412389906234, guid: cc37f3da73ddeb141a4ef30c6975c9cc, type: 3}
+  - cardName: Tregua de Acero
+    artwork: {fileID: -3540715494855585113, guid: 5ea1249f92b1ef64c92d238f99733c57, type: 3}
+  - cardName: Demoler el Cerco
+    artwork: {fileID: -9215299123523569581, guid: 32ea9923e25e05e44bd31c016aa96c7f, type: 3}
+  - cardName: Coraza del Sostenido
+    artwork: {fileID: 1318549478380221934, guid: 7d2d5cb5737740d4ea13e1042c206969, type: 3}
+  - cardName: Heraldo del Dique
+    artwork: {fileID: 2199200263980908346, guid: 9651cd299f34b474b83ad7920640718a, type: 3}
+  - cardName: "Torre\xF3n Viviente"
+    artwork: {fileID: -8690216135633881500, guid: 4955d4583281f324cab9dd51082a291d, type: 3}
+  - cardName: "\xC1rbitro de la Grieta"
+    artwork: {fileID: 5324563191278709693, guid: 8276fd9fe4fb61a458d625eb31792159, type: 3}
+  - cardName: Sentencia del Borde
+    artwork: {fileID: -677911722582477130, guid: 22c3adf187e80c748a2796f62a5012f6, type: 3}
+  - cardName: Reloj de Caliza
+    artwork: {fileID: 156931236096139857, guid: cae191b0b0390724fb90158998640008, type: 3}
+  - cardName: Soberano de la Muralla
+    artwork: {fileID: -9096958160982064774, guid: 7975b29d05327e045af4fe170ec65460, type: 3}
+  - cardName: Custodio del Horizonte
+    artwork: {fileID: 7914795410920703406, guid: dcce997a3d3574444b035bc5cd8a04d2, type: 3}
+  - cardName: Baluarte de Silencio
+    artwork: {fileID: 8471352367361380649, guid: 0d32ad467673f374592a40d6b25532d7, type: 3}
+  - cardName: Corona de Piedra Viva
+    artwork: {fileID: -5587529233339240207, guid: d15f78c6a79a41249bc196ba5bb6cd81, type: 3}
+  - cardName: Coloso del Borde
+    artwork: {fileID: -5020426974975027703, guid: 984d512affdad66409c8eefa5791539a, type: 3}
+  - cardName: "Sello de Contenci\xF3n"
+    artwork: {fileID: -8950673352303905026, guid: c941714550a36fe4898de52c88a85466, type: 3}
