@@ -1201,6 +1201,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1779511082190270909}
   - component: {fileID: 4232263586970475381}
+  - component: {fileID: 1266413200951772408}
   m_Layer: 0
   m_Name: Card_Prefab_id
   m_TagString: Untagged
@@ -1276,6 +1277,20 @@ MonoBehaviour:
   framePassive: {fileID: 0}
   attackBadge: {fileID: 6320590463503745719}
   healthBadge: {fileID: 6762961392391936266}
+--- !u!114 &1266413200951772408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7471273436762027217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63cafca2ac7a59e47aeab79756f3eee0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CardHoverEffect
+  hoverScale: 1.15
+  animationSpeed: 10
 --- !u!1 &7472779776198240667
 GameObject:
   m_ObjectHideFlags: 0
