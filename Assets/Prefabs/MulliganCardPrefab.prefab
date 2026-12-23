@@ -1445,7 +1445,7 @@ MonoBehaviour:
   typeText: {fileID: 6642349507392636634}
   backgroundImage: {fileID: 7779507836464921935}
   costBadge: {fileID: 3296428219077330138}
-  artworkImage: {fileID: 0}
+  artworkImage: {fileID: 2722666940866561569}
   artDatabase: {fileID: 11400000, guid: 078b1827320fa8448839d33a3f346223, type: 2}
   artImage: {fileID: 3960468651867651888}
   frameImage: {fileID: 8728740115497654414}

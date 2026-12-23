@@ -13,86 +13,6 @@ MonoBehaviour:
   m_Name: CardArtDatabase
   m_EditorClassIdentifier: Assembly-CSharp::CardArtDatabase
   entries:
-  - cardName: Recluta de Escoria
-    artwork: {fileID: 6283664124478801969, guid: 9cb0497e238481d47a8f01bf3395ad48, type: 3}
-  - cardName: Corredor de Brasas
-    artwork: {fileID: -4500115627708760458, guid: c4a8b8276a726314f8abfe1e1396b797, type: 3}
-  - cardName: "Vig\xEDa de Tiz\xF3n"
-    artwork: {fileID: 6122230850933313541, guid: ac18f124e5c3ac944af753ddacfd2ae3, type: 3}
-  - cardName: Corte Seco
-    artwork: {fileID: -3899396030171912234, guid: 73b1c1241b519f143be70e74ef726dce, type: 3}
-  - cardName: "Tajo de Desaf\xEDo"
-    artwork: {fileID: 3800539072159834686, guid: 378f23b0c80ed244ebee43a258046077, type: 3}
-  - cardName: Faja de Cenicero
-    artwork: {fileID: -1736408465302863248, guid: 76c9b1552390cdf4a83803713a029cb9, type: 3}
-  - cardName: "Duelista de Carb\xF3n"
-    artwork: {fileID: -1871710659844304201, guid: 31014fa70c7651046be570c15274e876, type: 3}
-  - cardName: Azote de Llanura
-    artwork: {fileID: -160735232408764408, guid: 899d222c76c53da44a55796432a16745, type: 3}
-  - cardName: "Escudero del Cr\xE1ter"
-    artwork: {fileID: 8898420448048764719, guid: 945b495697bf06a4090508dfcfbbb29e, type: 3}
-  - cardName: Hostigador de Pavesa
-    artwork: {fileID: -3394964275917385860, guid: d96b34a75b0157b4a803aedc2e5069ca, type: 3}
-  - cardName: Juramentado sin Nombre
-    artwork: {fileID: 7737390285902478029, guid: 902d8cc8c7f2f194eb6992f9a57147d0, type: 3}
-  - cardName: Marca de Sangre
-    artwork: {fileID: 407225757029348220, guid: 27559512bb69e664988d0bc54537c08e, type: 3}
-  - cardName: Chispa de Reto
-    artwork: {fileID: 4658605891618155069, guid: 07d7cee486a408846855745af26645f9, type: 3}
-  - cardName: Grillete de Escoria
-    artwork: {fileID: 5770984606620766683, guid: 5fa64e5c4dc861b428f0f2b908e2ceae, type: 3}
-  - cardName: Segador de Ceniza
-    artwork: {fileID: 2586877322081483377, guid: ef8247acb192dec4991bc682752e3971, type: 3}
-  - cardName: Rompefilas de Hierro
-    artwork: {fileID: 4441423434117429742, guid: e793939566c9cab4fa7d3ff03d0287f0, type: 3}
-  - cardName: "Basti\xF3n de Escoria"
-    artwork: {fileID: -3593776121099619101, guid: 3492d5b41dcc5714ab7a3f0213a65dc4, type: 3}
-  - cardName: Esquirla de Duelo
-    artwork: {fileID: -8997793005002353162, guid: 58c97d53b3a5b4b49b18c6a17fc31997, type: 3}
-  - cardName: Furia de Pira
-    artwork: {fileID: 1627117782803134173, guid: abfda38b8c9bf8248a89f9ec5aa399a0, type: 3}
-  - cardName: Rompeforjas
-    artwork: {fileID: 8389931274729159927, guid: 9c0e55cab76f5714aacb55672c3e3325, type: 3}
-  - cardName: Yunque de Sangre
-    artwork: {fileID: 6228877905559327533, guid: e9dec198066c63642be5dc36ab473783, type: 3}
-  - cardName: Hoja del Desterrado
-    artwork: {fileID: 442823991901678473, guid: b8c0395732ab99b4e8ed6d967fef8319, type: 3}
-  - cardName: Verdugo de la Herida
-    artwork: {fileID: -6798951981589414970, guid: bc866be252295604ea684c841d9cf6c3, type: 3}
-  - cardName: "Campe\xF3n de Brasas"
-    artwork: {fileID: 4776890279942410317, guid: b12125e4cfde77446a597d99da3d4141, type: 3}
-  - cardName: "Muralla de Tiz\xF3n"
-    artwork: {fileID: -4514944201253268710, guid: 785b388561c257f4797703b574b3c9c0, type: 3}
-  - cardName: Jinete de la Pavesa
-    artwork: {fileID: 8607354440003329165, guid: 558347731868ef545b4762a53f5dac6a, type: 3}
-  - cardName: Duelo a Muerte
-    artwork: {fileID: -1883169028845684751, guid: f95cfefe7a34017419e774c47ea2c7c6, type: 3}
-  - cardName: Lluvia de Cinders
-    artwork: {fileID: 6887119460396208247, guid: af34344ba03511d45af64da729d181bb, type: 3}
-  - cardName: "Cintur\xF3n del Conquistador"
-    artwork: {fileID: -4068852682460437307, guid: 47888036e3f61034a971ac2df04b1858, type: 3}
-  - cardName: Caudillo de Ceniza
-    artwork: {fileID: -1133336617687062964, guid: 5f300d929b955ea409dffaeda6ea4c6d, type: 3}
-  - cardName: Coloso de Escoria
-    artwork: {fileID: -8467772207238107622, guid: e0026825849712341984e6b3e539ac82, type: 3}
-  - cardName: Ejecutor del Abismo
-    artwork: {fileID: 511553547055632008, guid: 143a0db41849f034eaba8783866f02ab, type: 3}
-  - cardName: Llamarada de Honor
-    artwork: {fileID: 7097049260134693053, guid: a5c9b8983cf3d1c40b5c40428525cd57, type: 3}
-  - cardName: Altar de la Herida Abierta
-    artwork: {fileID: -8286543192751388129, guid: 722827eefa2c66d4bac68a9d7239c7bf, type: 3}
-  - cardName: "Se\xF1or de la Grieta"
-    artwork: {fileID: 4003603724350432243, guid: 727bd2c4adc107b489246fdc71e72bd8, type: 3}
-  - cardName: "Veterano del Cr\xE1ter"
-    artwork: {fileID: 6695515582914076518, guid: f6f15cc0e6ee2c2459d1940e77d25725, type: 3}
-  - cardName: Corona de Brasas
-    artwork: {fileID: -2687139065570117290, guid: 5b0349a48508e604da8d60934f2cafbe, type: 3}
-  - cardName: Trono de Hierro Negro
-    artwork: {fileID: 416776126764780511, guid: cff4b91bf6d3105469df4a80720bf741, type: 3}
-  - cardName: "Titan del Cr\xE1ter"
-    artwork: {fileID: 2763299390911199817, guid: a12c0ea0ced4b7f40ae4f28536d655bd, type: 3}
-  - cardName: "Detonaci\xF3n de la Grieta"
-    artwork: {fileID: -3151811750047475797, guid: 1f276b7776df93645ba02dd5dcade727, type: 3}
   - cardName: Escriba de Tiza
     artwork: {fileID: 5288794195674055071, guid: 91537e6003130a54299dfcfe06b1b5ff, type: 3}
   - cardName: Mensajero de Glifo
@@ -333,3 +253,83 @@ MonoBehaviour:
     artwork: {fileID: -412802497029636134, guid: c0ef2df7bbe936c45bd643339e0c9dda, type: 3}
   - cardName: "Derivaci\xF3n del N\xFAcleo"
     artwork: {fileID: 8655114400571115381, guid: 0e6d46abbc5e00240b208b554cc36af0, type: 3}
+  - cardName: Recluta de Escoria
+    artwork: {fileID: 6283664124478801969, guid: 9cb0497e238481d47a8f01bf3395ad48, type: 3}
+  - cardName: Corredor de Brasas
+    artwork: {fileID: -4500115627708760458, guid: c4a8b8276a726314f8abfe1e1396b797, type: 3}
+  - cardName: "Vig\xEDa de Tiz\xF3n"
+    artwork: {fileID: 6122230850933313541, guid: ac18f124e5c3ac944af753ddacfd2ae3, type: 3}
+  - cardName: Corte Seco
+    artwork: {fileID: -3899396030171912234, guid: 73b1c1241b519f143be70e74ef726dce, type: 3}
+  - cardName: "Tajo de Desaf\xEDo"
+    artwork: {fileID: 3800539072159834686, guid: 378f23b0c80ed244ebee43a258046077, type: 3}
+  - cardName: Faja de Cenicero
+    artwork: {fileID: -1736408465302863248, guid: 76c9b1552390cdf4a83803713a029cb9, type: 3}
+  - cardName: "Duelista de Carb\xF3n"
+    artwork: {fileID: -1871710659844304201, guid: 31014fa70c7651046be570c15274e876, type: 3}
+  - cardName: Azote de Llanura
+    artwork: {fileID: -160735232408764408, guid: 899d222c76c53da44a55796432a16745, type: 3}
+  - cardName: "Escudero del Cr\xE1ter"
+    artwork: {fileID: 8898420448048764719, guid: 945b495697bf06a4090508dfcfbbb29e, type: 3}
+  - cardName: Hostigador de Pavesa
+    artwork: {fileID: -3394964275917385860, guid: d96b34a75b0157b4a803aedc2e5069ca, type: 3}
+  - cardName: Juramentado sin Nombre
+    artwork: {fileID: 7737390285902478029, guid: 902d8cc8c7f2f194eb6992f9a57147d0, type: 3}
+  - cardName: Marca de Sangre
+    artwork: {fileID: 407225757029348220, guid: 27559512bb69e664988d0bc54537c08e, type: 3}
+  - cardName: Chispa de Reto
+    artwork: {fileID: 4658605891618155069, guid: 07d7cee486a408846855745af26645f9, type: 3}
+  - cardName: Grillete de Escoria
+    artwork: {fileID: 5770984606620766683, guid: 5fa64e5c4dc861b428f0f2b908e2ceae, type: 3}
+  - cardName: Segador de Ceniza
+    artwork: {fileID: 2586877322081483377, guid: ef8247acb192dec4991bc682752e3971, type: 3}
+  - cardName: Rompefilas de Hierro
+    artwork: {fileID: 4441423434117429742, guid: e793939566c9cab4fa7d3ff03d0287f0, type: 3}
+  - cardName: "Basti\xF3n de Escoria"
+    artwork: {fileID: -3593776121099619101, guid: 3492d5b41dcc5714ab7a3f0213a65dc4, type: 3}
+  - cardName: Esquirla de Duelo
+    artwork: {fileID: -8997793005002353162, guid: 58c97d53b3a5b4b49b18c6a17fc31997, type: 3}
+  - cardName: Furia de Pira
+    artwork: {fileID: 1627117782803134173, guid: abfda38b8c9bf8248a89f9ec5aa399a0, type: 3}
+  - cardName: Rompeforjas
+    artwork: {fileID: 8389931274729159927, guid: 9c0e55cab76f5714aacb55672c3e3325, type: 3}
+  - cardName: Yunque de Sangre
+    artwork: {fileID: 6228877905559327533, guid: e9dec198066c63642be5dc36ab473783, type: 3}
+  - cardName: Hoja del Desterrado
+    artwork: {fileID: 442823991901678473, guid: b8c0395732ab99b4e8ed6d967fef8319, type: 3}
+  - cardName: Verdugo de la Herida
+    artwork: {fileID: -6798951981589414970, guid: bc866be252295604ea684c841d9cf6c3, type: 3}
+  - cardName: "Campe\xF3n de Brasas"
+    artwork: {fileID: 4776890279942410317, guid: b12125e4cfde77446a597d99da3d4141, type: 3}
+  - cardName: "Muralla de Tiz\xF3n"
+    artwork: {fileID: -4514944201253268710, guid: 785b388561c257f4797703b574b3c9c0, type: 3}
+  - cardName: Jinete de la Pavesa
+    artwork: {fileID: 8607354440003329165, guid: 558347731868ef545b4762a53f5dac6a, type: 3}
+  - cardName: Duelo a Muerte
+    artwork: {fileID: -1883169028845684751, guid: f95cfefe7a34017419e774c47ea2c7c6, type: 3}
+  - cardName: Lluvia de Cinders
+    artwork: {fileID: 6887119460396208247, guid: af34344ba03511d45af64da729d181bb, type: 3}
+  - cardName: "Cintur\xF3n del Conquistador"
+    artwork: {fileID: -4068852682460437307, guid: 47888036e3f61034a971ac2df04b1858, type: 3}
+  - cardName: Caudillo de Ceniza
+    artwork: {fileID: -1133336617687062964, guid: 5f300d929b955ea409dffaeda6ea4c6d, type: 3}
+  - cardName: Coloso de Escoria
+    artwork: {fileID: -8467772207238107622, guid: e0026825849712341984e6b3e539ac82, type: 3}
+  - cardName: Ejecutor del Abismo
+    artwork: {fileID: 511553547055632008, guid: 143a0db41849f034eaba8783866f02ab, type: 3}
+  - cardName: Llamarada de Honor
+    artwork: {fileID: 7097049260134693053, guid: a5c9b8983cf3d1c40b5c40428525cd57, type: 3}
+  - cardName: Altar de la Herida Abierta
+    artwork: {fileID: -8286543192751388129, guid: 722827eefa2c66d4bac68a9d7239c7bf, type: 3}
+  - cardName: "Se\xF1or de la Grieta"
+    artwork: {fileID: 4003603724350432243, guid: 727bd2c4adc107b489246fdc71e72bd8, type: 3}
+  - cardName: "Veterano del Cr\xE1ter"
+    artwork: {fileID: 6695515582914076518, guid: f6f15cc0e6ee2c2459d1940e77d25725, type: 3}
+  - cardName: Corona de Brasas
+    artwork: {fileID: -2687139065570117290, guid: 5b0349a48508e604da8d60934f2cafbe, type: 3}
+  - cardName: Trono de Hierro Negro
+    artwork: {fileID: 416776126764780511, guid: cff4b91bf6d3105469df4a80720bf741, type: 3}
+  - cardName: "Titan del Cr\xE1ter"
+    artwork: {fileID: 2763299390911199817, guid: a12c0ea0ced4b7f40ae4f28536d655bd, type: 3}
+  - cardName: "Detonaci\xF3n de la Grieta"
+    artwork: {fileID: -3151811750047475797, guid: 1f276b7776df93645ba02dd5dcade727, type: 3}
