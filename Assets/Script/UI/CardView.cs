@@ -40,6 +40,7 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
     [Header("Stats")]
     [SerializeField] private Image attackBadge;
     [SerializeField] private Image healthBadge;
+    
 
     private CardInstance cardInstance;
     private Transform originalParent;
@@ -130,10 +131,22 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
         // Arte
         if (artImage != null)
         {
-            artImage.sprite = instance.Data.artSprite;
-            artImage.color = instance.Data.artSprite != null ? Color.white : new Color(0.2f, 0.2f, 0.25f, 1f);
-        }
+            Sprite art = instance.Data.artSprite;
+            artImage.sprite = art;
+            artImage.color = art != null ? Color.white : new Color(0.2f, 0.2f, 0.25f, 1f);
+            artImage.type = Image.Type.Simple;
+            artImage.preserveAspect = false;
 
+            // Forzar la franja del arte
+            var rt = artImage.rectTransform;
+            rt.anchorMin = new Vector2(0.06f, 0.40f);
+            rt.anchorMax = new Vector2(0.94f, 0.86f);
+            rt.offsetMin = Vector2.zero;
+            rt.offsetMax = Vector2.zero;
+            rt.pivot = new Vector2(0.5f, 0.5f);
+            rt.anchoredPosition = Vector2.zero;
+            rt.sizeDelta = Vector2.zero;
+        }
         // Marco desde UIStyleConfig o fallback
         if (frameImage != null)
         {

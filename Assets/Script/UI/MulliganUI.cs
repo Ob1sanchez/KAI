@@ -127,6 +127,7 @@ public class MulliganUI : MonoBehaviour
                 spawnedCards.Add(cardUI);
             }
         }
+        
     }
 
     private void ClearSpawnedCards()
