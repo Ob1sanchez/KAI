@@ -190,6 +190,7 @@ public class CardView : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDrag
                 factionIcon.color = GetFactionColor(instance.Data.faction);
             }
         }
+        
 
         Image[] images = GetComponentsInChildren<Image>(true);
         foreach (var img in images)

@@ -112,23 +112,44 @@ public class MulliganUI : MonoBehaviour
     }
 
     private void SpawnMulliganCards()
-    {
-        ClearSpawnedCards();
-        if (cardsContainer == null || mulliganCardPrefab == null) return;
-        if (GameManager.Instance == null || GameManager.Instance.Player1 == null) return;
+{
+    ClearSpawnedCards();
+    if (cardsContainer == null || mulliganCardPrefab == null) return;
+    if (GameManager.Instance == null || GameManager.Instance.Player1 == null) return;
 
-        foreach (var cardInstance in GameManager.Instance.Player1.Hand)
+    foreach (var cardInstance in GameManager.Instance.Player1.Hand)
+    {
+        GameObject spawned = Instantiate(mulliganCardPrefab, cardsContainer);
+        MulliganCardUI ui = spawned.GetComponent<MulliganCardUI>();
+        if (ui != null)
         {
-            GameObject go = Instantiate(mulliganCardPrefab, cardsContainer);
-            MulliganCardUI cardUI = go.GetComponent<MulliganCardUI>();
-            if (cardUI != null)
+            ui.Setup(cardInstance);
+            spawnedCards.Add(ui);
+        }
+
+        // Forzar el ArtImage de la carta del mulligan
+        Transform artT = spawned.transform.Find("CardRoot/ArtImage");
+        if (artT == null) artT = spawned.transform.Find("ArtImage");
+        if (artT != null)
+        {
+            Image artImg = artT.GetComponent<Image>();
+            if (artImg != null)
             {
-                cardUI.Setup(cardInstance);
-                spawnedCards.Add(cardUI);
+                artImg.type = Image.Type.Simple;
+                artImg.preserveAspect = false;
+
+                var rt = artImg.rectTransform;
+                rt.anchorMin = new Vector2(0.06f, 0.40f);
+                rt.anchorMax = new Vector2(0.94f, 0.86f);
+                rt.offsetMin = Vector2.zero;
+                rt.offsetMax = Vector2.zero;
+                rt.pivot = new Vector2(0.5f, 0.5f);
+                rt.anchoredPosition = Vector2.zero;
+                rt.sizeDelta = Vector2.zero;
             }
         }
-        
     }
+}
 
     private void ClearSpawnedCards()
     {
