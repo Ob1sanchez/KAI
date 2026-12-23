@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: 841d0e07da2e2404a9f929eeb3c2136c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6372198751645278702
+    second: ui_confirmarfaccio_0
+  - first:
+      213: 4611252095485676105
+    second: ui_confirmarfaccio_1
+  - first:
+      213: 6259644502358534947
+    second: ui_confirmarfaccio_2
+  - first:
+      213: -2973530365922648137
+    second: ui_confirmarfaccio_3
+  - first:
+      213: -667264887571129713
+    second: ui_confirmarfaccio_4
+  - first:
+      213: -4837704124121259568
+    second: ui_confirmarfaccio_5
+  - first:
+      213: 7831483563399574462
+    second: ui_confirmarfaccio_6
+  - first:
+      213: 1521897699578797192
+    second: ui_confirmarfaccio_7
+  - first:
+      213: 6400219297049595898
+    second: ui_confirmarfaccio_8
+  - first:
+      213: 6433801873255047994
+    second: ui_confirmarfaccio_9
+  - first:
+      213: -6682351716446875897
+    second: ui_confirmarfaccio_10
+  - first:
+      213: 3827382376392455755
+    second: ui_confirmarfaccio_11
+  - first:
+      213: 6948092532252077890
+    second: ui_confirmarfaccio_12
+  - first:
+      213: 6990080640702468476
+    second: ui_confirmarfaccio_13
+  - first:
+      213: 8453152021050567700
+    second: ui_confirmarfaccio_14
+  - first:
+      213: 2352505286663739689
+    second: ui_confirmarfaccio_15
+  - first:
+      213: -5479967213928077839
+    second: ui_confirmarfaccio_16
+  - first:
+      213: -2961232238567301809
+    second: ui_confirmarfaccio_17
+  - first:
+      213: -3194396556467586903
+    second: ui_confirmarfaccio_18
+  - first:
+      213: 5641400322593162448
+    second: ui_confirmarfaccio_19
+  - first:
+      213: 604389097061779656
+    second: ui_confirmarfaccio_20
+  - first:
+      213: 4217228610587078740
+    second: ui_confirmarfaccio_21
+  - first:
+      213: 32556849614425867
+    second: ui_confirmarfaccio_22
+  - first:
+      213: -8115354399833075873
+    second: ui_confirmarfaccio_23
+  - first:
+      213: -3361525332245627701
+    second: ui_confirmarfaccio_24
+  - first:
+      213: -5287040784483524689
+    second: ui_confirmarfaccio_25
+  - first:
+      213: 7964120869011596487
+    second: ui_confirmarfaccio_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 2120
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee12106d0099e6850800000000000000
+      internalID: 6372198751645278702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 442
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a033179557eff30800000000000000
+      internalID: 4611252095485676105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_2
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 433
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bae478289bed650800000000000000
+      internalID: 6259644502358534947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_3
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 437
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfd75af2e5ebb6d0800000000000000
+      internalID: -2973530365922648137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_4
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 435
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a5b3dbe166db6f0800000000000000
+      internalID: -667264887571129713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_5
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 432
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d16f49fab50ddcb0800000000000000
+      internalID: -4837704124121259568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_6
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 434
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3fdb4dec40fac60800000000000000
+      internalID: 7831483563399574462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_7
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 441
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88cd0e7f4edde1510800000000000000
+      internalID: 1521897699578797192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_8
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affcd357a8522d850800000000000000
+      internalID: 6400219297049595898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_9
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 439
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a332c9a47b4794950800000000000000
+      internalID: 6433801873255047994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 443
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f46fcb4848343a0800000000000000
+      internalID: -6682351716446875897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_11
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 438
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4676743ef79d1530800000000000000
+      internalID: 3827382376392455755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_12
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 437
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fed6378559c6060800000000000000
+      internalID: 6948092532252077890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_13
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 441
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71d764ce41c10160800000000000000
+      internalID: 6990080640702468476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_14
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 429
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c2817f9f0af4570800000000000000
+      internalID: 8453152021050567700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_15
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 433
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92912d71817c5a020800000000000000
+      internalID: 2352505286663739689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_16
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5a7016ade33f3b0800000000000000
+      internalID: -5479967213928077839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_17
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 430
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dd2c2e7f697e6d0800000000000000
+      internalID: -2961232238567301809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_18
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 442
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8b40ca1493ba3d0800000000000000
+      internalID: -3194396556467586903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_19
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 437
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d480f734b74a4e40800000000000000
+      internalID: 5641400322593162448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_20
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 431
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c88c7c7ea8336800800000000000000
+      internalID: 604389097061779656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_21
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 425
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45038a6d31b968a30800000000000000
+      internalID: 4217228610587078740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_22
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 430
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f0640484aa37000800000000000000
+      internalID: 32556849614425867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_23
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 434
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fcb8b9b28706f80800000000000000
+      internalID: -8115354399833075873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_24
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 435
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccb50c35867951d0800000000000000
+      internalID: -3361525332245627701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_25
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 433
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf5bdf1b68a0a6b0800000000000000
+      internalID: -5287040784483524689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ui_confirmarfaccio_26
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 433
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c426b11cbd368e60800000000000000
+      internalID: 7964120869011596487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ui_confirmarfaccio_0: 6372198751645278702
+      ui_confirmarfaccio_1: 4611252095485676105
+      ui_confirmarfaccio_10: -6682351716446875897
+      ui_confirmarfaccio_11: 3827382376392455755
+      ui_confirmarfaccio_12: 6948092532252077890
+      ui_confirmarfaccio_13: 6990080640702468476
+      ui_confirmarfaccio_14: 8453152021050567700
+      ui_confirmarfaccio_15: 2352505286663739689
+      ui_confirmarfaccio_16: -5479967213928077839
+      ui_confirmarfaccio_17: -2961232238567301809
+      ui_confirmarfaccio_18: -3194396556467586903
+      ui_confirmarfaccio_19: 5641400322593162448
+      ui_confirmarfaccio_2: 6259644502358534947
+      ui_confirmarfaccio_20: 604389097061779656
+      ui_confirmarfaccio_21: 4217228610587078740
+      ui_confirmarfaccio_22: 32556849614425867
+      ui_confirmarfaccio_23: -8115354399833075873
+      ui_confirmarfaccio_24: -3361525332245627701
+      ui_confirmarfaccio_25: -5287040784483524689
+      ui_confirmarfaccio_26: 7964120869011596487
+      ui_confirmarfaccio_3: -2973530365922648137
+      ui_confirmarfaccio_4: -667264887571129713
+      ui_confirmarfaccio_5: -4837704124121259568
+      ui_confirmarfaccio_6: 7831483563399574462
+      ui_confirmarfaccio_7: 1521897699578797192
+      ui_confirmarfaccio_8: 6400219297049595898
+      ui_confirmarfaccio_9: 6433801873255047994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
