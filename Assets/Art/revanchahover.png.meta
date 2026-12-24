@@ -1,0 +1,3980 @@
+fileFormatVersion: 2
+guid: ac698664080f88540abd325602a7ac9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5033428496142691047
+    second: revanchahover_0
+  - first:
+      213: -7355385141206418087
+    second: revanchahover_1
+  - first:
+      213: -7597999700405376008
+    second: revanchahover_2
+  - first:
+      213: 5143109831731722076
+    second: revanchahover_3
+  - first:
+      213: -5098520222214788299
+    second: revanchahover_4
+  - first:
+      213: -2151047953207650590
+    second: revanchahover_5
+  - first:
+      213: 7162705081756604890
+    second: revanchahover_6
+  - first:
+      213: 3992391235252536239
+    second: revanchahover_7
+  - first:
+      213: 7685402207952123354
+    second: revanchahover_8
+  - first:
+      213: -3155593631112568723
+    second: revanchahover_9
+  - first:
+      213: 8828385384658779241
+    second: revanchahover_10
+  - first:
+      213: -3234985638651948400
+    second: revanchahover_11
+  - first:
+      213: -7774105764348485285
+    second: revanchahover_12
+  - first:
+      213: -669588535488099990
+    second: revanchahover_13
+  - first:
+      213: 900111713557488307
+    second: revanchahover_14
+  - first:
+      213: 3480810592758448163
+    second: revanchahover_15
+  - first:
+      213: -3403997383532075802
+    second: revanchahover_16
+  - first:
+      213: 4084705447881923641
+    second: revanchahover_17
+  - first:
+      213: 1801195708201601810
+    second: revanchahover_18
+  - first:
+      213: -1776230993353351371
+    second: revanchahover_19
+  - first:
+      213: -6316640492789813956
+    second: revanchahover_20
+  - first:
+      213: 8102352566768087860
+    second: revanchahover_21
+  - first:
+      213: 7420167860649533306
+    second: revanchahover_22
+  - first:
+      213: 7270626828509335740
+    second: revanchahover_23
+  - first:
+      213: -8156682459673286674
+    second: revanchahover_24
+  - first:
+      213: 565543475618796398
+    second: revanchahover_25
+  - first:
+      213: 6193622812736200316
+    second: revanchahover_26
+  - first:
+      213: -8361921192443310230
+    second: revanchahover_27
+  - first:
+      213: 7188739335710360821
+    second: revanchahover_28
+  - first:
+      213: -2354796969643848128
+    second: revanchahover_29
+  - first:
+      213: -4962325479584578601
+    second: revanchahover_30
+  - first:
+      213: -5736560313496338312
+    second: revanchahover_31
+  - first:
+      213: -767428514498073142
+    second: revanchahover_32
+  - first:
+      213: 3159511905065676615
+    second: revanchahover_33
+  - first:
+      213: -6825077016985047855
+    second: revanchahover_34
+  - first:
+      213: 1503659006961459273
+    second: revanchahover_35
+  - first:
+      213: -1285040689824906594
+    second: revanchahover_36
+  - first:
+      213: -6782871244373885179
+    second: revanchahover_37
+  - first:
+      213: -8539667540608847853
+    second: revanchahover_38
+  - first:
+      213: -6344095502004860811
+    second: revanchahover_39
+  - first:
+      213: -7339716538399366779
+    second: revanchahover_40
+  - first:
+      213: 582545391057864816
+    second: revanchahover_41
+  - first:
+      213: -1401821958334218831
+    second: revanchahover_42
+  - first:
+      213: -6079735049030620582
+    second: revanchahover_43
+  - first:
+      213: -5518535931071105912
+    second: revanchahover_44
+  - first:
+      213: -6943962922446460680
+    second: revanchahover_45
+  - first:
+      213: 5736287108114545077
+    second: revanchahover_46
+  - first:
+      213: -451676135695987067
+    second: revanchahover_47
+  - first:
+      213: 3240101431951722882
+    second: revanchahover_48
+  - first:
+      213: 1267940643761203886
+    second: revanchahover_49
+  - first:
+      213: -599902292660137156
+    second: revanchahover_50
+  - first:
+      213: -4806020861578310832
+    second: revanchahover_51
+  - first:
+      213: 3593455281050683917
+    second: revanchahover_52
+  - first:
+      213: 3369275474736494795
+    second: revanchahover_53
+  - first:
+      213: 1402468282431205944
+    second: revanchahover_54
+  - first:
+      213: -6067732396277301672
+    second: revanchahover_55
+  - first:
+      213: -6436280946924978414
+    second: revanchahover_56
+  - first:
+      213: 178568395517048713
+    second: revanchahover_57
+  - first:
+      213: 2581378800299430937
+    second: revanchahover_58
+  - first:
+      213: 1078886029533460489
+    second: revanchahover_59
+  - first:
+      213: -8495414515375706320
+    second: revanchahover_60
+  - first:
+      213: 9169003023816859788
+    second: revanchahover_61
+  - first:
+      213: 5846277906328983627
+    second: revanchahover_62
+  - first:
+      213: 1640001156054953910
+    second: revanchahover_63
+  - first:
+      213: -1705956897838546743
+    second: revanchahover_64
+  - first:
+      213: -7365334394504804731
+    second: revanchahover_65
+  - first:
+      213: -3964414192570168673
+    second: revanchahover_66
+  - first:
+      213: -5624100743441569192
+    second: revanchahover_67
+  - first:
+      213: 6686399615850653727
+    second: revanchahover_68
+  - first:
+      213: -3980590858322112433
+    second: revanchahover_69
+  - first:
+      213: -5246229687504524026
+    second: revanchahover_70
+  - first:
+      213: 3491358383081001808
+    second: revanchahover_71
+  - first:
+      213: 771781126209355909
+    second: revanchahover_72
+  - first:
+      213: -2392911365496623744
+    second: revanchahover_73
+  - first:
+      213: -5082920278366741934
+    second: revanchahover_74
+  - first:
+      213: -6829197289312954087
+    second: revanchahover_75
+  - first:
+      213: -5570719340234973439
+    second: revanchahover_76
+  - first:
+      213: 3082285182061344348
+    second: revanchahover_77
+  - first:
+      213: -3862145741403308190
+    second: revanchahover_78
+  - first:
+      213: 1114860654848895986
+    second: revanchahover_79
+  - first:
+      213: -1698831140849784782
+    second: revanchahover_80
+  - first:
+      213: -5441522107585697809
+    second: revanchahover_81
+  - first:
+      213: -6270748289266901226
+    second: revanchahover_82
+  - first:
+      213: 7609031231637279297
+    second: revanchahover_83
+  - first:
+      213: 6818571130662476156
+    second: revanchahover_84
+  - first:
+      213: -1661908179946733877
+    second: revanchahover_85
+  - first:
+      213: -5809712964222869941
+    second: revanchahover_86
+  - first:
+      213: -4463502794649588511
+    second: revanchahover_87
+  - first:
+      213: -8765944371941045004
+    second: revanchahover_88
+  - first:
+      213: -1358555070883868408
+    second: revanchahover_89
+  - first:
+      213: -6838577468722969500
+    second: revanchahover_90
+  - first:
+      213: -2204333923010187104
+    second: revanchahover_91
+  - first:
+      213: -8451471522113896926
+    second: revanchahover_92
+  - first:
+      213: 5323832638550773951
+    second: revanchahover_93
+  - first:
+      213: -3878648399240734674
+    second: revanchahover_94
+  - first:
+      213: -6287538404201914750
+    second: revanchahover_95
+  - first:
+      213: -3123476319908180433
+    second: revanchahover_96
+  - first:
+      213: -712038285216454251
+    second: revanchahover_97
+  - first:
+      213: -9177245139658357885
+    second: revanchahover_98
+  - first:
+      213: -4198777126419968041
+    second: revanchahover_99
+  - first:
+      213: -2293370234417189094
+    second: revanchahover_100
+  - first:
+      213: -516480418048353269
+    second: revanchahover_101
+  - first:
+      213: 417677461987667241
+    second: revanchahover_102
+  - first:
+      213: -6885261032415029876
+    second: revanchahover_103
+  - first:
+      213: -1952713015107963875
+    second: revanchahover_104
+  - first:
+      213: -8013008106906497868
+    second: revanchahover_105
+  - first:
+      213: -7419340039109642435
+    second: revanchahover_106
+  - first:
+      213: 1095964701082937812
+    second: revanchahover_107
+  - first:
+      213: 4521320209305244186
+    second: revanchahover_108
+  - first:
+      213: -1385469367437729637
+    second: revanchahover_109
+  - first:
+      213: -4093834984856305411
+    second: revanchahover_110
+  - first:
+      213: 5189543044079612067
+    second: revanchahover_111
+  - first:
+      213: 9079817342582077297
+    second: revanchahover_112
+  - first:
+      213: 5947254772935323845
+    second: revanchahover_113
+  - first:
+      213: 1350625000108096041
+    second: revanchahover_114
+  - first:
+      213: 3728772042260142170
+    second: revanchahover_115
+  - first:
+      213: 8142304429675536503
+    second: revanchahover_116
+  - first:
+      213: -7753431132193404687
+    second: revanchahover_117
+  - first:
+      213: 2270214563658698861
+    second: revanchahover_118
+  - first:
+      213: 3915706536275244691
+    second: revanchahover_119
+  - first:
+      213: 6452520989123702322
+    second: revanchahover_120
+  - first:
+      213: -8185438764478688129
+    second: revanchahover_121
+  - first:
+      213: -2467630223659837542
+    second: revanchahover_122
+  - first:
+      213: -160487215999844121
+    second: revanchahover_123
+  - first:
+      213: 8496007089180261404
+    second: revanchahover_124
+  - first:
+      213: 8252236907931343450
+    second: revanchahover_125
+  - first:
+      213: -6258552827125218879
+    second: revanchahover_126
+  - first:
+      213: -2380081812209056350
+    second: revanchahover_127
+  - first:
+      213: -3594649406442477331
+    second: revanchahover_128
+  - first:
+      213: -9031372857210742022
+    second: revanchahover_129
+  - first:
+      213: -4752701991413431242
+    second: revanchahover_130
+  - first:
+      213: 6089984082296066913
+    second: revanchahover_131
+  - first:
+      213: -6000603395524862087
+    second: revanchahover_132
+  - first:
+      213: 3154422680852633749
+    second: revanchahover_133
+  - first:
+      213: -5954162356615952866
+    second: revanchahover_134
+  - first:
+      213: -3601880091351460977
+    second: revanchahover_135
+  - first:
+      213: -6127239899562220663
+    second: revanchahover_136
+  - first:
+      213: 9168868664131017984
+    second: revanchahover_137
+  - first:
+      213: -7676484651942295395
+    second: revanchahover_138
+  - first:
+      213: -700251204629647798
+    second: revanchahover_139
+  - first:
+      213: -2607727959102043906
+    second: revanchahover_140
+  - first:
+      213: -6016812803356146
+    second: revanchahover_141
+  - first:
+      213: -8567956725481769598
+    second: revanchahover_142
+  - first:
+      213: 2543024028426354783
+    second: revanchahover_143
+  - first:
+      213: -7384938912558409462
+    second: revanchahover_144
+  - first:
+      213: 233213229767118797
+    second: revanchahover_145
+  - first:
+      213: -1179700680642812495
+    second: revanchahover_146
+  - first:
+      213: -108701497107778696
+    second: revanchahover_147
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: revanchahover_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 84
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9151615737ba52ab0800000000000000
+      internalID: -5033428496142691047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 0
+        width: 1642
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d74304f2c6ce990800000000000000
+      internalID: -7355385141206418087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_2
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 560
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb20d5478b7e8690800000000000000
+      internalID: -7597999700405376008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_3
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 564
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c573031842fff5740800000000000000
+      internalID: 5143109831731722076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 565
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bedbafeda6e39b0800000000000000
+      internalID: -5098520222214788299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_5
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 569
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e61a368841f522e0800000000000000
+      internalID: -2151047953207650590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_6
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 561
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9dcfc725a076360800000000000000
+      internalID: 7162705081756604890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_7
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 562
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa34c950da2d76730800000000000000
+      internalID: 3992391235252536239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 566
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad53df0d69808aa60800000000000000
+      internalID: 7685402207952123354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_9
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 567
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60ec02cf441534d0800000000000000
+      internalID: -3155593631112568723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 563
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c36d88bb9b48a70800000000000000
+      internalID: 8828385384658779241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_11
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 567
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09219aa83b50b13d0800000000000000
+      internalID: -3234985638651948400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_12
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 563
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5121bd0ff3dc1490800000000000000
+      internalID: -7774105764348485285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_13
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 561
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69ce8c46c425b6f0800000000000000
+      internalID: -669588535488099990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_14
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 545
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b223c0a5d6dd7c00800000000000000
+      internalID: 900111713557488307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_15
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 568
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320c8cfbac25e4030800000000000000
+      internalID: 3480810592758448163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_16
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 559
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e426323a6292c0d0800000000000000
+      internalID: -3403997383532075802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_17
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 569
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cda1196f9cfa830800000000000000
+      internalID: 4084705447881923641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_18
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 568
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b805614f12ff810800000000000000
+      internalID: 1801195708201601810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_19
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 563
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f522a825f8957e0800000000000000
+      internalID: -1776230993353351371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_20
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 563
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d2a6550f8c658a0800000000000000
+      internalID: -6316640492789813956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_21
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 568
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433bf2b3bb6517070800000000000000
+      internalID: 8102352566768087860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_22
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 558
+        width: 60
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f19c30b5bb9f660800000000000000
+      internalID: 7420167860649533306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_23
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 555
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb059bf349476e460800000000000000
+      internalID: 7270626828509335740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_24
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 566
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7a385d484adce80800000000000000
+      internalID: -8156682459673286674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_25
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 563
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e635c417bc639d700800000000000000
+      internalID: 565543475618796398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_26
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 556
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e95e9022b24f550800000000000000
+      internalID: 6193622812736200316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_27
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 554
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f0b949afc74fb80800000000000000
+      internalID: -8361921192443310230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_28
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 555
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4c4e7965883c360800000000000000
+      internalID: 7188739335710360821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_29
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 547
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e4632e1a4125fd0800000000000000
+      internalID: -2354796969643848128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_30
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 558
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3cd719447422bb0800000000000000
+      internalID: -4962325479584578601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_31
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 553
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8708279d9c4a360b0800000000000000
+      internalID: -5736560313496338312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_32
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 556
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd26d205db8955f0800000000000000
+      internalID: -767428514498073142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_33
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 553
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fae0d7657d8db20800000000000000
+      internalID: 3159511905065676615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_34
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 548
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc6ce52d947841a0800000000000000
+      internalID: -6825077016985047855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_35
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 549
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940214d66e11ed410800000000000000
+      internalID: 1503659006961459273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_36
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 553
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9240111d4e9a2ee0800000000000000
+      internalID: -1285040689824906594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_37
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 559
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ff1e95a866ed1a0800000000000000
+      internalID: -6782871244373885179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_38
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 552
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310731eed910d7980800000000000000
+      internalID: -8539667540608847853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_39
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 556
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578c8ddd0ce35f7a0800000000000000
+      internalID: -6344095502004860811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_40
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 548
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58165a022b6142a90800000000000000
+      internalID: -7339716538399366779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_41
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 549
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0788b8b52fd951800800000000000000
+      internalID: 582545391057864816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_42
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 544
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd75272b5abb8ce0800000000000000
+      internalID: -1401821958334218831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_43
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 547
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5aa90a4f2170aba0800000000000000
+      internalID: -6079735049030620582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 549
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884f6442fc83a63b0800000000000000
+      internalID: -5518535931071105912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_45
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 543
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f86812438612af90800000000000000
+      internalID: -6943962922446460680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_46
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 551
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9f1d09bb26b9f40800000000000000
+      internalID: 5736287108114545077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_47
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 548
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec15a92f25bb9f0800000000000000
+      internalID: -451676135695987067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_48
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 543
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28987b7e51727fc20800000000000000
+      internalID: 3240101431951722882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_49
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 546
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaaaaa33c41a89110800000000000000
+      internalID: 1267940643761203886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_50
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 550
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33dc021b08bca7f0800000000000000
+      internalID: -599902292660137156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_51
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 547
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b02826d759d4db0800000000000000
+      internalID: -4806020861578310832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_52
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 547
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a07470a848ed130800000000000000
+      internalID: 3593455281050683917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_53
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 544
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8ba1e613212ce20800000000000000
+      internalID: 3369275474736494795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_54
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 541
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8327017e871967310800000000000000
+      internalID: 1402468282431205944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_55
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 551
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ef2c7a8851bcba0800000000000000
+      internalID: -6067732396277301672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_56
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 547
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ffbe3649cbda6a0800000000000000
+      internalID: -6436280946924978414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_57
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 547
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987b7e672076a7200800000000000000
+      internalID: 178568395517048713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_58
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 543
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91452969756e2d320800000000000000
+      internalID: 2581378800299430937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 534
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908397fa029f8fe00800000000000000
+      internalID: 1078886029533460489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_60
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 540
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f655742893a1a80800000000000000
+      internalID: -8495414515375706320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_61
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 535
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c802613bba7de3f70800000000000000
+      internalID: 9169003023816859788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_62
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4814f8e7c6222150800000000000000
+      internalID: 5846277906328983627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_63
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 544
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfa2e1cc5472c610800000000000000
+      internalID: 1640001156054953910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_64
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 523
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0c43e6d393358e0800000000000000
+      internalID: -1705956897838546743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_65
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 536
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5860393346319c990800000000000000
+      internalID: -7365334394504804731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_66
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 533
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a8655db429bf8c0800000000000000
+      internalID: -3964414192570168673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_67
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 530
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aa72eeb2e23f1b0800000000000000
+      internalID: -5624100743441569192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_68
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 529
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f182619460ddacc50800000000000000
+      internalID: 6686399615850653727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_69
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 530
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f401b8554b912c8c0800000000000000
+      internalID: -3980590858322112433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_70
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 532
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d2f2a15e5a137b0800000000000000
+      internalID: -5246229687504524026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_71
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 528
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053102f83fbc37030800000000000000
+      internalID: 3491358383081001808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_72
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 523
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5804f0068dae5ba00800000000000000
+      internalID: 771781126209355909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_73
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 527
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d24909acbaaced0800000000000000
+      internalID: -2392911365496623744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_74
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 522
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a1252ffe6d579b0800000000000000
+      internalID: -5082920278366741934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_75
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 527
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919d07d7f31d931a0800000000000000
+      internalID: -6829197289312954087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_76
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 519
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f55e56644d0b2b0800000000000000
+      internalID: -5570719340234973439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_77
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 527
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56773dda0a76ca20800000000000000
+      internalID: 3082285182061344348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_78
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 528
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f3ed429e6e66ac0800000000000000
+      internalID: -3862145741403308190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_79
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 527
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbe35adbd7c87f00800000000000000
+      internalID: 1114860654848895986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_80
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 527
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238e644041a8c68e0800000000000000
+      internalID: -1698831140849784782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_81
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 521
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe76beb3974db74b0800000000000000
+      internalID: -5441522107585697809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_82
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 517
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f9b5e97a3d9f8a0800000000000000
+      internalID: -6270748289266901226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_83
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 303
+        width: 24
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142d79e3795b89960800000000000000
+      internalID: 7609031231637279297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_84
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 512
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79ded6215e60ae50800000000000000
+      internalID: 6818571130662476156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_85
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 406
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce75f4c057bfe8e0800000000000000
+      internalID: -1661908179946733877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_86
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 422
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e938817d0cf5fa0800000000000000
+      internalID: -5809712964222869941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_87
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eca2fe5bd37e02c0800000000000000
+      internalID: -4463502794649588511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_88
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 402
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc8e95a90c195680800000000000000
+      internalID: -8765944371941045004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_89
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 379
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80159286c51752de0800000000000000
+      internalID: -1358555070883868408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_90
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 385
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46407c7460e7811a0800000000000000
+      internalID: -6838577468722969500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_91
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 368
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a072a0e9f1a861e0800000000000000
+      internalID: -2204333923010187104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_92
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 338
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e321fad6756ba80800000000000000
+      internalID: -8451471522113896926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_93
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 357
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb01370f39d02e940800000000000000
+      internalID: 5323832638550773951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_94
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 340
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e285e92b4d54c2ac0800000000000000
+      internalID: -3878648399240734674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_95
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 336
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e1be9522d2eb8a0800000000000000
+      internalID: -6287538404201914750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_96
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e478ff5de27a4d0800000000000000
+      internalID: -3123476319908180433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_97
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 327
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599e13fb3f45e16f0800000000000000
+      internalID: -712038285216454251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_98
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 318
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383cbf92b20e3a080800000000000000
+      internalID: -9177245139658357885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_99
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 330
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfc3b81372fab5c0800000000000000
+      internalID: -4198777126419968041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_100
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 321
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1feb1f2cef4c20e0800000000000000
+      internalID: -2293370234417189094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_101
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 315
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c58c4dbc715d8f0800000000000000
+      internalID: -516480418048353269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_102
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 325
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d26705073ebc500800000000000000
+      internalID: 417677461987667241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_103
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 314
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8510191293a270a0800000000000000
+      internalID: -6885261032415029876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_104
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 318
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d143532dbd196e4e0800000000000000
+      internalID: -1952713015107963875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_105
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 305
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc438dd4931cc090800000000000000
+      internalID: -8013008106906497868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_106
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 307
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3779053b85390990800000000000000
+      internalID: -7419340039109642435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_107
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 272
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d96a66c616a53f00800000000000000
+      internalID: 1095964701082937812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_108
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a121f6f76c4febe30800000000000000
+      internalID: 4521320209305244186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_109
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 280
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9060ba63f2d5cce0800000000000000
+      internalID: -1385469367437729637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_110
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 271
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0c29675c6cf27c0800000000000000
+      internalID: -4093834984856305411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_111
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0f6f837e5f40840800000000000000
+      internalID: 5189543044079612067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_112
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 277
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177390224cdf10e70800000000000000
+      internalID: 9079817342582077297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_113
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 260
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c07e81c4b4e88250800000000000000
+      internalID: 5947254772935323845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_114
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 263
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a743c18426eb210800000000000000
+      internalID: 1350625000108096041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_115
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 267
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58d253aa624fb330800000000000000
+      internalID: 3728772042260142170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_116
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 257
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77066ef2db64ff070800000000000000
+      internalID: 8142304429675536503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_117
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 260
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f84827f677466490800000000000000
+      internalID: -7753431132193404687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_118
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 256
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d609bc61e1c618f10800000000000000
+      internalID: 2270214563658698861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_119
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 252
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3967c533952675630800000000000000
+      internalID: 3915706536275244691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_120
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 243
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e687617a5fb8950800000000000000
+      internalID: 6452520989123702322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_121
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 229
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f741980efca776e80800000000000000
+      internalID: -8185438764478688129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_122
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 223
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97dcb9b26731cdd0800000000000000
+      internalID: -2467630223659837542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_123
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 223
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e086533ab5d5cdf0800000000000000
+      internalID: -160487215999844121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_124
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 214
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c3acf0f61e7e570800000000000000
+      internalID: 8496007089180261404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_125
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a9d9bdeb5d58270800000000000000
+      internalID: 8252236907931343450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_126
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 174
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c14f2bec572529a0800000000000000
+      internalID: -6258552827125218879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_127
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 183
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a549e6b33048fed0800000000000000
+      internalID: -2380081812209056350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_128
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 179
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de86decf86d3d1ec0800000000000000
+      internalID: -3594649406442477331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_129
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 179
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa59d39c3e1aa280800000000000000
+      internalID: -9031372857210742022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_130
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 166
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634c28e38b20b0eb0800000000000000
+      internalID: -4752701991413431242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_131
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 169
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1635a09b148f38450800000000000000
+      internalID: 6089984082296066913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_132
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 166
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fdcbb110399bca0800000000000000
+      internalID: -6000603395524862087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_133
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 161
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59818a327b2c6cb20800000000000000
+      internalID: 3154422680852633749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_134
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 152
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1647e612e09e5da0800000000000000
+      internalID: -5954162356615952866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_135
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 147
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83d177f32d830ec0800000000000000
+      internalID: -3601880091351460977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_136
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 143
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9836efc56cba7faa0800000000000000
+      internalID: -6127239899562220663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_137
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 147
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d5db5a87d5e3f70800000000000000
+      internalID: 9168868664131017984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_138
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98cd3d71e5a77590800000000000000
+      internalID: -7676484651942295395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_139
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ea28e4d353846f0800000000000000
+      internalID: -700251204629647798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_140
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 132
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef84edecc3d7fcbd0800000000000000
+      internalID: -2607727959102043906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_141
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 133
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a0d2a9dbf9aeff0800000000000000
+      internalID: -6016812803356146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_142
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 126
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2857dbec0c0881980800000000000000
+      internalID: -8567956725481769598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_143
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 127
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50c2ad51e2aa4320800000000000000
+      internalID: 2543024028426354783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_144
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a091ff4af2d638990800000000000000
+      internalID: -7384938912558409462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_145
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 123
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfc035623a8c3300800000000000000
+      internalID: 233213229767118797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_146
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 112
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5aff43b7cd0afe0800000000000000
+      internalID: -1179700680642812495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: revanchahover_147
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 64
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87376567090dd7ef0800000000000000
+      internalID: -108701497107778696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      revanchahover_0: -5033428496142691047
+      revanchahover_1: -7355385141206418087
+      revanchahover_10: 8828385384658779241
+      revanchahover_100: -2293370234417189094
+      revanchahover_101: -516480418048353269
+      revanchahover_102: 417677461987667241
+      revanchahover_103: -6885261032415029876
+      revanchahover_104: -1952713015107963875
+      revanchahover_105: -8013008106906497868
+      revanchahover_106: -7419340039109642435
+      revanchahover_107: 1095964701082937812
+      revanchahover_108: 4521320209305244186
+      revanchahover_109: -1385469367437729637
+      revanchahover_11: -3234985638651948400
+      revanchahover_110: -4093834984856305411
+      revanchahover_111: 5189543044079612067
+      revanchahover_112: 9079817342582077297
+      revanchahover_113: 5947254772935323845
+      revanchahover_114: 1350625000108096041
+      revanchahover_115: 3728772042260142170
+      revanchahover_116: 8142304429675536503
+      revanchahover_117: -7753431132193404687
+      revanchahover_118: 2270214563658698861
+      revanchahover_119: 3915706536275244691
+      revanchahover_12: -7774105764348485285
+      revanchahover_120: 6452520989123702322
+      revanchahover_121: -8185438764478688129
+      revanchahover_122: -2467630223659837542
+      revanchahover_123: -160487215999844121
+      revanchahover_124: 8496007089180261404
+      revanchahover_125: 8252236907931343450
+      revanchahover_126: -6258552827125218879
+      revanchahover_127: -2380081812209056350
+      revanchahover_128: -3594649406442477331
+      revanchahover_129: -9031372857210742022
+      revanchahover_13: -669588535488099990
+      revanchahover_130: -4752701991413431242
+      revanchahover_131: 6089984082296066913
+      revanchahover_132: -6000603395524862087
+      revanchahover_133: 3154422680852633749
+      revanchahover_134: -5954162356615952866
+      revanchahover_135: -3601880091351460977
+      revanchahover_136: -6127239899562220663
+      revanchahover_137: 9168868664131017984
+      revanchahover_138: -7676484651942295395
+      revanchahover_139: -700251204629647798
+      revanchahover_14: 900111713557488307
+      revanchahover_140: -2607727959102043906
+      revanchahover_141: -6016812803356146
+      revanchahover_142: -8567956725481769598
+      revanchahover_143: 2543024028426354783
+      revanchahover_144: -7384938912558409462
+      revanchahover_145: 233213229767118797
+      revanchahover_146: -1179700680642812495
+      revanchahover_147: -108701497107778696
+      revanchahover_15: 3480810592758448163
+      revanchahover_16: -3403997383532075802
+      revanchahover_17: 4084705447881923641
+      revanchahover_18: 1801195708201601810
+      revanchahover_19: -1776230993353351371
+      revanchahover_2: -7597999700405376008
+      revanchahover_20: -6316640492789813956
+      revanchahover_21: 8102352566768087860
+      revanchahover_22: 7420167860649533306
+      revanchahover_23: 7270626828509335740
+      revanchahover_24: -8156682459673286674
+      revanchahover_25: 565543475618796398
+      revanchahover_26: 6193622812736200316
+      revanchahover_27: -8361921192443310230
+      revanchahover_28: 7188739335710360821
+      revanchahover_29: -2354796969643848128
+      revanchahover_3: 5143109831731722076
+      revanchahover_30: -4962325479584578601
+      revanchahover_31: -5736560313496338312
+      revanchahover_32: -767428514498073142
+      revanchahover_33: 3159511905065676615
+      revanchahover_34: -6825077016985047855
+      revanchahover_35: 1503659006961459273
+      revanchahover_36: -1285040689824906594
+      revanchahover_37: -6782871244373885179
+      revanchahover_38: -8539667540608847853
+      revanchahover_39: -6344095502004860811
+      revanchahover_4: -5098520222214788299
+      revanchahover_40: -7339716538399366779
+      revanchahover_41: 582545391057864816
+      revanchahover_42: -1401821958334218831
+      revanchahover_43: -6079735049030620582
+      revanchahover_44: -5518535931071105912
+      revanchahover_45: -6943962922446460680
+      revanchahover_46: 5736287108114545077
+      revanchahover_47: -451676135695987067
+      revanchahover_48: 3240101431951722882
+      revanchahover_49: 1267940643761203886
+      revanchahover_5: -2151047953207650590
+      revanchahover_50: -599902292660137156
+      revanchahover_51: -4806020861578310832
+      revanchahover_52: 3593455281050683917
+      revanchahover_53: 3369275474736494795
+      revanchahover_54: 1402468282431205944
+      revanchahover_55: -6067732396277301672
+      revanchahover_56: -6436280946924978414
+      revanchahover_57: 178568395517048713
+      revanchahover_58: 2581378800299430937
+      revanchahover_59: 1078886029533460489
+      revanchahover_6: 7162705081756604890
+      revanchahover_60: -8495414515375706320
+      revanchahover_61: 9169003023816859788
+      revanchahover_62: 5846277906328983627
+      revanchahover_63: 1640001156054953910
+      revanchahover_64: -1705956897838546743
+      revanchahover_65: -7365334394504804731
+      revanchahover_66: -3964414192570168673
+      revanchahover_67: -5624100743441569192
+      revanchahover_68: 6686399615850653727
+      revanchahover_69: -3980590858322112433
+      revanchahover_7: 3992391235252536239
+      revanchahover_70: -5246229687504524026
+      revanchahover_71: 3491358383081001808
+      revanchahover_72: 771781126209355909
+      revanchahover_73: -2392911365496623744
+      revanchahover_74: -5082920278366741934
+      revanchahover_75: -6829197289312954087
+      revanchahover_76: -5570719340234973439
+      revanchahover_77: 3082285182061344348
+      revanchahover_78: -3862145741403308190
+      revanchahover_79: 1114860654848895986
+      revanchahover_8: 7685402207952123354
+      revanchahover_80: -1698831140849784782
+      revanchahover_81: -5441522107585697809
+      revanchahover_82: -6270748289266901226
+      revanchahover_83: 7609031231637279297
+      revanchahover_84: 6818571130662476156
+      revanchahover_85: -1661908179946733877
+      revanchahover_86: -5809712964222869941
+      revanchahover_87: -4463502794649588511
+      revanchahover_88: -8765944371941045004
+      revanchahover_89: -1358555070883868408
+      revanchahover_9: -3155593631112568723
+      revanchahover_90: -6838577468722969500
+      revanchahover_91: -2204333923010187104
+      revanchahover_92: -8451471522113896926
+      revanchahover_93: 5323832638550773951
+      revanchahover_94: -3878648399240734674
+      revanchahover_95: -6287538404201914750
+      revanchahover_96: -3123476319908180433
+      revanchahover_97: -712038285216454251
+      revanchahover_98: -9177245139658357885
+      revanchahover_99: -4198777126419968041
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

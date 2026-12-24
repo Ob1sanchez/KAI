@@ -1,0 +1,2342 @@
+fileFormatVersion: 2
+guid: 27b9943e8bb0b15498c26869459a246b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8791806074256479170
+    second: continuarHover_0
+  - first:
+      213: -6918685425545485099
+    second: continuarHover_1
+  - first:
+      213: 7023901343858124352
+    second: continuarHover_2
+  - first:
+      213: -6057895640398493212
+    second: continuarHover_3
+  - first:
+      213: -8352391535023459072
+    second: continuarHover_4
+  - first:
+      213: -4471835123541332744
+    second: continuarHover_5
+  - first:
+      213: 8289674167153665937
+    second: continuarHover_6
+  - first:
+      213: 4514963323510664556
+    second: continuarHover_7
+  - first:
+      213: -4717368533295986116
+    second: continuarHover_8
+  - first:
+      213: 6341585078874982298
+    second: continuarHover_9
+  - first:
+      213: -3416419421352840570
+    second: continuarHover_10
+  - first:
+      213: 8994086289963345345
+    second: continuarHover_11
+  - first:
+      213: -7473337071345274684
+    second: continuarHover_12
+  - first:
+      213: -6601192136409623617
+    second: continuarHover_13
+  - first:
+      213: 4305943194824077284
+    second: continuarHover_14
+  - first:
+      213: 4798341261865398751
+    second: continuarHover_15
+  - first:
+      213: -1544577087400972948
+    second: continuarHover_16
+  - first:
+      213: -8120599708338108830
+    second: continuarHover_17
+  - first:
+      213: -5242736085832683474
+    second: continuarHover_18
+  - first:
+      213: 5999351281149078557
+    second: continuarHover_19
+  - first:
+      213: -6333045864301296283
+    second: continuarHover_20
+  - first:
+      213: 1150978217491804412
+    second: continuarHover_21
+  - first:
+      213: -3795185033977260658
+    second: continuarHover_22
+  - first:
+      213: -1972844832750650167
+    second: continuarHover_23
+  - first:
+      213: 7800271299969574913
+    second: continuarHover_24
+  - first:
+      213: -6101943628520458791
+    second: continuarHover_25
+  - first:
+      213: 7566792520258132541
+    second: continuarHover_26
+  - first:
+      213: 8020435943849138159
+    second: continuarHover_27
+  - first:
+      213: 620102664272142505
+    second: continuarHover_28
+  - first:
+      213: -7563808538464768492
+    second: continuarHover_29
+  - first:
+      213: -8915145433333587457
+    second: continuarHover_30
+  - first:
+      213: 3211923559144133352
+    second: continuarHover_31
+  - first:
+      213: 7916277564656990870
+    second: continuarHover_32
+  - first:
+      213: 6590273181722072113
+    second: continuarHover_33
+  - first:
+      213: -557698650961475859
+    second: continuarHover_34
+  - first:
+      213: -2250081979023498894
+    second: continuarHover_35
+  - first:
+      213: -3360797339481629469
+    second: continuarHover_36
+  - first:
+      213: 919352695835134733
+    second: continuarHover_37
+  - first:
+      213: 3247739850380579201
+    second: continuarHover_38
+  - first:
+      213: 6095199982628212403
+    second: continuarHover_39
+  - first:
+      213: 806170252803551679
+    second: continuarHover_40
+  - first:
+      213: -3240565212516086503
+    second: continuarHover_41
+  - first:
+      213: 2413606770688992954
+    second: continuarHover_42
+  - first:
+      213: -4516454088897465972
+    second: continuarHover_43
+  - first:
+      213: 1618725938298004858
+    second: continuarHover_44
+  - first:
+      213: -3197987437339986595
+    second: continuarHover_45
+  - first:
+      213: 3110401760529438461
+    second: continuarHover_46
+  - first:
+      213: -3525227593875885201
+    second: continuarHover_47
+  - first:
+      213: -5832567765871420182
+    second: continuarHover_48
+  - first:
+      213: 536609890260145567
+    second: continuarHover_49
+  - first:
+      213: -3169525980426858830
+    second: continuarHover_50
+  - first:
+      213: 5576181576240873676
+    second: continuarHover_51
+  - first:
+      213: -3758756957747628509
+    second: continuarHover_52
+  - first:
+      213: -5397480574282751939
+    second: continuarHover_53
+  - first:
+      213: -236608021948662347
+    second: continuarHover_54
+  - first:
+      213: -598429265928155580
+    second: continuarHover_55
+  - first:
+      213: 5788700465522793353
+    second: continuarHover_56
+  - first:
+      213: -2042109573905851046
+    second: continuarHover_57
+  - first:
+      213: 4965254258641802094
+    second: continuarHover_58
+  - first:
+      213: 7559116993355623811
+    second: continuarHover_59
+  - first:
+      213: -6635054081805227703
+    second: continuarHover_60
+  - first:
+      213: 8565616375869905052
+    second: continuarHover_61
+  - first:
+      213: -842265054675349497
+    second: continuarHover_62
+  - first:
+      213: -4404042050603097979
+    second: continuarHover_63
+  - first:
+      213: 6182534234944863393
+    second: continuarHover_64
+  - first:
+      213: 1431081857259311494
+    second: continuarHover_65
+  - first:
+      213: 4203279564735663490
+    second: continuarHover_66
+  - first:
+      213: -9190189623204626074
+    second: continuarHover_67
+  - first:
+      213: -9137136863125906034
+    second: continuarHover_68
+  - first:
+      213: 1878067611255680552
+    second: continuarHover_69
+  - first:
+      213: -5062192307604794853
+    second: continuarHover_70
+  - first:
+      213: -8222677492201833007
+    second: continuarHover_71
+  - first:
+      213: -8898059620715075081
+    second: continuarHover_72
+  - first:
+      213: -6185011382458869788
+    second: continuarHover_73
+  - first:
+      213: -1354548390380923611
+    second: continuarHover_74
+  - first:
+      213: -1288942402001514571
+    second: continuarHover_75
+  - first:
+      213: 2921856937187269294
+    second: continuarHover_76
+  - first:
+      213: -2674241352755607361
+    second: continuarHover_77
+  - first:
+      213: -6777086519449734860
+    second: continuarHover_78
+  - first:
+      213: 3765830160206858301
+    second: continuarHover_79
+  - first:
+      213: 4757528211468504168
+    second: continuarHover_80
+  - first:
+      213: -431183065074782996
+    second: continuarHover_81
+  - first:
+      213: 2228697272784357745
+    second: continuarHover_82
+  - first:
+      213: 1015849987423855093
+    second: continuarHover_83
+  - first:
+      213: 865055985281130539
+    second: continuarHover_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: continuarHover_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 448
+        width: 56
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c22d9d4fa3df580800000000000000
+      internalID: -8791806074256479170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 512
+        width: 92
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d460b12344ebff90800000000000000
+      internalID: -6918685425545485099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_2
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 553
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0466d0ade09e97160800000000000000
+      internalID: 7023901343858124352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_3
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 545
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e909abd2080eeba0800000000000000
+      internalID: -6057895640398493212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_4
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 512
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00572f9d628561c80800000000000000
+      internalID: -8352391535023459072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_5
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 547
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc243fd5a9d0f1c0800000000000000
+      internalID: -4471835123541332744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 1496
+        height: 576
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1972de40cb6da0370800000000000000
+      internalID: 8289674167153665937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_7
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 517
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d25cfa83f58ae30800000000000000
+      internalID: 4514963323510664556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_8
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 544
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a894a005a888eb0800000000000000
+      internalID: -4717368533295986116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_9
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 447
+        width: 171
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97c243b706d10850800000000000000
+      internalID: 6341585078874982298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_10
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 499
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682b48223a07690d0800000000000000
+      internalID: -3416419421352840570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_11
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 495
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5e978f3d961dc70800000000000000
+      internalID: 8994086289963345345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_12
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 496
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0f4bf678f594890800000000000000
+      internalID: -7473337071345274684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_13
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 502
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3d33ff9bad364a0800000000000000
+      internalID: -6601192136409623617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_14
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 482
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efef769588c1cb30800000000000000
+      internalID: 4305943194824077284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_15
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 490
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1369874f1279240800000000000000
+      internalID: 4798341261865398751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_16
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 484
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6de141925f809ae0800000000000000
+      internalID: -1544577087400972948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_17
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 475
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266cd5d0795dd4f80800000000000000
+      internalID: -8120599708338108830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_18
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 481
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2032d0ae4f0e37b0800000000000000
+      internalID: -5242736085832683474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_19
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 474
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cecab443af14350800000000000000
+      internalID: 5999351281149078557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_20
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 480
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565801027508c18a0800000000000000
+      internalID: -6333045864301296283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_21
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 466
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0bfc5379819ff00800000000000000
+      internalID: 1150978217491804412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_22
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 449
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8518e0c15bc45bc0800000000000000
+      internalID: -3795185033977260658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_23
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 454
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccbee2c31c0f94e0800000000000000
+      internalID: -1972844832750650167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_24
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 456
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1086c527b61204c60800000000000000
+      internalID: 7800271299969574913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_25
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 442
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5749e699a815ba0800000000000000
+      internalID: -6101943628520458791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_26
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 448
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a9113e4b5a20960800000000000000
+      internalID: 7566792520258132541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_27
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 432
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe717e03fff4e4f60800000000000000
+      internalID: 8020435943849138159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_28
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 435
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0e634761c0b9800800000000000000
+      internalID: 620102664272142505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_29
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 419
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41eadb38534f70790800000000000000
+      internalID: -7563808538464768492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_30
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 418
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1a43d767a074480800000000000000
+      internalID: -8915145433333587457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_31
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 418
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e29e74a57b039c20800000000000000
+      internalID: 3211923559144133352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_32
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 421
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a36c8b0844cdd60800000000000000
+      internalID: 7916277564656990870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_33
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 403
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134d351ca8a557b50800000000000000
+      internalID: 6590273181722072113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_34
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 404
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de60ab12808a248f0800000000000000
+      internalID: -557698650961475859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_35
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 383
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271ebcc8c5a16c0e0800000000000000
+      internalID: -2250081979023498894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_36
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 381
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec9e1240ac0c51d0800000000000000
+      internalID: -3360797339481629469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_37
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 376
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b0d8ae76232cc00800000000000000
+      internalID: 919352695835134733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_38
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 380
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18190d8cf2a421d20800000000000000
+      internalID: 3247739850380579201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_39
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 366
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be85872710869450800000000000000
+      internalID: 6095199982628212403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_40
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 367
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b7dad297103b00800000000000000
+      internalID: 806170252803551679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_41
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 373
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d8d74cb133703d0800000000000000
+      internalID: -3240565212516086503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_42
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 370
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab62562f19ade7120800000000000000
+      internalID: 2413606770688992954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_43
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 371
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81f7e27fe45251c0800000000000000
+      internalID: -4516454088897465972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_44
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 368
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75a6fc1aaed67610800000000000000
+      internalID: 1618725938298004858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_45
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 369
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5530319e577e93d0800000000000000
+      internalID: -3197987437339986595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_46
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 352
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df65b1debed5a2b20800000000000000
+      internalID: 3110401760529438461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_47
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 360
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f637f9a4e20e31fc0800000000000000
+      internalID: -3525227593875885201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_48
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 354
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec17dae48e8e0fa0800000000000000
+      internalID: -5832567765871420182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_49
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 346
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95dae32adb627700800000000000000
+      internalID: 536609890260145567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_50
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 336
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be0946e9e49304d0800000000000000
+      internalID: -3169525980426858830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_51
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 336
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc04ae68993926d40800000000000000
+      internalID: 5576181576240873676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_52
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 329
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326bc60367636dbc0800000000000000
+      internalID: -3758756957747628509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_53
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 323
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d302ec7c30c4815b0800000000000000
+      internalID: -5397480574282751939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_54
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 305
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdfdb4f14667bcf0800000000000000
+      internalID: -236608021948662347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_55
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 314
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e8725d0c3f1b7f0800000000000000
+      internalID: -598429265928155580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_56
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 303
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bdf9e4768955050800000000000000
+      internalID: 5788700465522793353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_57
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 297
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ddaee7928f8a3e0800000000000000
+      internalID: -2042109573905851046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_58
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 258
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6317d1f07028e440800000000000000
+      internalID: 4965254258641802094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_59
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 282
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38da4940bd067e860800000000000000
+      internalID: 7559116993355623811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_60
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 292
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9496e74777d8be3a0800000000000000
+      internalID: -6635054081805227703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 106
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c989ef516be2fd670800000000000000
+      internalID: 8565616375869905052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_62
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 236
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700d951356caf44f0800000000000000
+      internalID: -842265054675349497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_63
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 248
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5806beda613b1e2c0800000000000000
+      internalID: -4404042050603097979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_64
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 242
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac74955126ccc550800000000000000
+      internalID: 6182534234944863393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_65
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 247
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6819272fd593cd310800000000000000
+      internalID: 1431081857259311494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_66
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 226
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d4ab38e7c055a30800000000000000
+      internalID: 4203279564735663490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_67
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 236
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661486aba33e57080800000000000000
+      internalID: -9190189623204626074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_68
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 209
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dd0410f6e523180800000000000000
+      internalID: -9137136863125906034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_69
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 216
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82eaf01ca8c301a10800000000000000
+      internalID: 1878067611255680552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_70
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 203
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b125088baea7fb9b0800000000000000
+      internalID: -5062192307604794853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_71
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 206
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddb5bee26e23ed80800000000000000
+      internalID: -8222677492201833007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_72
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 198
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9e70d3bedb38480800000000000000
+      internalID: -8898059620715075081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_73
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 197
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e79ac0daec6a2aa0800000000000000
+      internalID: -6185011382458869788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_74
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 166
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52594486a6da33de0800000000000000
+      internalID: -1354548390380923611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_75
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 159
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfc2c8e6b1cc1ee0800000000000000
+      internalID: -1288942402001514571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_76
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 133
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaade8957658c8820800000000000000
+      internalID: 2921856937187269294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_77
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 141
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8875d88af23ead0800000000000000
+      internalID: -2674241352755607361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_78
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 135
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4313c1497b3f2f1a0800000000000000
+      internalID: -6777086519449734860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_79
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 130
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d380597149ae24430800000000000000
+      internalID: 3765830160206858301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_80
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 131
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cca7da3b2260240800000000000000
+      internalID: 4757528211468504168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_81
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 95
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecad0d6941240af0800000000000000
+      internalID: -431183065074782996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_82
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 104
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17981388c5cedee10800000000000000
+      internalID: 2228697272784357745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_83
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 94
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1eb7d6e26091e00800000000000000
+      internalID: 1015849987423855093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: continuarHover_84
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20e189d5db410c00800000000000000
+      internalID: 865055985281130539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      continuarHover_0: -8791806074256479170
+      continuarHover_1: -6918685425545485099
+      continuarHover_10: -3416419421352840570
+      continuarHover_11: 8994086289963345345
+      continuarHover_12: -7473337071345274684
+      continuarHover_13: -6601192136409623617
+      continuarHover_14: 4305943194824077284
+      continuarHover_15: 4798341261865398751
+      continuarHover_16: -1544577087400972948
+      continuarHover_17: -8120599708338108830
+      continuarHover_18: -5242736085832683474
+      continuarHover_19: 5999351281149078557
+      continuarHover_2: 7023901343858124352
+      continuarHover_20: -6333045864301296283
+      continuarHover_21: 1150978217491804412
+      continuarHover_22: -3795185033977260658
+      continuarHover_23: -1972844832750650167
+      continuarHover_24: 7800271299969574913
+      continuarHover_25: -6101943628520458791
+      continuarHover_26: 7566792520258132541
+      continuarHover_27: 8020435943849138159
+      continuarHover_28: 620102664272142505
+      continuarHover_29: -7563808538464768492
+      continuarHover_3: -6057895640398493212
+      continuarHover_30: -8915145433333587457
+      continuarHover_31: 3211923559144133352
+      continuarHover_32: 7916277564656990870
+      continuarHover_33: 6590273181722072113
+      continuarHover_34: -557698650961475859
+      continuarHover_35: -2250081979023498894
+      continuarHover_36: -3360797339481629469
+      continuarHover_37: 919352695835134733
+      continuarHover_38: 3247739850380579201
+      continuarHover_39: 6095199982628212403
+      continuarHover_4: -8352391535023459072
+      continuarHover_40: 806170252803551679
+      continuarHover_41: -3240565212516086503
+      continuarHover_42: 2413606770688992954
+      continuarHover_43: -4516454088897465972
+      continuarHover_44: 1618725938298004858
+      continuarHover_45: -3197987437339986595
+      continuarHover_46: 3110401760529438461
+      continuarHover_47: -3525227593875885201
+      continuarHover_48: -5832567765871420182
+      continuarHover_49: 536609890260145567
+      continuarHover_5: -4471835123541332744
+      continuarHover_50: -3169525980426858830
+      continuarHover_51: 5576181576240873676
+      continuarHover_52: -3758756957747628509
+      continuarHover_53: -5397480574282751939
+      continuarHover_54: -236608021948662347
+      continuarHover_55: -598429265928155580
+      continuarHover_56: 5788700465522793353
+      continuarHover_57: -2042109573905851046
+      continuarHover_58: 4965254258641802094
+      continuarHover_59: 7559116993355623811
+      continuarHover_6: 8289674167153665937
+      continuarHover_60: -6635054081805227703
+      continuarHover_61: 8565616375869905052
+      continuarHover_62: -842265054675349497
+      continuarHover_63: -4404042050603097979
+      continuarHover_64: 6182534234944863393
+      continuarHover_65: 1431081857259311494
+      continuarHover_66: 4203279564735663490
+      continuarHover_67: -9190189623204626074
+      continuarHover_68: -9137136863125906034
+      continuarHover_69: 1878067611255680552
+      continuarHover_7: 4514963323510664556
+      continuarHover_70: -5062192307604794853
+      continuarHover_71: -8222677492201833007
+      continuarHover_72: -8898059620715075081
+      continuarHover_73: -6185011382458869788
+      continuarHover_74: -1354548390380923611
+      continuarHover_75: -1288942402001514571
+      continuarHover_76: 2921856937187269294
+      continuarHover_77: -2674241352755607361
+      continuarHover_78: -6777086519449734860
+      continuarHover_79: 3765830160206858301
+      continuarHover_8: -4717368533295986116
+      continuarHover_80: 4757528211468504168
+      continuarHover_81: -431183065074782996
+      continuarHover_82: 2228697272784357745
+      continuarHover_83: 1015849987423855093
+      continuarHover_84: 865055985281130539
+      continuarHover_9: 6341585078874982298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
